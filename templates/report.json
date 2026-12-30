@@ -1,0 +1,24 @@
+{
+  "run": "M01-20261230-150000",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F047",
+      "at": "2026-12-30T15:01:30+07:00",
+      "path": "Ví dụ giả lập → Trợ giúp → Tab A",
+      "kind": "seen",
+      "quote": "Văn bản giả lập, thay bằng chữ trên giao diện",
+      "finding": "Chỉ ghi điều trực tiếp nhìn thấy."
+    },
+    {
+      "feature": "F047",
+      "at": "2026-12-30T15:02:10+07:00",
+      "path": "Ví dụ giả lập → Tab B",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Rê chuột hai lần, không thấy mô tả."
+    }
+  ],
+  "remaining": ["Còn thiếu toàn văn mô tả tại tab B."]
+}
