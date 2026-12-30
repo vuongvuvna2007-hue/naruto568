@@ -1,0 +1,86 @@
+{
+  "run": "M02-20261230-170754",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:08:15+07:00",
+      "path": "Trang chính → Đập Trứng → Chi tiết mục 1-3",
+      "kind": "seen",
+      "quote": "1. Trong thời gian event mỗi ngày có 1 búa miễn phí, dùng búa đập trứng, nhận thưởng đạo cụ trong trứng 2.Sau khi dùng xong búa miễn phí, tiêu Vàng thay búa. 1 búa= 300 Vàng 3.Lượng trứng đập là 9, tương ứng với 9 phần thưởng",
+      "finding": "Mục 1-3 Chi tiết: mỗi ngày 1 búa miễn phí, hết búa miễn phí thì 1 búa giá 300 Vàng, có 9 trứng tương ứng 9 phần thưởng."
+    },
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:08:15+07:00",
+      "path": "Trang chính → Đập Trứng → Chi tiết mục 4-6",
+      "kind": "seen",
+      "quote": "4.Người chơi dùng tính năng Làm mới, làm mới đập trứng và phần thưởng trong trứng 5. Tính năng Làm mới chia làm 2 loại: làm mới miễn phí (Cần CD xong) và tiêu phí làm mới (mỗi lần 200 Vàng) 6. Người chơi trực tiếp dùng Đập nhiều, 1 lần đập toàn bộ trứng, mỗi lần tiêu 2400 Vàng",
+      "finding": "Mục 4-6 Chi tiết: Làm mới có loại miễn phí khi CD xong và loại tiêu phí 200 Vàng mỗi lần, không phải 100 Vàng; Đập nhiều đập toàn bộ trứng trong 1 lần, mỗi lần tiêu 2400 Vàng, nên 2400 là giá đập toàn bộ theo Chi tiết."
+    },
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:08:00+07:00",
+      "path": "Trang chính → Đập Trứng → màn chính",
+      "kind": "seen",
+      "quote": "CD trứng miễn phí 00:00:00 Đập lần này tiêu Vàng 300 Cần tiêu 2400 Vàng Làm Mới Làm mới thưởng đổi nội dung thưởng hiện tại",
+      "finding": "Màn chính hiển thị CD trứng miễn phí, đập lần này tiêu 300 Vàng và dòng Cần tiêu 2400 Vàng cạnh biểu tượng cấm; đối chiếu Chi tiết mục 6, 2400 Vàng là giá mỗi lần Đập nhiều toàn bộ trứng, còn biểu tượng cấm là trạng thái hiển thị tại thời điểm xem, không tự suy điều kiện khóa."
+    },
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:08:50+07:00",
+      "path": "Trang chính → Đập Trứng → Shop Kẹo → Shop Item Đổi trang 1/5",
+      "kind": "seen",
+      "quote": "Shop Item Đổi Lượng item có thể đổi 1/5 400 lần 200; 1 lần 20000; 1 lần 20000; 1 lần 20000; 1 lần 18000; 1 lần 18000; 1 lần 18000; 1 lần 20000; 1 lần 18000; 200 lần 15",
+      "finding": "Lần này bấm Shop Kẹo một lần là mở được Shop Item Đổi, trang 1/5 có 10 ô; giới hạn đổi và giá theo thứ tự ô như trích dẫn, đơn vị giá là biểu tượng tiền đổi của Shop, không chép số dư cá nhân."
+    },
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:10:32+07:00",
+      "path": "Trang chính → Đập Trứng → Shop Kẹo → tooltip ô đầu trang 1",
+      "kind": "seen",
+      "quote": "Trái Tim Kakuzu Cấp sử dụng: 1 cấp Miêu tả: Dùng trong hoạt động Dung Luyện, đổi được 500 điểm Dung Luyện. Giá bán: 1000",
+      "finding": "Ô đầu trang 1 Shop Item Đổi là Trái Tim Kakuzu số lượng 5, giới hạn 400 lần, giá đổi 200; tooltip ghi dùng trong Dung Luyện đổi 500 điểm Dung Luyện."
+    },
+    {
+      "feature": "F088",
+      "at": "2026-12-30T17:10:17+07:00",
+      "path": "Trang chính → Đập Trứng → Shop Kẹo → phân trang",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Bấm nút trang tiếp theo của Shop Item Đổi hai lần an toàn tại vị trí nút và chờ, màn hình vẫn ở trang 1/5; chưa xem được trang 2-5 và chưa kiểm ghi chú hạn Kẹo ở các trang sau."
+    },
+    {
+      "feature": "F084",
+      "at": "2026-12-30T17:11:49+07:00",
+      "path": "Event → Vòng Quay Vàng → tab Quay Đặc Biệt",
+      "kind": "seen",
+      "quote": "Vòng Quay Vàng 27/12/2026 00:01~31/12/2026 23:58 Nạp mỗi đủ 500 Vàng nhận 1 lần cơ hội quay thưởng Ngày nhận max 0/5000 Quay Đặc Biệt Quay Vật Phẩm",
+      "finding": "Tab Quay Đặc Biệt đang mở mặc định trong bảng Vòng Quay Vàng đợt 27/12/2026 00:01~31/12/2026 23:58; nạp mỗi đủ 500 Vàng nhận 1 lần cơ hội quay, trần ngày hiển thị mẫu số 5000, không chép tử số cá nhân và không suy loại tiền thưởng từ lịch sử toàn SV."
+    },
+    {
+      "feature": "F084",
+      "at": "2026-12-30T17:12:18+07:00",
+      "path": "Event → Vòng Quay Vàng → tab Quay Vật Phẩm",
+      "kind": "seen",
+      "quote": "Miễn phí 1 lần Quay Vật Phẩm/ngày. Tiêu 500 Vàng/Lễ Kim, được 1 Quay Vật phẩm (Max 20 lần/ngày).",
+      "finding": "Bấm tab Quay Vật Phẩm lần thứ hai thì chuyển được màn; tab ghi miễn phí 1 lần mỗi ngày, tiêu 500 Vàng hoặc Lễ Kim được thêm 1 lần, tối đa 20 lần mỗi ngày."
+    },
+    {
+      "feature": "F084",
+      "at": "2026-12-30T17:12:18+07:00",
+      "path": "Event → Vòng Quay Vàng → tab Quay Vật Phẩm → vòng thưởng",
+      "kind": "seen",
+      "quote": "58 88 108 188 288 488 688 888 1888 8888",
+      "finding": "Vòng Vật Phẩm có 10 ô cùng biểu tượng tờ tiền xanh kèm số 58, 88, 108, 188, 288, 488, 688, 888, 1888 và 8888; rê chuột lên ô 888 không hiện tooltip nên chưa xác định tên loại tiền của các ô này từ giao diện, không suy từ lịch sử toàn SV."
+    }
+  ],
+  "remaining": [
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, chỉ quan sát giao diện, không đập trứng, không làm mới, không quay, không đổi vật phẩm, không tiêu lượt kể cả miễn phí.",
+    "Kiểm kê: F088 đã xem màn chính Đập Trứng, đọc đủ Chi tiết mục 1-9, mở Shop Kẹo tới Shop Item Đổi trang 1/5 gồm 10 ô và tooltip ô đầu; chưa xem trang 2-5 của Shop. F084 đã xem tab Quay Đặc Biệt và chuyển được sang tab Quay Vật Phẩm ở lần bấm thứ hai, xem vòng thưởng 10 ô; không mở Lịch sử cá nhân, không chép tên người chơi trong lịch sử toàn SV.",
+    "F088: Chi tiết mục 7-9 và Shop Item Đổi trang 1 không ghi Kẹo còn sau đợt, được bảo lưu hay bị xóa khi hết đợt 31/12/2026 23:58; trang 2-5 của Shop chưa mở được nên chưa kiểm ghi chú hạn Kẹo ở đó.",
+    "F088: giá làm mới tiêu phí theo Chi tiết là 200 Vàng mỗi lần; chưa thấy trên giao diện đã xem mức 100 Vàng cho làm mới.",
+    "F084: tooltip ô vòng Vật Phẩm không hiện khi rê chuột nên tên loại tiền của 10 ô số chưa xác định; không dùng lịch sử thưởng toàn SV để suy loại tiền toàn vòng."
+  ]
+}
