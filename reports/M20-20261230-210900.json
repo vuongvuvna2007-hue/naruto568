@@ -1,0 +1,100 @@
+{
+  "run": "M20-20261230-210900",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F015",
+      "at": "2026-12-30T21:09:56+07:00",
+      "path": "Tính Năng → Bí Thuật",
+      "kind": "seen",
+      "quote": "Bấm các biểu tượng sau trang bị bí thuật.; Tu luyện; Nhận ng.liệu",
+      "finding": "Bí Thuật trang bị một kỹ năng nhân vật, các biểu tượng nguyên tố còn lại có nút Tu luyện và nút Nhận nguyên liệu."
+    },
+    {
+      "feature": "F015",
+      "at": "2026-12-30T21:10:06+07:00",
+      "path": "Tính Năng → Bí Thuật → tooltip Bí thuật hỏa",
+      "kind": "seen",
+      "quote": "Bí thuật.hỏa Lv 12; Cấp hiện tại: Sau khi nhân vật công kích tăng lực công kích bản thân 24 [không đọc rõ] trì 2 hiệp; Cấp sau: Sau khi nhân vật công kích tăng lực công kích bản thân 26 [không đọc rõ] trì 2 hiệp",
+      "finding": "Tooltip so cấp hiện tại và cấp sau của Bí thuật hỏa; phần đơn vị sau số bị cắt ở mép phải nên ghi không đọc rõ, không suy."
+    },
+    {
+      "feature": "F021",
+      "at": "2026-12-30T21:10:53+07:00",
+      "path": "Tính Năng → Huyết Kế Giới Hạn",
+      "kind": "seen",
+      "quote": "Huyết kế nhiều; Nhận nhiều; Bán nhiều; Tiến độ hôm nay; Lần đầu mỗi ngày nửa giá; Auto bán năng lực H.kế giới hạn xám; Auto hợp thành Tím dưới huyết kế giới hạn",
+      "finding": "Màn Huyết Kế có nhận nhiều, bán nhiều, tiến độ hôm nay và tùy chọn auto bán xám, auto hợp thành dưới phẩm chất Tím; không bấm nhận hay bán."
+    },
+    {
+      "feature": "F021",
+      "at": "2026-12-30T21:11:30+07:00",
+      "path": "Tính Năng → Huyết Kế Giới Hạn → tooltip Lục đạo tiên nhân",
+      "kind": "seen",
+      "quote": "Lục đạo tiên nhân; Tiêu: 240000Bạc; Có thể nhận Xanh Lam Tím Vàng Năng lực Huyết Kế Và tỉ lệ nhận nhận Huyết Kế Tế Bào; Nếu Vàng triệu hồi Hashirama mở Lục Đạo Tiên Nhân, nhận được Tím Vàng Năng lực Huyết Kế tăng mạnh",
+      "finding": "Mốc Lục đạo tiên nhân tiêu 240000 Bạc, có thể nhận năng lực phẩm chất Xanh, Lam, Tím, Vàng và tỉ lệ nhận Huyết Kế Tế Bào."
+    },
+    {
+      "feature": "F021",
+      "at": "2026-12-30T21:13:55+07:00",
+      "path": "Tính Năng → Huyết Kế Giới Hạn → trợ giúp",
+      "kind": "seen",
+      "quote": "Chú thích Huyết kế giới hạn: 1.Nhân vật đạt chuyển sinh 1 cấp, mở chức năng huyết kế giới hạn; 2.Quy tắc nuốt: phẩm chất cao nuốt phẩm chất thấp, phẩm chất tương đồng căn cứ đẳng cấp cao thấp nuốt; 3.Kinh nghiệm tăng tương ứng sau khi nuốt 2 năng lực huyết kế giới hạn; 4.Trên người ninja không thể trang bị thuộc tính tương đồng năng lực huyết kế giới hạn",
+      "finding": "Huyết Kế mở khi nhân vật đạt chuyển sinh 1 cấp; nuốt theo phẩm chất và đẳng cấp, tăng kinh nghiệm tương ứng, không trang bị hai năng lực cùng thuộc tính trên một ninja."
+    },
+    {
+      "feature": "F023",
+      "at": "2026-12-30T21:14:29+07:00",
+      "path": "Tính Năng → Cấm Thuật → Tu Luyện",
+      "kind": "seen",
+      "quote": "Tu Luyện; Hợp Thành; Túi; Bá Thể; Ưu Nhã; Cuồng Bạo; Bích Lũy; Bình Chướng; Mỗi bậc cấm thuật học max nhận hiệu quả thêm",
+      "finding": "Cấm Thuật có ba tab Tu Luyện, Hợp Thành, Túi và năm nhánh Bá Thể, Ưu Nhã, Cuồng Bạo, Bích Lũy, Bình Chướng; học max một bậc nhận hiệu quả thêm."
+    },
+    {
+      "feature": "F023",
+      "at": "2026-12-30T21:14:49+07:00",
+      "path": "Tính Năng → Cấm Thuật → Hợp Thành",
+      "kind": "seen",
+      "quote": "Cấm thuật bậc 1; Cấm thuật bậc 2; Cấm thuật bậc 3; Cấm thuật bậc 4; Cấm thuật bậc 5; Cấm thuật bậc 6; Cấm thuật bậc 7; 1 bậc Cấm chi bá thể; Thể lực+2400; Nguyên liệu cần; Sách Cấm Thuật, nguyên liệu Cấm Thuật ở Cấm Địa rớt",
+      "finding": "Hợp Thành liệt kê cấm thuật bậc 1 đến 7; ví dụ bậc 1 Bá Thể cộng Thể lực +2400, nguyên liệu lấy từ Sách Cấm Thuật và Cấm Địa. Số lượng nguyên liệu trên ô không chép vì dính số hiện có cá nhân."
+    },
+    {
+      "feature": "F023",
+      "at": "2026-12-30T21:14:57+07:00",
+      "path": "Tính Năng → Cấm Thuật → trợ giúp",
+      "kind": "seen",
+      "quote": "Chú thích Cấm Thuật: 1.Thông qua khiêu chiến Cấm Địa nhận nguyên liệu chế tác Cấm Thuật; 2.Cấm Thuật tổng cộng có 7 bậc; 3.Sau khi Cấm thuật bậc nào toàn bộ học max, nhận thêm hiệu quả tăng thêm; 4. Sau khi truyền thừa, cấm thuật người truyền thừa toàn bộ biến mất, người bị truyền thừa sẽ nhận bộ phận thuộc tính người truyền thừa",
+      "finding": "Cấm Thuật có 7 bậc, nguyên liệu từ Cấm Địa; truyền thừa làm cấm thuật của người truyền thừa biến mất toàn bộ, người nhận chỉ nhận một bộ phận thuộc tính."
+    },
+    {
+      "feature": "F026",
+      "at": "2026-12-30T21:16:24+07:00",
+      "path": "Tính Năng → Bát Môn",
+      "kind": "seen",
+      "quote": "Bát Môn; Tử môn; Tử môn 3 Đoạn Cứu Cực; Tinh Khí; Nhận Thiên Phú mới: Tử Môn (Cổng 8 mở tất [không đọc rõ]",
+      "finding": "Bát Môn hiển thị các cổng trên hình nhân vật và cây điểm Tử môn theo đoạn; mở toàn bộ cổng 8 nhận thiên phú mới, phần cuối dòng bị cắt."
+    },
+    {
+      "feature": "F026",
+      "at": "2026-12-30T21:16:37+07:00",
+      "path": "Tính Năng → Bát Môn → tooltip điểm Tử môn",
+      "kind": "seen",
+      "quote": "Tử môn 2 Đoạn 9 Cấp; L.Tay +4800",
+      "finding": "Một điểm Tử môn ở 2 Đoạn 9 Cấp cho L.Tay +4800."
+    },
+    {
+      "feature": "F026",
+      "at": "2026-12-30T21:16:43+07:00",
+      "path": "Tính Năng → Bát Môn → trợ giúp",
+      "kind": "seen",
+      "quote": "Chú thích Bát Môn: 1. Nhân vật đạt cấp 90 mở tính năng này; 2. Thu thập Tinh Khí, kích hoạt điểm thiên phú tương ứng; 3. Nếu thiên phú 1 cửa tu luyện max, nhân vật sẽ nhận thiên phú mới; 4. Mỗi ngày điều giáo Lee 20 lần, căn cứ Lv vip có thể mua thêm lần; 5. Sau khi dùng 1 loại điều giáo, có thể chọn trực tiếp nhận thưởng hoặc tiến hành gấp đôi thưởng;",
+      "finding": "Bát Môn mở ở cấp nhân vật 90, dùng Tinh Khí kích hoạt điểm thiên phú; tu luyện max một cửa nhận thiên phú mới; điều giáo Lee 20 lần mỗi ngày, VIP có thể mua thêm lần."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Bí Thuật và tooltip hỏa; Huyết Kế Giới Hạn, tooltip Lục đạo tiên nhân và trợ giúp; Cấm Thuật tab Tu Luyện, Hợp Thành và trợ giúp; Bát Môn Tử môn, tooltip điểm và trợ giúp.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng, tab, trợ giúp và rê chuột, không tu luyện, nhận, bán, hợp thành hay kích hoạt điểm.",
+    "Còn thiếu: giới hạn cấp Bí Thuật và giữ/mất khi đổi tướng chưa có chữ trực tiếp; tỉ lệ truyền thừa Cấm Thuật theo phần trăm chưa ghi; chi phí Tinh Khí từng điểm Bát Môn chưa hiển thị khi chưa chọn điểm chưa mở."
+  ]
+}
