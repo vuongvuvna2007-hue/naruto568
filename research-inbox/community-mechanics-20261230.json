@@ -1,0 +1,147 @@
+[
+    {
+        "accessed_at": "2026-12-30",
+        "author": "KisuGame (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "Naruto 568E \u0111\u01b0\u1ee3c m\u1ed9t b\u00e0i gi\u1edbi thi\u1ec7u c\u1ed9ng \u0111\u1ed3ng m\u00f4 t\u1ea3 l\u00e0 webgame chi\u1ebfn thu\u1eadt c\u00f3 gameplay \u0111\u00e1nh theo l\u01b0\u1ee3t; b\u00e0i kh\u00f4ng tr\u00ecnh b\u00e0y c\u00f4ng th\u1ee9c th\u1ee9 t\u1ef1 h\u00e0nh \u0111\u1ed9ng theo T\u1ed1c \u0111\u1ed9 hay h\u00e0ng.",
+        "client_check_question": "M08/F038+F047: Tr\u1ee3 gi\u00fap Tr\u1eadn H\u00ecnh/Nh\u1eabn \u0110\u1ed9i c\u00f3 ghi th\u1ee9 t\u1ef1 h\u00e0nh \u0111\u1ed9ng trong m\u1ed9t hi\u1ec7p do T\u1ed1c \u0111\u1ed9, v\u1ecb tr\u00ed h\u00e0ng tr\u01b0\u1edbc/gi\u1eefa/sau hay c\u1ea3 hai quy\u1ebft \u0111\u1ecbnh kh\u00f4ng; khi T\u1ed1c \u0111\u1ed9 b\u1eb1ng nhau, ti\u00eau ch\u00ed ph\u00e1 h\u00f2a l\u00e0 g\u00ec?",
+        "conflicts": [],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-001",
+        "published_at": null,
+        "quote_or_scene": "gameplay \u0111\u00e1nh theo l\u01b0\u1ee3t",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://kisugame.com/naruto-568e-gameplay.html",
+        "timestamp": null,
+        "topic": "combat_turn_based"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "KisuGame (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "B\u00e0i c\u1ed9ng \u0111\u1ed3ng m\u00f4 t\u1ea3 Nh\u1eabn Gi\u1ea3 Tranh B\u00e1 li\u00ean m\u00e1y ch\u1ee7 t\u1eebng c\u00f3 10 l\u01b0\u1ee3t khi\u00eau chi\u1ebfn mi\u1ec5n ph\u00ed m\u1ed7i ng\u00e0y v\u00e0 th\u1eddi gian khi\u00eau chi\u1ebfn t\u1eeb th\u1ee9 Ba \u0111\u1ebfn th\u1ee9 B\u1ea3y h\u1eb1ng tu\u1ea7n; ch\u01b0a ch\u1ee9ng minh quy t\u1eafc c\u00f2n \u0111\u00fang \u1edf phi\u00ean b\u1ea3n hi\u1ec7n t\u1ea1i.",
+        "client_check_question": "M13/F105+F048 v\u00e0 M10/F033: Tr\u1ee3 gi\u00fap \u0110\u1ea5u Tr\u01b0\u1eddng/Nh\u1eabn Gi\u1ea3 Tranh B\u00e1 hi\u1ec7n ghi l\u1ecbch, s\u1ed1 l\u01b0\u1ee3t mi\u1ec5n ph\u00ed, \u0111i\u1ec1u ki\u1ec7n th\u1eafng v\u00e0 c\u00e1ch ph\u00e2n bi\u1ec7t PvP v\u1edbi PvE th\u1ebf n\u00e0o?",
+        "conflicts": [
+            "Ch\u01b0a c\u00f3 ngu\u1ed3n c\u1ed9ng \u0111\u1ed3ng th\u1ee9 hai \u0111\u1ed1i chi\u1ebfu l\u1ecbch v\u00e0 s\u1ed1 l\u01b0\u1ee3t hi\u1ec7n t\u1ea1i; kh\u00f4ng suy ra quy t\u1eafc c\u00f2n hi\u1ec7u l\u1ef1c."
+        ],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-002",
+        "published_at": null,
+        "quote_or_scene": "m\u1ed7i ng\u00e0y s\u1ebd c\u00f3 10 l\u01b0\u1ee3t khi\u00eau chi\u1ebfn mi\u1ec5n ph\u00ed; th\u1eddi gian khi\u00eau chi\u1ebfn \u1edf s\u1ef1 ki\u1ec7n n\u00e0y ch\u1ec9 k\u00e9o d\u00e0i t\u1eeb th\u1ee9 3 \u0111\u1ebfn th\u1ee9 7 h\u00e0ng tu\u1ea7n",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://kisugame.com/naruto-568e-gameplay.html",
+        "timestamp": null,
+        "topic": "combat_pvp_cross_server_schedule"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "KisuGame (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "KisuGame m\u00f4 t\u1ea3 Th\u1ea7n M\u1ed9c l\u00e0 t\u00ednh n\u0103ng t\u0103ng thu\u1ed9c t\u00ednh PvE; b\u00e0i kh\u00f4ng n\u00eau thu\u1ed9c t\u00ednh c\u1ee5 th\u1ec3, m\u1ee9c t\u0103ng, hay thu\u1ed9c t\u00ednh \u0111\u00f3 c\u00f3 b\u1ecb lo\u1ea1i kh\u1ecfi PvP hay kh\u00f4ng.",
+        "client_check_question": "M23/F034: Tooltip/tr\u1ee3 gi\u00fap Th\u1ea7n M\u1ed9c ghi thu\u1ed9c t\u00ednh n\u00e0o ch\u1ec9 \u00e1p d\u1ee5ng PvE, thu\u1ed9c t\u00ednh n\u00e0o \u00e1p d\u1ee5ng c\u1ea3 PvP, v\u00e0 c\u00f3 ngo\u1ea1i l\u1ec7 theo ch\u1ebf \u0111\u1ed9 kh\u00f4ng?",
+        "conflicts": [],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-003",
+        "published_at": null,
+        "quote_or_scene": "Th\u1ea7n M\u1ed9c th\u1ea7n th\u1ee5 l\u00e0 t\u00ednh n\u0103ng t\u0103ng thu\u1ed9c t\u00ednh PVE cho ng\u01b0\u1eddi ch\u01a1i",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://kisugame.com/naruto-568e-gameplay.html",
+        "timestamp": null,
+        "topic": "combat_pve_god_tree"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "Game Naruto Online (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "M\u1ed9t blog c\u1ed9ng \u0111\u1ed3ng \u0111\u0103ng l\u1ea1i n\u1ed9i dung c\u1eadp nh\u1eadt n\u0103m 2016 cho bi\u1ebft C\u1ea5m Thu\u1eadt c\u00f3 th\u1ec3 truy\u1ec1n th\u1eeba; sau truy\u1ec1n th\u1eeba to\u00e0n b\u1ed9 C\u1ea5m Thu\u1eadt c\u1ee7a ng\u01b0\u1eddi truy\u1ec1n bi\u1ebfn m\u1ea5t, ng\u01b0\u1eddi nh\u1eadn ch\u1ec9 nh\u1eadn m\u1ed9t b\u1ed9 ph\u1eadn thu\u1ed9c t\u00ednh c\u1ee7a ng\u01b0\u1eddi truy\u1ec1n. Ngu\u1ed3n kh\u00f4ng n\u00eau t\u1ef7 l\u1ec7 hay c\u00f4ng th\u1ee9c hao h\u1ee5t v\u00e0 kh\u00f4ng ph\u1ea3i th\u1eed nghi\u1ec7m \u0111\u1ed9c l\u1eadp.",
+        "client_check_question": "M22/F023: Tr\u1ee3 gi\u00fap ho\u1eb7c m\u00e0n xem tr\u01b0\u1edbc truy\u1ec1n th\u1eeba C\u1ea5m Thu\u1eadt hi\u1ec7n t\u1ea1i c\u00f3 ghi t\u1ef7 l\u1ec7 thu\u1ed9c t\u00ednh ng\u01b0\u1eddi nh\u1eadn \u0111\u01b0\u1ee3c gi\u1eef, \u0111i\u1ec1u ki\u1ec7n hai ph\u00eda, ph\u00ed, gi\u1edbi h\u1ea1n b\u1eadc v\u00e0 vi\u1ec7c ng\u01b0\u1eddi truy\u1ec1n m\u1ea5t to\u00e0n b\u1ed9 hay kh\u00f4ng? Ch\u1ec9 \u0111\u1ecdc tr\u1ee3 gi\u00fap/xem tr\u01b0\u1edbc, kh\u00f4ng x\u00e1c nh\u1eadn truy\u1ec1n th\u1eeba.",
+        "conflicts": [
+            "Ngu\u1ed3n c\u00f3 d\u1ea5u hi\u1ec7u \u0111\u0103ng l\u1ea1i th\u00f4ng b\u00e1o c\u1eadp nh\u1eadt, kh\u00f4ng ph\u1ea3i b\u1eb1ng ch\u1ee9ng c\u1ed9ng \u0111\u1ed3ng \u0111\u1ed9c l\u1eadp; ch\u01b0a bi\u1ebft c\u01a1 ch\u1ebf hi\u1ec7n t\u1ea1i c\u00f2n gi\u1ed1ng m\u00f4 t\u1ea3 n\u0103m 2016 hay kh\u00f4ng."
+        ],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-004",
+        "published_at": null,
+        "quote_or_scene": "C\u1ea5m Thu\u1eadt c\u00f3 th\u1ec3 truy\u1ec1n th\u1eeba, sau khi truy\u1ec1n th\u1eeba, to\u00e0n b\u1ed9 C\u1ea5m Thu\u1eadt c\u1ee7a ng\u01b0\u1eddi truy\u1ec1n th\u1eeba bi\u1ebfn m\u1ea5t, ng\u01b0\u1eddi \u0111\u01b0\u1ee3c truy\u1ec1n th\u1eeba s\u1ebd nh\u1eadn b\u1ed9 ph\u1eadn thu\u1ed9c t\u00ednh ng\u01b0\u1eddi truy\u1ec1n th\u1eeba",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://game-narutoonline.blogspot.com/2016/01/noi-dung-sieu-update-thang-1.html",
+        "timestamp": null,
+        "topic": "inheritance_forbidden_technique"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "2GAME.VN (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "M\u1ed9t b\u00e0i b\u00e1o game cho bi\u1ebft b\u1ea3n c\u1eadp nh\u1eadt ng\u00e0y 22/12/2020 ra m\u1eaft hai lo\u1ea1i ng\u1ecdc m\u1edbi l\u00e0 Ng\u1ecdc h\u1ee3p k\u00edch v\u00e0 Ng\u1ecdc c\u1ee9u vi\u1ec7n; b\u00e0i kh\u00f4ng n\u00eau c\u00e1c lo\u1ea1i n\u00e0y c\u00f3 c\u1ea5p 13-17 hay chi ph\u00ed n\u00e2ng c\u1ea5p.",
+        "client_check_question": "M07/F108: UI hi\u1ec7n ghi ch\u00ednh x\u00e1c Ng\u1ecdc h\u1ee3p k\u00edch hay Ng\u1ecdc t\u1eadp k\u00edch; Ng\u1ecdc c\u1ee9u vi\u1ec7n c\u00f3 t\u1ed3n t\u1ea1i kh\u00f4ng; hai lo\u1ea1i thu\u1ed9c nh\u00f3m ng\u1ecdc \u0111\u1eb7c bi\u1ec7t n\u00e0o, c\u00f3 c\u1ea5p 13-17 v\u00e0 b\u1ea3ng chi ph\u00ed ri\u00eang kh\u00f4ng?",
+        "conflicts": [
+            "KisuGame d\u00f9ng c\u1ee5m Ng\u1ecdc t\u1eadp k\u00edch thay v\u00ec Ng\u1ecdc h\u1ee3p k\u00edch; gi\u1eef c\u1ea3 hai t\u00ean g\u1ecdi cho t\u1edbi khi client x\u00e1c nh\u1eadn t\u00ean ch\u00ednh x\u00e1c."
+        ],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-005",
+        "published_at": null,
+        "quote_or_scene": "+ Ra M\u1eaft 2 Lo\u1ea1i Ng\u1ecdc M\u1edbi: Ng\u1ecdc h\u1ee3p k\u00edch v\u00e0 Ng\u1ecdc c\u1ee9u vi\u1ec7n",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://2game.vn/webgame-naruto-568e-he-lo-phien-ban-big-update-sieu-to-sieu-khong-lo-post290368.html",
+        "timestamp": null,
+        "topic": "upgrade_costs_gems_special_types"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "2GAME.VN (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "2GAME.VN cho bi\u1ebft Th\u1ea7n M\u1ed9c/Th\u1ea7n Th\u1ee5 \u0111\u01b0\u1ee3c gi\u1edbi thi\u1ec7u trong b\u1ea3n c\u1eadp nh\u1eadt Nh\u1eabn Gi\u1ea3 Tranh B\u00e1 d\u1ef1 ki\u1ebfn m\u1edf ng\u00e0y 22/12/2020 v\u00e0 l\u00e0 t\u00ednh n\u0103ng t\u0103ng thu\u1ed9c t\u00ednh PvE; b\u00e0i kh\u00f4ng c\u00f4ng b\u1ed1 chi ph\u00ed n\u00e2ng c\u1ea5p.",
+        "client_check_question": "M23/F034: Th\u1ea7n M\u1ed9c c\u00f3 c\u00e1c tab/nh\u00e1nh/c\u1ea5p n\u00e0o; m\u1ed7i m\u1ed1c c\u1ea7n nguy\u00ean li\u1ec7u g\u00ec, bao nhi\u00eau, c\u00f3 gi\u1edbi h\u1ea1n ng\u00e0y/tu\u1ea7n ho\u1eb7c hao h\u1ee5t khi n\u00e2ng th\u1ea5t b\u1ea1i kh\u00f4ng?",
+        "conflicts": [],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-006",
+        "published_at": null,
+        "quote_or_scene": "+ Th\u1ea7n M\u1ed9c (Th\u1ea7n Th\u1ee5), t\u00ednh n\u0103ng t\u0103ng thu\u1ed9c t\u00ednh PVE",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://2game.vn/webgame-naruto-568e-he-lo-phien-ban-big-update-sieu-to-sieu-khong-lo-post290368.html",
+        "timestamp": null,
+        "topic": "upgrade_costs_god_tree_launch"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "KisuGame (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "KisuGame d\u00f9ng c\u1ee5m Th\u1ea7n M\u1ed9c \u0111\u1ed9c quy\u1ec1n li\u00ean k\u1ebft c\u00e1nh Ninja v\u00e0 m\u00f4 t\u1ea3 Th\u1ea7n M\u1ed9c t\u0103ng thu\u1ed9c t\u00ednh PvE; ch\u01b0a r\u00f5 li\u00ean k\u1ebft l\u00e0 quan h\u1ec7 c\u01a1 ch\u1ebf th\u1eadt hay c\u00e1ch vi\u1ebft g\u1ed9p hai t\u00ednh n\u0103ng c\u00f9ng b\u1ea3n c\u1eadp nh\u1eadt.",
+        "client_check_question": "M23/F034+F030: UI/tr\u1ee3 gi\u00fap c\u00f3 ghi Th\u1ea7n M\u1ed9c li\u00ean k\u1ebft tr\u1ef1c ti\u1ebfp v\u1edbi C\u00e1nh Ninja kh\u00f4ng, hay \u0111\u00e2y l\u00e0 hai h\u1ec7 \u0111\u1ed9c l\u1eadp ch\u1ec9 ra m\u1eaft c\u00f9ng \u0111\u1ee3t?",
+        "conflicts": [
+            "2GAME.VN li\u1ec7t k\u00ea Th\u1ea7n M\u1ed9c v\u00e0 C\u00e1nh Ninja th\u00e0nh hai m\u1ee5c ri\u00eang trong c\u00f9ng b\u1ea3n c\u1eadp nh\u1eadt; ch\u01b0a k\u1ebft lu\u1eadn c\u00f3 li\u00ean k\u1ebft c\u01a1 ch\u1ebf tr\u1ef1c ti\u1ebfp."
+        ],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-007",
+        "published_at": null,
+        "quote_or_scene": "t\u00ednh n\u0103ng Th\u1ea7n M\u1ed9c th\u1ea7n th\u1ee5 l\u00e0 t\u00ednh n\u0103ng t\u0103ng thu\u1ed9c t\u00ednh PVE cho ng\u01b0\u1eddi ch\u01a1i",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://kisugame.com/naruto-568e-gameplay.html",
+        "timestamp": null,
+        "topic": "upgrade_costs_god_tree_wings_relation"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "2GAME.VN (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "2GAME.VN cho bi\u1ebft b\u1ea3n c\u1eadp nh\u1eadt 22/12/2020 b\u1ed5 sung ba C\u00e1nh Ninja m\u1edbi: Susanoo Kakashi, Susanoo Sasuke v\u00e0 C\u1eedu V\u0129; b\u00e0i kh\u00f4ng n\u00eau chi ph\u00ed m\u1edf hay n\u00e2ng c\u1ea5p.",
+        "client_check_question": "M23/F030: Ba c\u00e1nh tr\u00ean hi\u1ec7n c\u00f2n t\u1ed3n t\u1ea1i kh\u00f4ng; \u0111i\u1ec1u ki\u1ec7n m\u1edf, nguy\u00ean li\u1ec7u \u1ea3o h\u00f3a/n\u00e2ng c\u1ea5p t\u1eebng m\u1ed1c v\u00e0 gi\u1edbi h\u1ea1n c\u1ea5p l\u00e0 g\u00ec?",
+        "conflicts": [],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-008",
+        "published_at": null,
+        "quote_or_scene": "Th\u00eam 3 C\u00e1nh Ninja M\u1edbi: C\u00e1nh Susanoo Kakashi, C\u00e1nh Susanoo Sasuke, C\u00e1nh C\u1eedu V\u0129",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://2game.vn/webgame-naruto-568e-he-lo-phien-ban-big-update-sieu-to-sieu-khong-lo-post290368.html",
+        "timestamp": null,
+        "topic": "upgrade_costs_wings_new_2020"
+    },
+    {
+        "accessed_at": "2026-12-30",
+        "author": "KisuGame (kh\u00f4ng hi\u1ec3n th\u1ecb t\u00e1c gi\u1ea3 c\u00e1 nh\u00e2n)",
+        "claim": "KisuGame n\u00f3i nguy\u00ean li\u1ec7u s\u1edf h\u1eefu C\u00e1nh Ninja \u0111\u01b0\u1ee3c thu th\u1eadp t\u1eeb ph\u00f3 b\u1ea3n, nh\u01b0ng kh\u00f4ng n\u00eau t\u00ean nguy\u00ean li\u1ec7u, s\u1ed1 l\u01b0\u1ee3ng hay ph\u00f3 b\u1ea3n c\u1ee5 th\u1ec3; kh\u00f4ng \u0111\u1ee7 \u0111\u1ec3 d\u1ef1ng \u0111\u01b0\u1eddng cong chi ph\u00ed.",
+        "client_check_question": "M23/F030: Tooltip t\u1eebng c\u00e1nh ghi nguy\u00ean li\u1ec7u l\u1ea5y t\u1eeb ph\u00f3 b\u1ea3n n\u00e0o; ngo\u00e0i ph\u00f3 b\u1ea3n c\u00f2n ngu\u1ed3n s\u1ef1 ki\u1ec7n/shop/\u0111\u1ed5i th\u01b0\u1edfng n\u00e0o kh\u00f4ng, v\u00e0 s\u1ed1 l\u01b0\u1ee3ng t\u1eebng m\u1ed1c l\u00e0 bao nhi\u00eau?",
+        "conflicts": [
+            "T\u1eeb d\u1ec5 d\u00e0ng l\u00e0 \u0111\u00e1nh gi\u00e1 qu\u1ea3ng b\u00e1, kh\u00f4ng c\u00f3 s\u1ed1 li\u1ec7u; kh\u00f4ng suy ra chi ph\u00ed th\u1ea5p hay ngu\u1ed3n nguy\u00ean li\u1ec7u duy nh\u1ea5t l\u00e0 ph\u00f3 b\u1ea3n."
+        ],
+        "evidence_strength": "guide_assertion",
+        "id": "CM-009",
+        "published_at": null,
+        "quote_or_scene": "V\u1edbi h\u00ecnh th\u1ee9c thu l\u01b0\u1ee3m nguy\u00ean li\u1ec7u t\u1eeb ph\u00f3 b\u1ea3n v\u00f4 c\u00f9ng \u0111\u01a1n gi\u1ea3n th\u00ec ng\u01b0\u1eddi ch\u01a1i s\u1ebd d\u1ec5 d\u00e0ng s\u1edf h\u1eefu cho nh\u00e2n v\u1eadt c\u1ee7a m\u00ecnh nh\u1eefng b\u1ed9 c\u00e1nh",
+        "source_type": "community_unverified_on_client",
+        "source_url": "https://kisugame.com/naruto-568e-gameplay.html",
+        "timestamp": null,
+        "topic": "upgrade_costs_wings_material_source"
+    }
+]
