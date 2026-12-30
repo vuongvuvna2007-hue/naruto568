@@ -9,7 +9,8 @@
 - Không claim nào trong lượt này đạt mức thử nghiệm trực tiếp (`direct_test`) hoặc quan sát trực tiếp (`direct_observation`); cả 9 claim đều là `guide_assertion`.
 - Không tìm được video đúng game có transcript/chapter đủ rõ để gắn timestamp `mm:ss`; vì vậy không bịa timestamp.
 - Ngày đăng của ba nguồn đã mở không hiển thị rõ trong bản text tiếp cận được nên JSON để `published_at: null`. Riêng blog Cấm Thuật nằm trong thư mục URL `2016/01` và nội dung nhắc thời gian cập nhật 13/01/2016; không dùng ngày cập nhật trong nội dung thay cho ngày đăng.
-- Nguồn chính thức chỉ được nhắc ở mục đối chiếu mâu thuẫn sự kiện, không đưa vào JSON như claim cộng đồng.
+- Lượt sửa theo QA D002 (30/12/2026) đã mở lại toàn văn 3 nguồn cộng đồng ở trên để bổ sung trích cho CM-007 và mốc 22/12/2020; không đưa claim chính thức/snippet nào vào JSON.
+- **Cảnh báo đồng nhất phiên bản (QA Trung #8):** KisuGame và 2GAME.VN viết về **“Naruto 568E” do Funtap/568E vận hành** (KisuGame ghi nhà phát triển/phát hành Funtap; 2GAME.VN ghi đội ngũ 568E), còn blog Cấm Thuật là nội dung cập nhật năm 2016. Cả hai bài 568E đều dẫn trang chủ `naruto.568play.vn`, nhưng báo cáo này **chưa chứng minh** cơ chế/tên gọi/chi phí của bản 568E năm 2020 (hay bản 2016) trùng với client 568Play hiện tại năm 2026. Mọi claim dưới đây chỉ là mô tả lịch sử của phiên bản được bài viết nhắc tới, giữ nhãn `community_unverified_on_client`, và chỉ dùng làm câu hỏi đối chiếu trên client — không dùng để quyết định chi tài nguyên.
 
 ## Tóm tắt kết quả
 
@@ -22,13 +23,20 @@
 
 Tổng: **9 claim**, **3 nguồn đã mở**, **0 video dùng được**.
 
+### Inventory tìm kiếm (bổ sung theo QA Trung #8)
+
+- Lượt gốc (30/12/2026) **không ghi lại** số truy vấn đã chạy, số kết quả đã sàng lọc hay tiêu chí loại từng kết quả; vì vậy các câu “không tìm thấy/chưa có nguồn” trong báo cáo này **không có mẫu số độ phủ** và chỉ có nghĩa “không có trong 3 nguồn đã mở + các tìm kiếm không được ghi lại”, không phải bằng chứng không tồn tại. Lượt sửa D002 không bịa lại các con số đó.
+- Lượt sửa D002 chỉ **mở lại đúng 3 URL nguồn đã có** (không chạy tìm kiếm mới, không mở thêm nguồn): KisuGame, 2GAME.VN và blog Game Naruto Online, truy cập lại ngày 30/12/2026. Mục đích: lấy trích nguyên văn cho CM-007, trích mốc 22/12/2020 cho CM-005/CM-006/CM-008 và kiểm tra vị trí hiển thị tác giả/ngày đăng.
+- Kiểm tra tác giả/ngày đăng ở lượt sửa: đã rà phần đầu bài (tiêu đề/mở bài), hộp thông tin trong bài, cuối bài và chân trang của bản text tiếp cận được. KisuGame không hiển thị byline tác giả cá nhân hay ngày đăng bài trong bản text; hộp thông tin chỉ có “Ngày ra mắt: 22/12/2020” (mốc của game/bản cập nhật, không phải ngày đăng bài) nên không dùng làm `published_at`. 2GAME.VN không hiển thị byline/ngày đăng trong bản text (chân trang chỉ có thông tin đơn vị vận hành); đường dẫn ảnh chứa `2020/12/21` cũng không được dùng làm ngày đăng. Blog Game Naruto Online không hiển thị byline/ngày đăng trong bản text; chỉ có thư mục URL `2016/01` và dòng “Thời gian cập nhật: 15h ngày 13/01/2016” trong nội dung. Vì vậy cả 9 claim giữ `published_at: null`, `author` là tên ấn phẩm/blog kèm ghi chú không hiển thị tác giả cá nhân.
+- Video: lượt gốc ghi 0 video dùng được nhưng không ghi số video đã sàng lọc; lượt sửa không bổ sung video/timestamp nào.
+
 Ba nguồn đã mở:
 
 1. KisuGame — “Naruto 568E - Gameplay tựa game chiến thuật nhẫn giả hấp dẫn từ Funtap”: https://kisugame.com/naruto-568e-gameplay.html
 2. 2GAME.VN — “Webgame Naruto 568E hé lộ phiên bản Big Update siêu to siêu khổng lồ”: https://2game.vn/webgame-naruto-568e-he-lo-phien-ban-big-update-sieu-to-sieu-khong-lo-post290368.html
 3. Game Naruto Online — “Nội dung siêu update tháng 1”: https://game-narutoonline.blogspot.com/2016/01/noi-dung-sieu-update-thang-1.html
 
-Cả ba đều gần với bài giới thiệu/thông cáo được biên tập lại hơn là hướng dẫn thử nghiệm độc lập. KisuGame và 2GAME.VN cùng viết về bản cập nhật 22/12/2020, có dấu hiệu dùng chung chất liệu thông cáo; không nên tính là hai bằng chứng độc lập hoàn toàn.
+Cả ba đều gần với bài giới thiệu/thông cáo được biên tập lại hơn là hướng dẫn thử nghiệm độc lập. KisuGame và 2GAME.VN cùng viết về bản cập nhật 22/12/2020, có dấu hiệu dùng chung chất liệu thông cáo; không nên tính là hai bằng chứng độc lập hoàn toàn. **Trùng lặp đã đánh dấu trong JSON (QA Thấp #13):** CM-003 (KisuGame), CM-006 (2GAME.VN) và phần “tăng thuộc tính PvE” của CM-007 (KisuGame) là cùng một ý “Thần Mộc tăng thuộc tính PvE” từ chất liệu thông cáo chung — tính là **một** ý có hai lần đăng lại, không phải ba kiểm chứng độc lập.
 
 ## Nhóm 1 — Chiến đấu PvE vs PvP
 
@@ -100,7 +108,7 @@ Bảng trên áp dụng cho cả ngọc thường và ngọc đặc biệt trong
 | ID | Hệ | Mốc/thông tin có nguồn | Chi phí | Nguồn |
 |---|---|---|---|---|
 | CM-006 | Thần Mộc | Ra mắt trong bản cập nhật 22/12/2020; tăng thuộc tính PvE | Không nêu | 2GAME.VN |
-| CM-007 | Thần Mộc/Cánh Ninja | KisuGame viết Thần Mộc “liên kết cánh Ninja” | Không nêu | KisuGame |
+| CM-007 | Thần Mộc/Cánh Ninja | “tính năng Thần Mộc độc quyền liên kết […] cánh Ninja” (trích bổ sung lượt sửa D002; […] là chỗ bản text chèn liên kết “game thủ”); đồng thời Thần Mộc “tăng thuộc tính PVE” — ý này trùng CM-003/CM-006 | Không nêu | KisuGame |
 | CM-008 | Cánh Ninja | Thêm Susanoo Kakashi, Susanoo Sasuke, Cửu Vĩ ngày 22/12/2020 | Không nêu | 2GAME.VN |
 | CM-009 | Cánh Ninja | Nguyên liệu thu thập từ phó bản | Không nêu tên/số lượng/phó bản | KisuGame |
 | — | Thần Dụ | Chưa có claim cộng đồng dùng được | Chưa tìm thấy | Remaining |
@@ -123,25 +131,25 @@ Chưa tìm thấy nguồn cộng đồng trực tiếp trả lời:
 - Điểm Hoan Lạc Tầm Bảo còn, bị xóa hay chuyển sang đợt sau.
 - Vật phẩm/điểm của Túi Thanh Xà, Tiền Trang Làng Lá, Cây Rung Tiền, Thập Vĩ Tặng Quà, Hộp Bách Biến, Đặc Giá Mỗi Ngày, Cổ Vực Tầm Bảo xử lý thế nào khi hết đợt.
 - Chu kỳ lặp cố định theo tuần/tháng/mùa của từng sự kiện.
-- Nhận tay so với tự gửi qua thư, ngoài các snippet chính thức dùng để đối chiếu.
+- Nhận tay so với tự gửi qua thư.
 
 Không suy ra “còn bảo lưu” chỉ vì một thông báo không nhắc việc xóa vật phẩm.
 
-### Đối chiếu chính thức giới hạn — không phải claim cộng đồng
+### Câu hỏi mở về sự kiện — chưa có nguồn cộng đồng (sửa theo QA Trung #7)
 
-Các điểm sau chỉ xuất hiện trong snippet chính thức khi tìm nguồn cộng đồng. Chúng được ghi để client-auditor kiểm chứng, không đưa vào JSON và không thay thế phần quét bài chính thức của worker khác:
+Bản trước có một đoạn nêu các điểm từ snippet chính thức mà không gắn nhãn nguồn/URL/trích. Lượt sửa D002 **rút toàn bộ khẳng định đó** và chuyển thành câu hỏi kiểm chứng thuần túy dưới đây; báo cáo này không khẳng định điều gì về các điểm này và không đưa chúng vào JSON. Việc trả lời thuộc worker quét bài chính thức (nhãn `official_web_text` kèm URL/trích) hoặc client-auditor (nhãn `client_seen`):
 
-- Vòng Quay có khác biệt tên/giới hạn giữa các đợt cuối 12/2026: một snippet ghi “Vòng Quay Đặc Biệt” với trần lượt rất cao, snippet khác ghi “Vòng quay Vàng” với trần 20 lượt/ngày. Giữ cả hai vế; chưa rõ biến thể khác nhau, đổi luật theo đợt hay lỗi sao chép.
-- Mèo Trả Lễ có snippet mâu thuẫn ngày kết thúc tháng 11/2026. Giữ cả hai vế cho tới khi UI xác nhận.
-- Giá búa Đập Trứng trong snippet cũ và snippet 2025–2026 khác nhau. Đây là khác biệt theo thời kỳ, không gộp thành một quy tắc hiện hành.
-- Một số vật phẩm/điểm được snippet chính thức nói rõ sẽ bị xóa khi hết đợt, trong khi Kẹo/Huy Chương, điểm Hoan Lạc Tầm Bảo và lượt quay chưa thấy quy định tương đương. Không suy ra nhóm sau được bảo lưu.
+- Vòng Quay ở đợt hiện tại tên là gì, trần lượt/ngày và điều kiện nhận lượt ra sao; các đợt khác nhau có đổi tên/giới hạn không?
+- Mèo Trả Lễ của đợt gần nhất kết thúc ngày nào theo UI/bài chính thức có trích dẫn?
+- Giá búa Đập Trứng hiện tại là bao nhiêu; các đợt trước có khác không?
+- Vật phẩm/điểm nào được ghi rõ sẽ bị xóa khi hết đợt, và Kẹo/Huy Chương, điểm Hoan Lạc Tầm Bảo, lượt quay chưa dùng thuộc nhóm nào?
 
 ## Mâu thuẫn quan trọng nhất
 
 1. **Ngọc hợp kích vs Ngọc tập kích:** 2GAME.VN và KisuGame khác tên gọi cho loại ngọc ra mắt cùng đợt. Cần client xác nhận chính tả hiện tại.
-2. **Thần Mộc liên kết Cánh Ninja hay hai hệ riêng:** KisuGame viết “liên kết”, 2GAME.VN liệt kê hai mục riêng. Chưa kết luận quan hệ cơ chế.
+2. **Thần Mộc liên kết Cánh Ninja hay hai hệ riêng:** KisuGame viết “tính năng Thần Mộc độc quyền liên kết […] cánh Ninja” (CM-007, trích đã bổ sung), trong khi 2GAME.VN viết “tính năng Thần Mộc độc quyền, liên kết Linh Thú, cánh Ninja” — ở 2GAME.VN, “liên kết” gắn với Linh Thú và Cánh Ninja là mục liệt kê riêng. Hai cách đặt dấu câu cho hai quan hệ khác nhau; chưa kết luận quan hệ cơ chế, cần client xác nhận.
 3. **Tính độc lập của nguồn:** KisuGame/2GAME.VN có thể cùng dựa vào thông cáo cập nhật; blog Cấm Thuật đăng lại thông báo. Ba nguồn không đồng nghĩa ba kiểm chứng độc lập.
-4. **Sự kiện thay đổi theo đợt:** tên/giới hạn Vòng Quay, ngày Mèo Trả Lễ và giá búa Đập Trứng trong snippet chính thức không nhất quán theo thời gian. Không dùng một đợt suy ra chu kỳ cố định.
+4. **Sự kiện thay đổi theo đợt:** chưa có nguồn cộng đồng đủ điều kiện về tên/giới hạn Vòng Quay, ngày Mèo Trả Lễ, giá búa Đập Trứng hay xóa/bảo lưu vật phẩm; các điểm này đã chuyển thành câu hỏi mở ở Nhóm 4 (QA Trung #7), không còn là khẳng định trong báo cáo này.
 5. **Không có mâu thuẫn số chi phí** vì nguồn cộng đồng đã mở không công bố số lượng nguyên liệu cho các mốc được giao.
 
 ## Câu hỏi kiểm chứng ưu tiên cho client-auditor
@@ -152,7 +160,7 @@ Các điểm sau chỉ xuất hiện trong snippet chính thức khi tìm nguồ
 2. **M07/F107:** Thợ Rèn/Thợ Than có quy tắc giữ, hao hụt, trả lại hoặc mất nguyên liệu khi ghép/nâng thất bại không? Có vật phẩm khóa cấp/bảo hiểm không?
 3. **M08/F038+F047:** Trợ giúp Trận Hình/Nhẫn Đội ghi thứ tự hành động theo Tốc độ và hàng thế nào; phá hòa khi Tốc độ bằng nhau ra sao?
 4. **M01/F047 + M08/F047:** Tooltip kỹ năng/thiên phú có ghi rõ ưu tiên Miễn dịch, Bỏ qua khống chế, Siêu Né, Né Tức Thì, Thiên Thủ, Tử Vong Chủng, Hồi sinh không? Chỉ đọc mô tả, không thử trận.
-5. **M22/F023:** Màn xem trước truyền thừa Cấm Thuật có tỷ lệ thuộc tính chuyển sang, phí, điều kiện và trạng thái sau truyền thừa của hai phía không? Chỉ xem trước, không xác nhận.
+5. **M20/F023:** Màn xem trước truyền thừa Cấm Thuật có tỷ lệ thuộc tính chuyển sang, phí, điều kiện và trạng thái sau truyền thừa của hai phía không? Chỉ xem trước, không xác nhận.
 6. **M02/F088:** Đập Trứng/Shop Kẹo ghi Kẹo, Huy Chương, búa miễn phí còn hay mất sau ngày/đợt thế nào?
 7. **M02/F084:** Vòng Quay hiện ghi tên, loại tiền, trần lượt/ngày và hạn dùng lượt chưa dùng thế nào?
 8. **M03/F069:** Điểm Hoan Lạc Tầm Bảo và bản đồ đang mở dở xử lý thế nào khi hết đợt?
