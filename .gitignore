@@ -13,6 +13,11 @@
 !/reports/
 !/reviews/
 !/templates/
+!/skills/
+!/SUPERPROMPT.md
+!/KNOWLEDGE_PLAN.md
+!/knowledge/
+!/graph/
 **/__pycache__/
 *.pyc
 .env*

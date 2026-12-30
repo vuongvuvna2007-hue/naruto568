@@ -1,6 +1,8 @@
-# Naruto 568Play · Sổ khảo sát client
+# Naruto 568Play · Kho tri thức game
 
-Muse đọc giao diện game và nộp bằng chứng. Codex giao việc, đối chiếu, đặt câu hỏi tiếp theo và cập nhật kho tri thức riêng. Repo này công khai. Chỉ đăng cơ chế game đã loại thông tin cá nhân.
+Mục tiêu là lưu tri thức Naruto 568Play có nguồn, công thức, lịch sử thay đổi và đồ thị để hỗ trợ lựa chọn đội hình, nâng cấp, hoạt động và sự kiện. Muse dùng tài khoản game do chủ dự án cung cấp để khảo sát giao diện. Codex kiểm chứng và biên tập kiến thức vào repo. Repo công khai, hồ sơ cá nhân được giữ ở kênh riêng.
+
+Xem [phạm vi kho tri thức](KNOWLEDGE_PLAN.md), [siêu prompt sau M01](SUPERPROMPT.md) và [skill khảo sát client](skills/client-audit/SKILL.md). Hiện ở giai đoạn thử M01. Chỉ mở chiến dịch toàn diện sau khi Codex duyệt bằng chứng M01 và cập nhật chỉ dẫn trên main.
 
 | Tôi muốn | Mở |
 |---|---|

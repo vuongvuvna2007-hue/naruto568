@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/google-gemini/demolab",
+  "path": "skills/deep-research",
+  "commit": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+  "commit_date": "2026-12-24T15:00:20Z",
+  "upstream_file": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/skills/deep-research/SKILL.md",
+  "installed_path": ".agents/skills/deep-research",
+  "installed_on": "2026-12-30",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "upstream_version": "1.0.0",
+  "license": "Apache-2.0",
+  "git_blob_sha1": "12ceac692576880a05c5aa8204582cc05139ea2b",
+  "sha256": "1eff0251aaba9328e134afab64e5ca145dc22956e3c7b564fc5731f15c0b0c96",
+  "skill_modified": false,
+  "installer": "OpenAI skill-installer/scripts/install-skill-from-github.py",
+  "runtime_note": "This is a research workflow; it does not install or invoke the Gemini API."
+}

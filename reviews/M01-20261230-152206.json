@@ -1,0 +1,6 @@
+{
+  "run": "M01-20261230-152206",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3, 4, 5, 6, 7, 8],
+  "note": "Đạt thử nghiệm M01. Đủ 8 dòng seen có quote nguyên văn, khớp bài 2087 cho Lục Đạo Naruto (kể cả 450 không có % và Siêu Bom Vĩ Thú 1 câu) và đủ số/điều kiện cho Main. Lưu giới hạn mất ký tự dấu qua Ruffle 0.9.0-nightly để đối chiếu chính tả trên client chính thức khi cần. Cho phép mở chiến dịch toàn diện sau khi gộp PR #1, #2 và cập nhật main."
+}

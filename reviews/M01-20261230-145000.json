@@ -1,0 +1,6 @@
+{
+  "run": "M01-20261230-145000",
+  "decision": "again",
+  "accepted_rows": [],
+  "note": "Cần trích nội dung tooltip vào quote để đối chiếu hệ số, hiệu ứng, điều kiện và đơn vị. path cần ghi tên nhân vật game. Làm run bổ sung có giờ mới, giữ PR và báo cáo cũ. Chưa mở chiến dịch toàn diện."
+}
