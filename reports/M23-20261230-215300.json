@@ -1,0 +1,76 @@
+{
+  "run": "M23-20261230-215300",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F027",
+      "at": "2026-12-30T21:54:35+07:00",
+      "path": "Tính Năng → Cây Thế Giới",
+      "kind": "seen",
+      "quote": "Cây Thế Giới; Lúc tham ngộ nhận thêm 20% Exp; Lúc tham ngộ nhận thêm 25% Exp; VIP; Lúc tham ngộ nhận thêm 20% Exp; Mưa; Tưới; Tham ngộ mỗi phút nhận Exp: 2770; Tham ngộ mỗi phút nhận năng lượng: 84; Vật phẩm rớt; Bắt đầu; Mạo Hiểm Búp Bê; Tham dự trò chơi Mạo Hiểm Búp Bê cơ hội nhận thưởng ngàn vạn",
+      "finding": "Tham ngộ Cây Thế Giới nhận Exp và năng lượng mỗi phút, có cộng thêm phần trăm Exp theo nguồn và VIP; không bấm Bắt đầu, Mưa hay Tưới. Số lần Mưa/Tưới hiện có không chép."
+    },
+    {
+      "feature": "F027",
+      "at": "2026-12-30T21:54:57+07:00",
+      "path": "Tính Năng → Cây Thế Giới → trợ giúp",
+      "kind": "seen",
+      "quote": "Chú thích Cây Thế Giới: 1. Nhân vật đạt 2CS 20 cấp mở tính năng, vào Cây Thế Giới tham ngộ nhận nhiều Exp (Nhân vật và Ninja trên trận) và Đạo Cụ; 2. Lúc tham ngộ đồng thời nhận được Năng Lượng Cây Thế Giới, có thể tăng cấp Cây Thế Giới; 3. Cấp Cây Thế Giới tăng có thể tăng Exp nhận được lúc tham ngộ, và nhận đạo cụ phẩm chất cao hơn; 4. Thông qua Tưới và Mưa nhanh chóng nhận nhiều Năng Lượng Cây Thế Giới, cần tiêu Vàng (Lễ Kim vô hiệu); 5. Cây Thế Giới mỗi tăng 10 cấp nhận 1 phần Lễ Bao, không thể lặp lại nhận;",
+      "finding": "Cây Thế Giới mở ở 2CS 20 cấp; tham ngộ cho Exp nhân vật và ninja trên trận cùng đạo cụ, năng lượng dùng tăng cấp cây; Mưa/Tưới tốn Vàng không dùng Lễ Kim; mỗi 10 cấp cây nhận một Lễ Bao không lặp."
+    },
+    {
+      "feature": "F030",
+      "at": "2026-12-30T21:55:26+07:00",
+      "path": "Tính Năng → Cánh Ninja → Cường Hóa",
+      "kind": "seen",
+      "quote": "Cánh Ninja; Cường Hóa; Ảo Hóa; Động Hóa Vũ; Hiển thị cánh hiện tại; Thuộc tính cánh tăng hiệu quả toàn đội; T.Lệ sát thương 40%; T.Lệ miễn thương 40%; Hiệu quả ảo Tốc độ+40%; Lực vật công+30%; Lực Huyền Công+30%; Đã Đầy Cấp; C.Hóa Bạc; C.Hóa Lông Vũ; C.Hóa Nhiều",
+      "finding": "Cánh tăng thuộc tính toàn đội gồm tỉ lệ sát thương và miễn thương; hiệu quả ảo cộng tốc độ, lực vật công và lực huyền công; cường hóa bằng Bạc hoặc Lông Vũ. Cấp sao cá nhân không chép."
+    },
+    {
+      "feature": "F030",
+      "at": "2026-12-30T21:55:42+07:00",
+      "path": "Tính Năng → Cánh Ninja → Ảo Hóa → Cánh Bậc 1",
+      "kind": "seen",
+      "quote": "Cánh Bậc 1; Cánh hạng thấp, sau khi trang bị nhân vật chính nhìn thấy hiệu quả phi hành, tăng thuộc tính toàn đội, thuộc tính PVE và PVP hiệu quả đồng thời. Mỗi ngày tiêu bạc tăng cấp Exp, thông qua PB Động Hóa Vũ thu thập Lông Vũ Ngũ Sắc thay thế tu luyện Vàng, tu luyện Vàng có tỉ lệ bạo kích x2 và x5. Duy trì Vĩnh viễn; Cấp cánh yêu cầu Bậc 1 Sao 3",
+      "finding": "Ảo hóa cánh bậc 1 yêu cầu cánh Bậc 1 Sao 3, duy trì vĩnh viễn, thuộc tính toàn đội hiệu quả cả PvE và PvP; tăng cấp Exp bằng Bạc mỗi ngày hoặc Lông Vũ Ngũ Sắc từ phó bản Động Hóa Vũ, tu luyện Vàng có bạo kích x2 và x5."
+    },
+    {
+      "feature": "F030",
+      "at": "2026-12-30T21:55:46+07:00",
+      "path": "Tính Năng → Cánh Ninja → Động Hóa Vũ",
+      "kind": "seen",
+      "quote": "Thường(Lv.110 mở); Khó(1 CS 1 cấp mở); Ác Mộng(2 CS 1 cấp mở); Auto; Vào; Làm mới",
+      "finding": "Phó bản Động Hóa Vũ mở Thường Lv.110, Khó 1CS 1 cấp, Ác Mộng 2CS 1 cấp; không vào phó bản hay làm mới."
+    },
+    {
+      "feature": "F034",
+      "at": "2026-12-30T21:56:47+07:00",
+      "path": "Tính Năng → Thần Mộc → Nạp Chakra",
+      "kind": "seen",
+      "quote": "Thần Mộc; Nạp Chakra; Thập Vĩ-Biến Đổi Tấn Công; Thuộc Tính Tăng Thêm; Cấp sau; Lực tay +800; Tinh thần +800; Nhạy bén +800; Thể lực +1600; T.Thương +0.4%; M.Thương +0.4%; Hợp kích +0.2%; Cứu viện +0.2%; Thần Thụ tăng thuộc tính PVE (tác dụng tất cả tính năng), mỗi 10 cấp thăng 1 bậc. Dùng trái năng lượng để tăng thêm các thuộc tính.; Nạp Chakra; Nạp Chakra nhiều; Nạp Chakra cao cấp; Nạp Chakra nhanh",
+      "finding": "Thần Mộc nạp Chakra tăng thuộc tính PvE tác dụng mọi tính năng, mỗi 10 cấp thăng một bậc; cấp sau cộng lực tay, tinh thần, nhạy bén, thể lực và tỉ lệ sát thương, miễn thương, hợp kích, cứu viện. Cấp Chakra cá nhân không chép."
+    },
+    {
+      "feature": "F037",
+      "at": "2026-12-30T21:57:12+07:00",
+      "path": "Thanh dưới → Ảo Nghĩa → Sách áo nghĩa",
+      "kind": "seen",
+      "quote": "Sách áo nghĩa; Hoàn thành 1 chương sẽ tăng phẩm chất tướng chính; Hư sách; Đường kiếm áo nghĩa; Lãnh bổng lộc cấp bậc kiếm được; Vượt ải lần đầu kiếm được; Kích hoạt sách thứ 6 mở kỹ năng Thức Tỉnh Áo Nghĩa Địa Hạ Thành; Tu luyện",
+      "finding": "Sách Áo Nghĩa hoàn thành một chương tăng phẩm chất tướng chính; điểm kiếm từ bổng lộc cấp bậc và vượt ải lần đầu; kích hoạt sách thứ 6 mở kỹ năng Thức Tỉnh Áo Nghĩa Địa Hạ Thành."
+    },
+    {
+      "feature": "F037",
+      "at": "2026-12-30T21:57:27+07:00",
+      "path": "Thanh dưới → Ảo Nghĩa → tooltip Hư 3",
+      "kind": "seen",
+      "quote": "Hư 3; Đội trưởng Tỉ lệ Thể lực+1.6; Cần 640000 điểm Áo Nghĩa, 80000 Thức Tỉnh Áo Nghĩa Kích hoạt; Hạn chế đẳng cấp tu luyện Chakra LV.100",
+      "finding": "Điểm Hư 3 tăng tỉ lệ thể lực đội trưởng, cần 640000 điểm Áo Nghĩa và 80000 Thức Tỉnh Áo Nghĩa để kích hoạt, hạn chế cấp tu luyện Chakra Lv.100."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Cây Thế Giới và trợ giúp; Cánh Ninja Cường Hóa, Ảo Hóa, Động Hóa Vũ; Thần Mộc Nạp Chakra; Sách Áo Nghĩa Hư sách và tooltip Hư 3.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng, tab, trợ giúp và rê chuột, không tham ngộ, tưới, mưa, cường hóa, ảo hóa, vào phó bản, nạp chakra hay tu luyện.",
+    "Còn thiếu: giới hạn cấp Cây Thế Giới và chi phí Mưa/Tưới từng lần chưa hiển thị; chi phí cường hóa cánh từng sao chưa đọc vì đã đầy cấp trong lần xem; các chương Áo Nghĩa sau Hư sách chưa lật được bằng nút trang."
+  ]
+}
