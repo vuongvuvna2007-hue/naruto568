@@ -1,0 +1,124 @@
+[
+  {
+    "id": "web-official-batch2-20261230-001",
+    "topic": "Bài 3471 — Noel B/C",
+    "claim": "Bài 3471: Hoạt Động B Trang Bị Noel–Ưu Đãi Ngày và Hoạt Động C Truyền Thuyết Nhận Bảo Tàng đều ghi thời gian 12/12/2026–26/12/2026; hoạt động C ghi dùng búa đập miếng băng nhận mảnh ghép, 3 mảnh ghép giống nhau mỗi đợt nhận Hoa Noel tương ứng.",
+    "quote": "Hoạt Động B: Trang Bị Noel–Ưu Đãi Ngày. Thời gian hoạt động: 00:01:00 12/12/2026 - 23:59:00 26/12/2026 [...] Hoạt Động C: Truyền Thuyết Nhận Bảo Tàng. Thời gian hoạt động: 00:01:00 12/12/2026 - 23:59:00 26/12/2026 [...] - Dùng búa đập miếng băng nhận mảnh ghép, 3 mảnh ghép giống nhau mỗi đợt nhận Hoa Noel tương ứng.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-12-12-2026-3471.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-12",
+    "conflicts": [
+      "published_at=null: bản chữ bài 3471 đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-002",
+    "topic": "Bài 3471 — Nạp Thẻ Trả Lễ",
+    "claim": "Nạp Thẻ Trả Lễ bài 3471 ghi 12–16/12/2026, nạp thẻ nhận thêm 50% giá trị nạp, phần Vàng nhận thêm không tính vào điểm tích lũy Vàng của hệ thống VIP.",
+    "quote": "Nạp thẻ trả thêm 50% Vàng. Thời gian hoạt động: 00:01 12/12/2026 - 23:59 16/12/2026 [...] 1. Trong thời gian hoạt động, nạp thẻ sẽ nhận được thêm 50% giá trị nạp [...] 2. Giá trị nạp nhận thêm Vàng không tính vào điểm tích lũy Vàng của hệ thống VIP",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-12-12-2026-3471.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-12",
+    "conflicts": [
+      "Cuối bài 3471, hai mục Nạp thẻ 1 lần lễ thượng lễ và Đạo cụ cao cấp tích nạp tặng ghi thời gian 07/11/2026–11/11/2026, lệch với đợt 12/12/2026 của bài; giữ nguyên như chữ gốc, không tự sửa tháng."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-003",
+    "topic": "Bài 3463 — Vòng Quay Vàng – Đặc Biệt",
+    "claim": "Bài 3463 mục VÒNG QUAY VÀNG – ĐẶC BIỆT ghi: nạp đủ 500 Vàng nhận 1 lần cơ hội quay Vòng Quay Đặc Biệt, mỗi ngày nhiều nhất 5000 lần; mỗi ngày 1 lần miễn phí Vòng Quay Vật Phẩm; mỗi tiêu đủ 1000 Vàng/Lễ Kim nhận thêm 1 lần Vòng Quay Vật Phẩm, mỗi ngày nhiều nhất 20 lần.",
+    "quote": "VÒNG QUAY VÀNG – ĐẶC BIỆT [...] 1. Trong thời gian, người chơi nạp đủ 500 Vàng nhận 1 lần cơ hội quay Vòng Quay Đặc Biệt, mỗi ngày nhiều nhất có thể nhận 5000 lần. 2. Người chơi mỗi ngày có 1 lần miễn phí cơ hội quay Vòng Quay Vật Phẩm, kịp thời sử dụng. 3. Mỗi tiêu đủ 1000 Vàng/Lễ Kim, nhận thêm 1 lần Vòng Quay Vật Phẩm (mỗi ngày nhiều nhất 20 lần).",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-07-12-2026-3463.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "Mục này trong bài 3463 ghi thời gian 00:01 07/11/2026 - 23:59 11/12/2026, trong khi đầu bài ghi hoạt động 07/12/2026; ngày bắt đầu tháng 11 có thể là lỗi chữ của bài, giữ nguyên và không dùng làm mốc hiệu lực chắc chắn (effective_date=null). Cùng luật tên/trần với bài 3473 claim -018 của PR #3, khác bài 3483 claim -006."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-004",
+    "topic": "Bài 3463 — Đập Trứng",
+    "claim": "Đập Trứng bài 3463 ghi: mỗi ngày 1 búa miễn phí; 1 búa = 300 Vàng; lượng trứng đập là 9; làm mới tiêu phí mỗi lần 200 Vàng; Đập nhiều 1 lần mở toàn bộ trứng, mỗi lần tiêu 2400 Vàng.",
+    "quote": "ĐẬP TRỨNG [...] 1. Trong thời gian event, mỗi ngày có 1 búa miễn phí [...] 2. Sau khi dùng búa miễn phí, tiêu Vàng thay búa, 1 búa = 300 Vàng; 3. Lượng trứng đập là 9 [...] 5. \" Làm mới trứng\" chia 2 loại: làm mới miễn phí (Cần hết CD) và tiêu phí làm mới (Mỗi lần 200 Vàng). 6. Người chơi dùng \" Đập nhiều\" , 1 lần mở toàn bộ trứng, mỗi lần tiêu 2400 Vàng.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-07-12-2026-3463.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "Mục Đập Trứng bài 3463 ghi thời gian 07/11/2026–11/12/2026, lệch tháng so với đầu bài 07/12/2026; giữ nguyên, effective_date=null."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-005",
+    "topic": "Bài 3457 — Nạp Tranh Mua",
+    "claim": "Bài 3457 (đăng 01/12/2026) mục NẠP TRANH MUA ghi thời gian 02–06/12/2026; mỗi loại đạo cụ hạn lần mua/nhận 1 lần; mua đạo cụ không thể dùng Lễ Kim.",
+    "quote": "Ngày đăng: 01-12-2026 [...] NẠP TRANH MUA [...] Thời gian hoạt động: 00:01 02/12/2026 - 23:59 06/12/2026 [...] - Mỗi loại đạo cụ hạn lần mua/ nhận 1 lần. - Mua đạo cụ không thể dùng Lễ Kim.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-01",
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-02",
+    "conflicts": [],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-006",
+    "topic": "Bài 3457 — Mì Ramen Ichiraku",
+    "claim": "Mì Ramen Ichiraku bài 3457 ghi 02–11/12/2026, có 3 loại mì (Mì Thường, Mì Đặc Biệt, Mì Rau Củ) tương ứng mảnh Trang Bị, mảnh Trang Sức, mảnh Ninja; shop đổi có Ryo, Trang sức trống, Trang bị trống.",
+    "quote": "MÌ RAMEN ICHIRAKU. Thời gian hoạt động: 00:01 02/12/2026 - 23:59 11/12/2026 [...] - Có 3 loại mì trong tiệm Ramen Ichiraku: Mì Thường, Mì Đặc Biệt, Mì Rau Củ. [...] - Mì thường: Mảnh Trang Bị [...] - Mì đặc biệt: Mảnh Trang Sức [...] - Mì rau củ: Mảnh Ninja [...] - Shop đổi: các vật phẩm hiếm như Ryo, Trang sức trống, Trang bị trống",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-01",
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-02",
+    "conflicts": [],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-007",
+    "topic": "Bài 3457 — Nạp Thẻ Trả Lễ",
+    "claim": "Nạp Thẻ Trả Lễ bài 3457 ghi 02–06/12/2026, nạp thẻ nhận thêm 50% giá trị nạp, phần Vàng nhận thêm không tính vào điểm tích lũy Vàng của hệ thống VIP.",
+    "quote": "Nạp thẻ trả thêm 50% Vàng. Thời gian hoạt động: 00:01 02/12/2026 - 23:59 06/12/2026 [...] 1. Trong thời gian hoạt động, nạp thẻ sẽ nhận được thêm 50% giá trị nạp [...] 2. Giá trị nạp nhận thêm Vàng không tính vào điểm tích lũy Vàng của hệ thống VIP",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-01",
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-02",
+    "conflicts": [
+      "Cuối bài 3457 mục Nạp thẻ 1 lần lễ thượng lễ ghi 07/11/2026–11/11/2026, lệch đợt 02/12/2026; giữ nguyên."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  },
+  {
+    "id": "web-official-batch2-20261230-008",
+    "topic": "Bài 3473 phần cuối — Đạo cụ cao cấp tích nạp tặng",
+    "claim": "Phần cuối bài 3473 (dòng 449–464 trong bản chữ) mục Đạo cụ cao cấp tích nạp tặng ghi ví dụ: nạp 1000 Vàng trước nhận lễ bao một lần 1000 Vàng và tích lũy 1000 Vàng; tiếp tục nạp đạt 10000 Vàng nhận lễ bao một lần 10000 Vàng, tích lũy lễ bao 5000 Vàng và tích lũy lễ bao 10000 Vàng; phần thưởng phát qua Hộp Thư, phát ngay lập tức.",
+    "quote": "Đạo cụ cao cấp tích nạp tặng [...] 1. Phần thưởng hoạt động tích lũy nhận được, ví dụ: Người chơi A nạp 1000 Vàng trước, có thể nhận lễ bao một lần 1000 Vàng*1, tích lũy 1000 Vàng*1, sau đó người chơi A tiếp tục nạp đạt 10000 Vàng, có thể nhận lễ bao một lần 10000 Vàng*1, tích lũy lễ bao 5000 Vàng *1, tích lũy lễ bao 10000 Vàng*1. 2. Phần thưởng sẽ phát qua hình thức Hộp Thư [...] - Thời gian phát thưởng: phát ngay lập tức.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-17-12-2026-3473.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-16",
+    "accessed_at": "2026-12-30T18:13:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét bù D002 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429 trong phần này), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-17",
+    "conflicts": [],
+    "client_check_question": "Client có hiển thị đúng tên hoạt động, mốc thời gian và điều kiện như bài web này không?"
+  }
+]
