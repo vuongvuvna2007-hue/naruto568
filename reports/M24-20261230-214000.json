@@ -1,0 +1,84 @@
+{
+  "run": "M24-20261230-214000",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F032",
+      "at": "2026-12-30T21:40:30+07:00",
+      "path": "Tính Năng → Liên Kết Linh Thú → Trợ thủ 1",
+      "kind": "seen",
+      "quote": "Liên Kết Linh Thú; Trợ thủ 1; Trợ thủ 2; Trợ thủ 3; Trợ thủ 4; Trợ thủ 5; Trợ Thủ 1 Siêu cấp liên kết 5/5",
+      "finding": "Liên Kết Linh Thú chia năm nhóm Trợ thủ, mỗi nhóm năm tổ hợp; nhóm Trợ Thủ 1 ghi siêu cấp liên kết đủ năm tổ hợp."
+    },
+    {
+      "feature": "F032",
+      "at": "2026-12-30T21:40:30+07:00",
+      "path": "Tính Năng → Liên Kết Linh Thú → hiệu quả kích hoạt",
+      "kind": "seen",
+      "quote": "Kích hoạt tùy ý 1 cái liên kết tổ hợp; Tăng hàng đầu 10% tỉ lệ miễn thương; Kích hoạt tùy ý 2 cái liên kết tổ hợp; Tăng hàng giữa 10% tỉ lệ sát thương; Kích hoạt tùy ý 3 cái liên kết tổ hợp; Tăng hàng sau 5% tỉ lệ cứu viện; Kích hoạt tùy ý 4 cái liên kết tổ hợp; Tăng hàng giữa 5% tỉ lệ hợp kích; Kích hoạt tùy ý 5 cái liên kết tổ hợp; Tăng toàn quân 10% tỉ lệ sát thương",
+      "finding": "Siêu cấp Trợ Thủ 1 tăng theo số tổ hợp: miễn thương hàng đầu, sát thương và hợp kích hàng giữa, cứu viện hàng sau, sát thương toàn quân."
+    },
+    {
+      "feature": "F032",
+      "at": "2026-12-30T21:40:45+07:00",
+      "path": "Tính Năng → Liên Kết Linh Thú → Đội 1 → Xem",
+      "kind": "seen",
+      "quote": "Tên; Mỹ Nhân Ngư; Bảo Nữ; Mông Chi Chủ; Trạng thái; Đã chiêu mộ; Nguồn gốc; Tình bạn 100; Tặng quà; Linh Thạch Lam; Linh Thạch Tím; Linh Thạch Vàng; Linh Thạch Đỏ",
+      "finding": "Chi tiết tổ hợp linh thú liệt kê tên, trạng thái đã chiêu mộ, nguồn gốc và Tình bạn; tăng bằng tặng quà hoặc Linh Thạch Lam, Tím, Vàng, Đỏ."
+    },
+    {
+      "feature": "F041",
+      "at": "2026-12-30T21:42:03+07:00",
+      "path": "Thanh dưới → Vĩ Thú → Tụ hồn",
+      "kind": "seen",
+      "quote": "Thú triệu hồi; Tụ hồn; Huyễn hóa; Luyện hồn; Hồn Trận; Vĩ thú có thuộc tính thêm cho nhẫn giả ở Đấu Trường, Tranh bá làng lá, Săn bắt Thú Linh, Phản Nhẫn đột kích. Mỗi cấp 10 huyễn hóa 1 lần",
+      "finding": "Vĩ Thú cộng thuộc tính cho nhẫn giả ở Đấu Trường, Tranh bá làng lá, Săn bắt Thú Linh và Phản Nhẫn đột kích; mỗi 10 cấp huyễn hóa một lần."
+    },
+    {
+      "feature": "F041",
+      "at": "2026-12-30T21:42:52+07:00",
+      "path": "Thanh dưới → Vĩ Thú → Huyễn hóa",
+      "kind": "seen",
+      "quote": "Tiên·5 Vĩ Mục; Tiên·6 Vĩ Tê; Tiên·7 Vĩ Trọng; Tiên·8 Vĩ Ngưu; Tiên·9 Vĩ Yêu Hồ; Tiên·10 Vĩ Đồng; Huyễn hóa",
+      "finding": "Huyễn hóa liệt kê các dạng Tiên vĩ thú từ 5 đến 10 đuôi trong trang xem này."
+    },
+    {
+      "feature": "F041",
+      "at": "2026-12-30T21:42:48+07:00",
+      "path": "Thanh dưới → Vĩ Thú → Hồn Trận",
+      "kind": "seen",
+      "quote": "Xà Bàn Trận Lv. 40; Cấp Tân Thủ; Hiển thị Hồn Trận sau cùng; Ngư Lân Trận Lv. 40; Cấp Nhẫn; Phương Viên Trận Lv. 40; Cấp Ảnh; Kỹ năng: Kỹ Năng Xà Bàn Trận I; Kỹ năng: Kỹ Năng Ngư Lân Trận; Kỹ năng: Kỹ Năng Phương Viên; Thuộc tính Hồn Trận tăng thêm; Dùng; Phụ Hồn; Sau khi mở Hồn Trận, bất kể dùng hay không, thuộc tính Hồn Trận tăng thêm đều hiệu quả",
+      "finding": "Hồn Trận có các trận theo cấp Tân Thủ, Nhẫn, Ảnh kèm kỹ năng riêng; thuộc tính tăng thêm hiệu quả dù trận có đang dùng hay không sau khi đã mở."
+    },
+    {
+      "feature": "F044",
+      "at": "2026-12-30T21:43:18+07:00",
+      "path": "Thanh dưới → Thông Linh Thú → Thông linh trận",
+      "kind": "seen",
+      "quote": "Thông linh thú; Thông linh trận; Thông linh thú; Bồi dưỡng; Tiến hóa; Tu luyện; Nuốt; Tổng thuộc tính linh thú=100% thuộc tính Linh thú chủ chiến+thuộc tính thú phụ, thuộc tính thú phụ=tổng thuộc tính thú phụ và % còn lại (1 con 20%, 2 con 25%, 3 con 30%, 4 con 40%); Kéo pet vào trận tăng thuộc tính; Khế Ước Thông Linh",
+      "finding": "Tổng thuộc tính bằng 100% thú chủ chiến cộng phần thú phụ theo tỉ lệ 20/25/30/40% tùy số thú phụ từ 1 đến 4; không kéo pet hay khế ước."
+    },
+    {
+      "feature": "F044",
+      "at": "2026-12-30T21:43:33+07:00",
+      "path": "Thanh dưới → Thông Linh Thú → Thông linh thú",
+      "kind": "seen",
+      "quote": "Jiraiya; Chủ; Bỏ theo sau; Bỏ; Giới thiệu; Thuộc tính gia thành; Trang bị kĩ năng; Click xem thuộc tính pet",
+      "finding": "Trang thú chủ hiện thuộc tính gia thành và ô trang bị kĩ năng; có nút bỏ theo sau nhưng không bấm."
+    },
+    {
+      "feature": "F044",
+      "at": "2026-12-30T21:43:44+07:00",
+      "path": "Thanh dưới → Thông Linh Thú → Nuốt",
+      "kind": "seen",
+      "quote": "Thú nuôi nuốt; Thú nuôi bị nuốt; EXP có thể nhận 0; Nuốt; Tiêu 0 Bạc nuốt thường; Tiêu 0 Vàng nuốt cường lực; Chọn Thông Linh Thú bị nuốt và nuốt",
+      "finding": "Nuốt chuyển EXP từ thú bị nuốt sang thú nuốt, có nuốt thường tốn Bạc và nuốt cường lực tốn Vàng; chưa chọn thú nên phí hiển thị 0."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Liên Kết Linh Thú Trợ thủ 1 và chi tiết Đội 1; Vĩ Thú Tụ hồn, Huyễn hóa, Hồn Trận; Thông Linh Thú Thông linh trận, Thông linh thú, Nuốt.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng, tab và Xem, không tặng quà, tụ hồn, huyễn hóa, dùng trận, kéo pet hay nuốt.",
+    "Còn thiếu: kỹ năng chủ động của Vĩ Thú trong trận chưa có mô tả trực tiếp; tỉ lệ truyền EXP khi Nuốt thông linh thú chưa hiển thị khi chưa chọn thú; điều kiện mở Trợ thủ 2-5 chưa đọc."
+  ]
+}
