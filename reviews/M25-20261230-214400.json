@@ -1,0 +1,6 @@
+{
+  "run": "M25-20261230-214400",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3, 4, 5, 6, 7, 8],
+  "note": "Chốt M25 (F040/F046/F062, 8/8 dòng đạt, 0 blocked, CI xanh sau 2 lần sửa, đủ môi trường Basilisk+Flash): F040 mở NV chính cấp 29, Pháp khí bậc 12 mốc 3/7/10, Phù chuyển hoán, không mặc vượt phẩm chất; F046 đạo cụ đổi EXP mất vĩnh viễn, điều kiện 3 lần CS (Lv120+100 / 1CS50 / 2CS50); F062 sự kiện 27-31/12/2026 (đã sửa bỏ số ô Chakra và ghi rõ 100/500 chưa có đơn vị)."
+}
