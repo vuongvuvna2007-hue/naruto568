@@ -1,0 +1,6 @@
+{
+  "run": "M13-20261230-215900",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3],
+  "note": "Chốt M13 bonus (F048, duyệt 3/4 dòng [1,2,3], đủ môi trường Basilisk+Flash): Đấu Trường mở cấp 24, tối đa 100 lượt/ngày, đóng băng 5 phút xóa bằng Vàng, giãn cách 10 đối thủ (top 100 cách 1, 101-200 cách 2, >200 cách 3), thắng hạng cao lấy hạng cũ & thua giảm 1, chốt thưởng 19:30 theo hạng ngày trước. Dòng 4 (F105) blocked vì UI Đấu Trường không có nhãn chiến báo/thứ tự ra đòn."
+}
