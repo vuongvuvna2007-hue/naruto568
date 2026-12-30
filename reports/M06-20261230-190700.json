@@ -1,0 +1,24 @@
+{
+  "run": "M06-20261230-190700",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {"feature":"F065","at":"2026-12-30T19:07:49+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Kukuo-Han → nguyên liệu ô 1","kind":"seen","quote":"Kukuo-Han | Cấp dùng: 1 | Rương chọn tướng SS+ Huyền Thoại | số lượng trên ô: 1","finding":"Nguyên liệu thứ nhất của Kukuo-Han kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:07:52+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Kukuo-Han → nguyên liệu ô 2","kind":"seen","quote":"Mảnh Ninja Bậc SSS | Cấp sử dụng: 106 cấp | Nguyên liệu dùng trong tính năng Thí Nghiệm Biến Đổi. | số lượng trên ô: 500","finding":"Nguyên liệu thứ hai của Kukuo-Han kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:07:55+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Kukuo-Han → nguyên liệu ô 3","kind":"seen","quote":"Chakra-Huyền Thoại | Cấp sử dụng: 106 cấp | Nguyên liệu dùng trong tính năng Thí Nghiệm Biến Đổi. | số lượng trên ô: 700","finding":"Nguyên liệu thứ ba của Kukuo-Han kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:08:13+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Kukuo-Han → nguyên liệu ô 4","kind":"seen","quote":"Rương Chakra Bậc Cao Ngẫu Nhiên | Cấp sử dụng: 106 cấp | số lượng trên ô: 90","finding":"Nguyên liệu thứ tư của Kukuo-Han kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:08:47+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → cuộn danh sách đầu ra","kind":"seen","quote":"Gai Cực Hạn | Cấp sử dụng: 1 cấp","finding":"Gai Cực Hạn nằm trong danh mục Ninja SSS."},
+    {"feature":"F065","at":"2026-12-30T19:09:17+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Gai Cực Hạn → nguyên liệu ô 1","kind":"seen","quote":"Gai Cực Hạn | Cấp dùng: 1 | Rương chọn tướng SS+ Huyền Thoại | số lượng trên ô: 3","finding":"Nguyên liệu thứ nhất của Gai Cực Hạn kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:09:21+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Gai Cực Hạn → nguyên liệu ô 2","kind":"seen","quote":"Mảnh Ninja Bậc SSS | Cấp sử dụng: 106 cấp | Nguyên liệu dùng trong tính năng Thí Nghiệm Biến Đổi. | số lượng trên ô: 700","finding":"Nguyên liệu thứ hai của Gai Cực Hạn kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:09:24+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Gai Cực Hạn → nguyên liệu ô 3","kind":"seen","quote":"Chakra-Huyền Thoại | Cấp sử dụng: 106 cấp | Nguyên liệu dùng trong tính năng Thí Nghiệm Biến Đổi. | số lượng trên ô: 900","finding":"Nguyên liệu thứ ba của Gai Cực Hạn kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:09:46+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → Gai Cực Hạn → nguyên liệu ô 4","kind":"seen","quote":"Rương Chakra Bậc Cao Ngẫu Nhiên | Cấp sử dụng: 106 cấp | số lượng trên ô: 300","finding":"Nguyên liệu thứ tư của Gai Cực Hạn kèm số lượng trên ô."},
+    {"feature":"F065","at":"2026-12-30T19:10:32+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SS+ Đặc Biệt → kiểm kê đầu ra","kind":"seen","quote":"Orochimaru Ất Tỵ | Indra-Ashura | Sasuke-Itachi | Yugao-Hayate","finding":"Kiểm kê đầu ra Ninja SS+ Đặc Biệt, không thấy Gai Cực Hạn trong danh mục này."},
+    {"feature":"F065","at":"2026-12-30T19:11:57+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SS → kiểm kê đầu ra","kind":"seen","quote":"Otsutsuki Toneri | Otsutsuki Isshiki | Baryon-Kurama | Minato-Kurama | Akatsuki Itachi | Kawaki","finding":"Kiểm kê đầu ra Ninja SS, không thấy Gai Cực Hạn trong danh mục này."},
+    {"feature":"F065","at":"2026-12-30T19:12:55+07:00","path":"Thí Nghiệm Biến Đổi → Ghép → Ninja SSS → kiểm kê đầu ra","kind":"seen","quote":"Kabuto Snake Sage | Hinata-The Last | Chomei-Fuu | Kukuo-Han | Madara Nguyệt Nhẫn | Gai Cực Hạn","finding":"Kiểm kê các đầu ra Ninja SSS đã đọc được tên, gồm Kukuo-Han và Gai Cực Hạn."}
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang đã mở: Thí Nghiệm Biến Đổi tab Ghép, danh mục Ninja SSS, Ninja SS+ Đặc Biệt, Ninja SS; đã cuộn danh sách đầu ra của cả ba danh mục tới cuối.",
+    "Một đầu ra Ninja SSS nằm giữa Kabuto Snake Sage và Hinata-The Last chưa đọc được tên vì tooltip bị cắt phía trên; không ảnh hưởng công thức Kukuo-Han và Gai Cực Hạn.",
+    "Tên nguyên liệu ô thứ nhất đọc từ tooltip bị cắt mép trên; phần chữ còn lại khớp Rương chọn tướng SS+ Huyền Thoại."
+  ]
+}
