@@ -1,0 +1,6 @@
+{
+  "run": "M02-20261230-163524",
+  "decision": "again",
+  "accepted_rows": [1, 5, 7, 8],
+  "note": "Duyệt dòng 1, 5, 7, 8 (Basilisk/Flash rõ dấu). Chưa duyệt dòng 2 (chưa tách giá chung với số hiển thị 2400), dòng 3 (quote thiếu mục 1–6 của F088 Chi tiết), dòng 6 (suy loại tiền từ lịch sử SV), dòng 4 và 9 (blocked). Làm run M02 bổ sung: chép quote mục 1–6 F088 Chi tiết (kiểm giá làm mới 100/200 Vàng và bảo lưu Kẹo), thử mở lại Shop Kẹo và tab Quay Vật Phẩm, thêm dòng kiểm kê tab/trang."
+}

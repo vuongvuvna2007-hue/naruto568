@@ -4,35 +4,43 @@
 
 ## Trạng thái đợt hiện tại
 
-- `dispatch_id`: `D001-20261230-1645`
-- `updated_at`: `2026-12-30T16:45:00+07:00`
+- `dispatch_id`: `D002-20261230-1700`
+- `updated_at`: `2026-12-30T17:00:00+07:00`
 - `updated_by`: `vuongnguyen16`
 - `campaign_status`: `ACTIVE`
 - `client_limits`: tối đa `40` quan sát / `45` phút mỗi PR `muse/<run>`, `1 PR = 1 mã M`
 - `trusted_dispatch_authors`: `vuongvuvna2007-hue`, `vuongnguyen16`
 
+## Kết quả đợt trước (`D001-20261230-1645`)
+
+- **PR #5 (`M02-20261230-163524`):** Đã merge giữ lịch sử; `reviews/M02-20261230-163524.json` ghi `decision: "again"`, `accepted_rows: [1, 5, 7, 8]`. Môi trường `Basilisk + Flash NPAPI 32.0.0.371` hiển thị rất rõ dấu tiếng Việt — **ưu tiên giữ môi trường này cho `client-auditor`!**
+- **PR #6 (`images-2085/2091`, 171 ảnh):** Đã merge vào `research-inbox/` (kèm ghi chú còn thiếu ngày bài/ngày trích trong JSON và chưa đối chiếu client).
+- **PR #7 (`qa-crosscheck-20261230.md`):** Đã merge vào `research-inbox/`.
+- **PR #3 (`web-official-20261230`):** **CHƯA MERGE** — giữ mở chờ `web-archaeologist` sửa theo comment duyệt/QA.
+- **PR #4 (`community-mechanics-20261230`):** **CHƯA MERGE** — giữ mở chờ `mechanics-researcher` sửa theo comment duyệt/QA.
+
 ## Quy tắc chống chạy thừa (Idempotency)
 
 Mỗi chu kỳ lịch, Muse Coordinator thực hiện theo thứ tự:
 1. Kiểm tra `dispatch_id`, các PR đang mở (`state=open`), `reports/`, `reviews/` và `research-inbox/` trên `main`.
-2. Nếu mọi đầu việc trong bảng đợt `D001-20261230-1645` đều **đã có PR đang mở** hoặc **đã merge xong vào `main`** → kết thúc ngay với thông báo `"No new work for D001-20261230-1645"`, không tạo nhánh hay PR trùng.
-3. Chỉ chạy những phần còn thiếu hoặc được ghi rõ `again` trong `reviews/` / mục yêu cầu bổ sung bên dưới.
+2. Nếu mọi đầu việc trong bảng đợt `D002-20261230-1700` đều **đã sửa/có PR đang mở mới** hoặc **đã merge xong vào `main`** → kết thúc ngay với thông báo `"No new work for D002-20261230-1700"`, không tạo nhánh hay PR trùng.
+3. Không sửa đè báo cáo lịch sử đã merge; với PR #3 và PR #4 đang mở, đẩy commit sửa trực tiếp trên chính nhánh cũ của từng PR đó.
 
-## Phân công Swarm + Boost · Đợt `D001-20261230-1645`
+## Phân công Swarm + Boost · Đợt `D002-20261230-1700`
 
 | Worker | Chế độ | Phạm vi được giao | Quy cách nhánh / PR / Thư mục |
 |---|---|---|---|
-| `client-auditor` | **ĐỘC QUYỀN CLIENT** (tối đa 01 phiên game duy nhất tại mọi thời điểm; nếu có phiên M02 đang chạy thì chờ xong mới chạy tiếp) | Chạy tuần tự liên hoàn các mã chưa có PR mở trong `QUEUE.md`: ưu tiên hoàn tất cụm sự kiện `M02`, `M03`, `M04` rồi nối thẳng sang `M05`, `M06`, `M07`... Theo `skills/client-audit/SKILL.md`: mở mọi tab an toàn, cuộn tới cuối, đọc trợ giúp & tooltip, giữ nguyên chữ gốc khi Ruffle mất dấu/ký tự (ghi `[không đọc rõ]`, không tự thêm `%`) và ghi rõ phiên bản môi trường trong `remaining`. | `muse/<run>` → `[Muse] <run>` → duy nhất `reports/<run>.json` (bắt buộc qua `python tools/muse.py check`, tối đa `40` dòng / `45` phút) |
-| `web-archaeologist` | **Song song** (tuyệt đối không chạm client) | Quét bài Tin tức & Sự kiện trên `https://naruto.568play.vn` từ `12/2026` trở đi (sau `3483`/`3485`); chuỗi bản vá thiếu `07/2022–01/2025`; cẩm nang `Lv 21–69`, vùng bài ID `80–177`; bài chính thức về `Shop Chuyên Biệt`, `Chợ Thần Bí (5 Shop)`, `Cổ Thần Chi Lộ`, `Bí Thuật`, `Cấm Thuật`, `Thần Dụ`, `Tiên Nhân Bảo Cụ`, `Bát Môn`. Gắn nhãn `official_web_text`, kèm URL, ngày đăng và câu trích gốc. | `research/web-official-YYYYMMDD` → `[Research] Web official patches & guides YYYYMMDD` → `research-inbox/web-official-YYYYMMDD.{md,json}` |
-| `image-transcriber` | **Song song** (tuyệt đối không chạm client) | Trích xuất trực quan chỉ số từ ảnh gốc trên `naruto.568play.vn`: bài `2085` (60 dòng/ảnh Thông Linh Thú, lưu ý lặp nhãn số 52) và bài `2091` (~111 ảnh Trang bị & Trang sức, ưu tiên từ các bộ mới nhất như Eida, Boruto-Uzuhiko, Daemon, Thập Vĩ, Neji-Hyuga trở về trước). Gắn nhãn `official_web_image`; chỗ mờ/cắt ghi `[không đọc rõ]`, cấm bịa số hoặc tự thêm `%`. | `research/official-images-YYYYMMDD` → `[Research] Official image stats 2085 & 2091 YYYYMMDD` → `research-inbox/images-2085-tlt.json`, `research-inbox/images-2091-equip.json`, `research-inbox/images-summary-YYYYMMDD.md` |
-| `mechanics-researcher` | **Song song** (tuyệt đối không chạm client) | Nghiên cứu nguồn cộng đồng công khai (diễn đàn, YouTube có timestamp `mm:ss`) về: chiến đấu PvE/PvP (thứ tự theo Tốc độ & hàng, nộ, ưu tiên Miễn dịch/Bỏ qua khống chế/Siêu Né/Né Tức Thì/Thiên Thủ/Tử Vong Chủng/Hồi sinh); bảng truyền thừa/hao hụt khi đổi tướng; mốc chi phí Ngọc cấp 13–17 (2025 vs 2026) và các hệ nâng cấp; chu kỳ sự kiện & bảo lưu vật phẩm. Mọi khẳng định gắn nhãn `community_unverified_on_client`, giữ cả hai vế khi nguồn mâu thuẫn. | `research/community-mechanics-YYYYMMDD` → `[Research] Community mechanics & formulas YYYYMMDD` → `research-inbox/community-mechanics-YYYYMMDD.{md,json}` |
-| `qa-verifier` | **Phản biện đối kháng Boost** (không chạm client) | Kích hoạt khi có PR từ các worker 1–4. Rà 100% quyền riêng tư; kiểm `finding` khớp `quote` (không tự thêm `%` hoặc sửa chữ mất dấu Ruffle); đối chiếu chéo 4 tầng nguồn (`client_seen` / `official_web_text` / `official_web_image` / `community_unverified_on_client`); chỉ ra mâu thuẫn ảnh hưởng quyết định chi tài nguyên và lỗi làm ẩu. | `research/qa-crosscheck-YYYYMMDD` → `[Research] Swarm QA cross-check YYYYMMDD` → `research-inbox/qa-crosscheck-YYYYMMDD.md` |
+| `client-auditor` | **ĐỘC QUYỀN CLIENT** (tối đa 01 phiên game duy nhất tại mọi thời điểm; ưu tiên dùng `Basilisk + Flash NPAPI 32.0.0.371` rõ dấu) | (1) **Run `M02` bổ sung** theo `reviews/M02-20261230-163524.json`: chép `quote` mục 1–6 của `F088 Chi tiết` (kiểm giá làm mới `100` vs `200` Vàng & câu bảo lưu Kẹo), phân biệt rõ `2400` là giá đập toàn bộ hay trạng thái hiển thị, thử mở lại `Shop Kẹo` và tab `Quay Vật Phẩm` (ghi rõ số lần thử an toàn nếu vẫn bị chặn), bổ sung dòng kiểm kê tổng tab/trang theo `client-audit/SKILL.md`, không suy loại tiền toàn vòng từ lịch sử SV. (2) Sau đó chạy tuần tự liên hoàn sang **`M03`** (`F075/F089/F069`), **`M04`** (`F067/F073/F085`) trước hạn đợt `31/12/2026`, rồi nối tiếp **`M05`** (`F054/F036`), **`M06`** (`F065`), **`M07`** (`F108/F107`), **`M08`** (`F038/F047`). | `muse/<run>` → `[Muse] <run>` → duy nhất `reports/<run>.json` (qua `python tools/muse.py check`, tối đa `40` dòng / `45` phút) |
+| `web-archaeologist` | **Song song** (không chạm client) | (1) **Sửa trực tiếp PR #3** trên nhánh `research/web-official-20261230`: tách claim 1-vế hoặc mở rộng `quote` đủ đỡ mọi số/ngày/điều kiện (QA Cao #1); thêm claim/quote riêng từ bài `3473` về Vòng Quay hoặc hạ vế chưa trích (QA Cao #2); sửa đếm `hai/ba bài`, làm rõ giao tập 29 tiêu đề / 16 URL, ghi chú `accessed_at` lô và `effective_date` bài `845` (QA Trung #9). (2) Nếu đã qua cooldown HTTP `429` (giãn `2–3s/request`, dừng ngay nếu lại `429`): mở PR mới quét bù `3471/3463/3457`, phần cuối `3473`, `/tin-tuc/42`→`/tin-tuc/21`, ID `80–177`, cẩm nang `Lv 21–69`. | Sửa trực tiếp nhánh PR #3; phần quét bù → `research/web-official-batch2-YYYYMMDD` → `[Research] Web official batch 2 YYYYMMDD` → `research-inbox/web-official-batch2-YYYYMMDD.{md,json}` |
+| `mechanics-researcher` | **Song song** (không chạm client) | **Sửa trực tiếp PR #4** trên nhánh `research/community-mechanics-20261230`: bổ sung `quote_or_scene` chứa cụm liên kết Cánh Ninja cho `CM-007` hoặc hạ claim (QA Cao #3); gắn nhãn/URL/trích hoặc chuyển thành câu hỏi mở cho đoạn snippet chính thức (QA Trung #7); bổ sung inventory tìm kiếm & cảnh báo đồng nhất phiên bản `568E (Funtap)` (QA Trung #8); sửa `M22/F023` → `M20/F023` (QA Trung #11); bỏ hoặc trích ngày `22/12/2020` ở `CM-005/006/008` và đánh dấu trùng lặp nguồn thông cáo (QA Thấp #13). | Sửa trực tiếp nhánh `research/community-mechanics-20261230` |
+| `image-transcriber` | **Song song** (không chạm client) | Tạo 1 PR gọn bổ sung metadata cho `2085`/`2091` (ngày đăng bài nếu trang hiển thị, ngày trích `2026-12-30`, ghi rõ `name` lấy từ nhãn bài viết, kiểm lại ghi chú `[bị cắt]` ở index `24/57/58` bài `2085`), và nếu không dính HTTP `429` thì trích bảng quà trong ảnh của bài `3483` / `3313` (ghi `[không đọc rõ]` chỗ mờ). | `research/images-meta-and-events-YYYYMMDD` → `[Research] Official images metadata & event tables YYYYMMDD` → `research-inbox/images-meta-2085-2091-YYYYMMDD.json` (kèm bảng `3483`/`3313` nếu tải được) |
+| `qa-verifier` | **Phản biện đối kháng Boost** (không chạm client) | Kích hoạt sau khi PR #3/#4 có commit sửa mới và xuất hiện PR đợt `D002` (`M02` bổ sung, `M03+`, `web-official-batch2`, `images-meta`). Kiểm lại toàn bộ lỗi Cao/Trung của `D001`, rà 100% quyền riêng tư, kiểm `muse.py check` cho mọi PR `muse/*`, đối chiếu chéo 4 tầng nguồn và xuất báo cáo mới. | `research/qa-crosscheck-d002-YYYYMMDD` → `[Research] Swarm QA cross-check D002 YYYYMMDD` → `research-inbox/qa-crosscheck-d002-YYYYMMDD.md` |
 
 ## Ghi chú ưu tiên từ vòng duyệt trước
 
-- `M01` đã được duyệt đạt (`reviews/M01-20261230-152206.json`). Khi thuận tiện trên client chính thức (không phải Ruffle), có thể ghi chú lại để đối chiếu chính tả danh sách miễn dịch `Main` và tìm nơi khác mô tả hệ số của `Siêu Bom Vĩ Thú` (nếu có).
-- `M02` (`F088 Đập Trứng` + `F084 Vòng Quay`) và `M03`–`M04` cần hoàn tất sớm trước hạn đợt `31/12/2026`.
+- `M01` đã `accepted` (`reviews/M01-20261230-152206.json`). Khi có dịp xem trên client chính thức (Flash/Basilisk thay vì Ruffle), đối chiếu lại chính tả danh sách miễn dịch `Main` và tìm nơi khác mô tả hệ số `Siêu Bom Vĩ Thú` (nếu có).
+- Ưu tiên hoàn tất `M02` bổ sung, `M03` (`F075/F089/F069`), `M04` (`F067/F073/F085`) trước hạn đợt `31/12/2026`.
 
 ## Bàn giao đợt kế tiếp (Antigravity)
 
-Khi có PR mới từ `vuongvuvna2007-hue`, Antigravity sẽ tự kiểm tra quyền riêng tư & bằng chứng, đăng nhận xét duyệt, merge PR đạt bằng `--merge` (giữ nguyên lịch sử), cập nhật `reviews/<run>.json`, tích hợp tri thức cục bộ và nâng `dispatch_id` sang `D002-...` trên `main`.
+Khi PR #3/#4 được sửa xong hoặc có PR mới từ `vuongvuvna2007-hue`, Antigravity sẽ tự kiểm tra, đăng nhận xét duyệt, merge PR đạt bằng `--merge`, cập nhật `reviews/`, tích hợp cục bộ vào `d:/naruto568` và nâng `dispatch_id` sang `D003-...` trên `main`.
