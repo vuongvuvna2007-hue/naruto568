@@ -1,0 +1,160 @@
+{
+  "run": "M03-20261230-165439",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F075",
+      "at": "2026-12-30T16:57:27+07:00",
+      "path": "Event → Nạp Trả Lễ",
+      "kind": "seen",
+      "quote": "Thời gian: 30/12/2026 00:01~30/12/2026 23:58 Trong thời gian event nạp 1 lần đạt mức chỉ định, nhận trả lễ Vàng. Note: 1. Vàng trả lễ của mỗi mốc mức độ nạp 1 lần đều chỉ tham gia 1 lần!2. Vàng trả lễ sẽ phát qua thư.3. Vàng trả lễ không tham dự event khác và kinh nghiệm VIP.",
+      "finding": "Bảng Nạp trả lễ chỉ ghi một ngày 30/12/2026 00:01~23:58, tính theo nạp 1 lần đạt mốc, mỗi mốc chỉ tham gia 1 lần, Vàng trả lễ phát qua thư và không tham dự event khác, không tính kinh nghiệm VIP."
+    },
+    {
+      "feature": "F075",
+      "at": "2026-12-30T16:57:27+07:00",
+      "path": "Event → Nạp Trả Lễ → hàng mốc trên",
+      "kind": "seen",
+      "quote": "Nạp 1 lần 100-199Vàng Tặng thêm 200 Vàng; Nạp 1 lần 200-499Vàng Tặng thêm 1600 Vàng; Nạp 1 lần 500-999Vàng Tặng thêm 4000 Vàng; Nạp 1 lần 1000-1999Vàng Tặng thêm 8000 Vàng; Nạp 1 lần 2000-4999Vàng Tặng thêm 4000 Vàng",
+      "finding": "Năm mốc đầu tặng thêm lần lượt 200, 1600, 4000, 8000 và 4000 Vàng; mốc 2000-4999 Vàng ghi tặng thêm ít hơn mốc 1000-1999 Vàng, giữ nguyên số hiển thị, không tự sửa."
+    },
+    {
+      "feature": "F075",
+      "at": "2026-12-30T16:57:27+07:00",
+      "path": "Event → Nạp Trả Lễ → hàng mốc dưới",
+      "kind": "seen",
+      "quote": "Nạp 1 lần 5000-9999Vàng Tặng thêm 30000 Vàng; Nạp 1 lần 10000-19999Vàng Tặng thêm 60000 Vàng; Nạp 1 lần 20000-29999Vàng Tặng thêm 120000 Vàng; Nạp 1 lần 30000-49999Vàng Tặng thêm 60000 Vàng; Nạp 1 lần 100000-999999Vàng Tặng thêm 200000 Vàng",
+      "finding": "Năm mốc sau tặng thêm lần lượt 30000, 60000, 120000, 60000 và 200000 Vàng; bảng không hiện mốc 50000-99999 Vàng và mốc 30000-49999 ghi tặng thêm ít hơn mốc 20000-29999, giữ nguyên số hiển thị."
+    },
+    {
+      "feature": "F075",
+      "at": "2026-12-30T16:57:27+07:00",
+      "path": "Event → Nạp Trả Lễ → ghi chú dưới bảng",
+      "kind": "seen",
+      "quote": "Note: Vàng trả lễ mỗi mốc đều chỉ tham gia 1 lần, cùng 1 mốc nạp 2 lần không thể nhận trả lễ lần nữa.",
+      "finding": "Ghi chú đỏ dưới bảng lặp lại trần mỗi mốc chỉ tham gia 1 lần, nạp lần hai cùng mốc không nhận trả lễ nữa; bảng không ghi cách cộng dồn nhiều mốc khác nhau trong một lần nạp."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T16:58:16+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Giới thiệu",
+      "kind": "seen",
+      "quote": "Hoạt động 1:Nạp thẻ trả lại50% vàng Vàng trả lại nhận ngay qua thư Thời gian 27/12/2026 00:01~31/12/2026 23:58 Còn lại 1 ngày",
+      "finding": "Tab Giới thiệu ghi đợt 27/12/2026 00:01~31/12/2026 23:58, còn lại 1 ngày, và giới thiệu nạp thẻ trả lại 50% vàng nhận ngay qua thư; hai tab mốc bên cạnh lại hiển thị vật phẩm theo mốc, không hiển thị số Vàng của mức 50% này."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T17:00:29+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Giới thiệu → Xem chi tiết",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Bấm nút Xem chi tiết hai lần an toàn và chờ, màn hình không chuyển khỏi tab Giới thiệu; chưa đọc được văn bản giải thích quan hệ giữa mức trả lại 50% vàng ở Giới thiệu và bảng vật phẩm ở hai tab mốc."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T16:58:25+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ 1 lần",
+      "kind": "seen",
+      "quote": "Nạp 1 lần (Vàng) 100~499: 2, 2, 3, 3, 2, 4, 4; 500~999: 5, 5, 1, 1, 4, 8, 8; 1000~1999: 10, 10, 2, 2, 8, 16, 16; 2000~4999: 15, 15, 4, 4, 16, 32, 32",
+      "finding": "Bốn mốc nạp 1 lần đầu, mỗi mốc có 7 ô vật phẩm với số lượng theo thứ tự cột như trích dẫn; đơn vị mốc là Vàng nạp một lần, không phải tích lũy."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T17:00:01+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ 1 lần → cuộn cuối",
+      "kind": "seen",
+      "quote": "Nạp 1 lần (Vàng) 5000~9999: 25, 25, 1, 10, 32, 64, 64; 10000~19999: 50, 50, 2, 20, 64, 128, 128; 20000~999999: 100, 100, 5, 40, 128, 256, 256 Còn lại 1 ngày",
+      "finding": "Cuộn tới cuối tab Nạp thẻ 1 lần có tổng 7 mốc, mốc cao nhất 20000~999999 Vàng; số lượng 7 cột của ba mốc cuối như trích dẫn."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T16:58:59+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ 1 lần → tooltip vật phẩm",
+      "kind": "seen",
+      "quote": "Pháp khí thăng cấp phù; Ngọc Thất Lạc; Trái Tim Kakuzu; Linh Hồn Sự Sống; Mảnh Tướng Địa Ngục Kakuzu; Luyện hồn đan; Thuốc quân lương thấp; Mảnh Tà Ác",
+      "finding": "Rê tooltip xác định tên theo cột: Pháp khí thăng cấp phù, Ngọc Thất Lạc, cột ba là Trái Tim Kakuzu ở mốc 2000~4999 và Linh Hồn Sự Sống ở mốc 10000~19999, rồi Mảnh Tướng Địa Ngục Kakuzu, Luyện hồn đan, Thuốc quân lương thấp, Mảnh Tà Ác."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T17:00:39+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ tích lũy",
+      "kind": "seen",
+      "quote": "Nạp tích lũy 500 Vàng: 1, 1, 1, 1, 1, 1, 1; 1000 Vàng: 1, 1, 1, 1, 2, 2, 2; 2500 Vàng: 1, 1, 1, 1, 3, 3, 3; 5000 Vàng: 1, 1, 1, 1, 4, 4, 4",
+      "finding": "Bốn mốc tích lũy đầu là 500, 1000, 2500 và 5000 Vàng, mỗi mốc 7 ô vật phẩm với số lượng theo thứ tự cột như trích dẫn; đây là bảng tích lũy riêng, không gộp với bảng nạp 1 lần."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T17:01:01+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ tích lũy → cuộn cuối",
+      "kind": "seen",
+      "quote": "Nạp tích lũy 10000 Vàng: 2, 2, 2, 2, 6, 5, 6; 25000 Vàng: 2, 2, 2, 2, 8, 6, 8; 50000 Vàng: 2, 2, 2, 2, 10, 8, 10 Còn lại 1 ngày",
+      "finding": "Cuộn tới cuối tab tích lũy có tổng 7 mốc, trần hiển thị 50000 Vàng; số lượng 7 cột của ba mốc cuối như trích dẫn, cột sáu tăng chậm hơn cột năm và cột bảy."
+    },
+    {
+      "feature": "F089",
+      "at": "2026-12-30T17:01:09+07:00",
+      "path": "Trang chính → Trả Lễ Tháng → Nạp thẻ tích lũy → tooltip mốc 5000 Vàng",
+      "kind": "seen",
+      "quote": "Ngọc sức mạnh cấp 5; Ngọc n.nhẹn cấp 5; Ngọc trí lực cấp 5; Ngọc thể lực cấp 5; Ngọc Thất Lạc; Ngũ quỷ chiêu tài phù; Giấy thông linh",
+      "finding": "Tooltip hàng mốc tích lũy 5000 Vàng xác định bốn cột đầu là Ngọc sức mạnh, Ngọc n.nhẹn, Ngọc trí lực, Ngọc thể lực cùng cấp 5, tiếp theo Ngọc Thất Lạc, Ngũ quỷ chiêu tài phù và Giấy thông linh; cấp ngọc ở các mốc khác chưa rê từng ô."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:02:17+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo",
+      "kind": "seen",
+      "quote": "Thời gian còn lại:1 ngày Thời gian: 27/12/2026 00:01~31/12/2026 23:58 1. 10 vàng =1 điểm 2.Mỗi lần đào cần tốn 100 điểm 3. Tốn 5000 điểm có thể mở hết 4.Nhận thưởng xong sẽ làm mới Tàng Bảo Đồ",
+      "finding": "Bảng Hoan Lạc Tầm Bảo ghi đợt 27/12/2026 00:01~31/12/2026 23:58, còn lại 1 ngày; 10 vàng bằng 1 điểm, mỗi lần đào tốn 100 điểm, tốn 5000 điểm có thể mở hết và nhận thưởng xong làm mới Tàng Bảo Đồ."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:02:17+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo → cột điểm",
+      "kind": "seen",
+      "quote": "Nạp 10 vàng = 1 điểm Tiêu 20 Vàng = 1 điểm Nạp tối đa nhận điểm Tiêu tối đa nhận điểm Điểm dùng tối đa",
+      "finding": "Cột điểm ghi hai nguồn riêng: nạp 10 vàng được 1 điểm và tiêu 20 Vàng được 1 điểm; mẫu số trần hiển thị kèm bộ đếm là nạp tối đa nhận 100000 điểm, tiêu tối đa nhận 5000 điểm và điểm dùng tối đa 100000, không chép tử số cá nhân."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:02:34+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo → Chi tiết",
+      "kind": "seen",
+      "quote": "1. Người chơi ở \"Tầm Bảo vui vẻ\" nạp vàng là nhận điểm 2.Tỉ lệ đổi là 10 vàng =1 điểm 3.Đào bảo 1 lần tốn 100 điểm 4.Tốn 5000 điểm là mở hết, nhận tất cả Rương 5.Nhận thưởng sẽ làm mới Tàng Bảo Đồ 6.Các bảo hạp nhận xong trực tiếp cho vào túi đồ 7.Mở bảo hạp nhận đạo cụ cao cấp 8.Hoạt động kết thúc xóa hết điểm, không bồi thường",
+      "finding": "Chi tiết chỉ nêu nguồn điểm từ nạp vàng với tỉ lệ 10 vàng bằng 1 điểm, không nhắc nguồn tiêu 20 Vàng bằng 1 điểm ở cột điểm; điểm bị xóa hết khi hoạt động kết thúc, không bồi thường, bảo hạp nhận xong vào thẳng túi đồ."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:03:08+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo → Tầm bảo trả lễ",
+      "kind": "seen",
+      "quote": "Tầm bảo trả lễ 10 20 30 40 50 Nội Dung Lễ Bao Nguyên liệu thông dụng giác tỉnh vật chủ*1 Đá Vương Giả*5 Đá Hồn*5 Luyện hồn đan*10 Lễ bao trái hoàn chỉnh*5",
+      "finding": "Thang Tầm bảo trả lễ có mốc tiến độ quật bảo 10, 20, 30, 40, 50; lễ bao mốc 10 gồm Nguyên liệu thông dụng giác tỉnh vật chủ 1, Đá Vương Giả 5, Đá Hồn 5, Luyện hồn đan 10 và Lễ bao trái hoàn chỉnh 5."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:03:57+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo → Tầm bảo trả lễ → tooltip mốc 20, 30, 40, 50",
+      "kind": "seen",
+      "quote": "Nguyên liệu thông dụng giác tỉnh vật chủ*2 Đá Vương Giả*10 Đá Hồn*10 Luyện hồn đan*20 Lễ bao trái hoàn chỉnh*10; *3 *15 *15 *30 *15; *4 *20 *20 *40 *20; *5 *30 *30 *50 *30",
+      "finding": "Lễ bao mốc 20, 30, 40, 50 cùng năm loại vật phẩm như mốc 10 với số lượng tăng theo trích dẫn; mốc 50 là Nguyên liệu thông dụng giác tỉnh vật chủ 5, Đá Vương Giả 30, Đá Hồn 30, Luyện hồn đan 50, Lễ bao trái hoàn chỉnh 30."
+    },
+    {
+      "feature": "F069",
+      "at": "2026-12-30T17:02:57+07:00",
+      "path": "Event → Hoan Lạc Tầm Bảo → Loại bảo tàng",
+      "kind": "seen",
+      "quote": "Mở toàn bộ tất nhận toàn bộ rương Phong chi rương Thủy chi rương Lôi chi rương Sa chi rương Hỏa chi rương Anh chi rương Rương Gió Nhận 1 trong các vật phẩm: Chứng nhận Hokage*1, Thẻ ngân lượng cấp 10*5, Sách thông linh*10, Ngũ quỷ chiêu tài phù*10, Phù thăng cấp pháp khí*1, Hộp ngọc cấp 3*1, Hộp ngọc cấp 4*1, Đại lễ bao ngọc cấp 1*1,Luyện Hồn Đan*10, Diệu Mộc Tiên Linh*3.",
+      "finding": "Khu Loại bảo tàng liệt kê sáu loại rương Phong, Thủy, Lôi, Sa, Hỏa, Anh; tooltip rương Phong mang tên Rương Gió và ghi nhận 1 trong các vật phẩm liệt kê trong trích dẫn, chưa rê tooltip năm loại rương còn lại."
+    }
+  ],
+  "remaining": [
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, chỉ quan sát giao diện, không nạp, không đào bảo, không nhận thưởng, không tiêu lượt hay tài nguyên.",
+    "Kiểm kê: F075 đã xem toàn bộ bảng Nạp trả lễ một màn, không có tab con; F089 đã xem Giới thiệu, cuộn tới cuối cả hai tab Nạp thẻ 1 lần và Nạp thẻ tích lũy, mỗi tab 7 mốc; F069 đã xem màn chính, Chi tiết, tooltip lễ bao mốc 10/20/30/40/50 và tooltip Rương Gió.",
+    "F075: bảng không ghi mốc 50000-99999 Vàng, không ghi một lần nạp vượt nhiều mốc thì nhận một hay nhiều mốc, và hai mốc tặng thêm thấp hơn mốc trước chưa có giải thích trên giao diện; cần đối chiếu thông báo chính thức của đợt 30/12/2026 trước khi dùng để quyết định nạp.",
+    "F089: nút Xem chi tiết ở Giới thiệu bấm hai lần không chuyển màn nên chưa rõ quan hệ giữa trả lại 50% vàng qua thư và bảng vật phẩm hai tab mốc; chưa rê tooltip hai ô cột ba, cột bốn ở mốc nạp 1 lần 100~499 và chưa rê cấp ngọc từng mốc tích lũy ngoài hàng 5000 Vàng.",
+    "F089: hai tab mốc không ghi mỗi mốc nhận một lần hay lặp lại, mốc tích lũy cao hơn có nhận kèm mốc thấp hơn không, và vật phẩm phát qua thư hay vào túi; cần văn bản chi tiết mở được hoặc thông báo chính thức cùng đợt để xác nhận.",
+    "F069: Chi tiết không nhắc nguồn tiêu 20 Vàng bằng 1 điểm và trần tiêu 5000 điểm ở cột điểm, trong khi cột điểm ghi cả nạp và tiêu; giữ cả hai vế, chưa kết luận nguồn tiêu có áp dụng cho mọi khoản tiêu hay không.",
+    "F069: chưa rê tooltip năm loại rương Thủy, Lôi, Sa, Hỏa, Anh; không mở Lịch sử, không bấm Mở toàn bộ hay Nhận thưởng, không chép bộ đếm điểm và tiến độ cá nhân."
+  ]
+}
