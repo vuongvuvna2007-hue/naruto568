@@ -1,0 +1,111 @@
+id	status	name	path
+F001	opened	Con Đường Hokage	Tính Năng → Con Đường Hokage
+F002	opened	Chủ Nhân Thuộc Hạ	Tính Năng → Chủ Nhân
+F003	opened	Thất Ảnh	Tính Năng → Thất Ảnh
+F004	opened	Khiêu Chiến Tinh Anh	Tính Năng → biểu tượng Chiến Tinh Anh
+F005	opened	Diệu Mộc Sơn	Tính Năng → Diệu Mộc Sơn
+F006	opened	Tháp Thất Lạc	Tính Năng → Tháp Thất Lạc
+F007	opened	Phúc Lợi Làng Lá	Tính Năng → Phúc Lợi Mỗi Ngày
+F008	opened	Nhẫn Đạo Chỉ Định	Tính Năng → Nhẫn Đạo Chỉ Định
+F009	opened	Tiệm Mì	Tính Năng → Tiệm Mì
+F010	opened	Tổ Chức Mạnh Nhất	Tính Năng → Tổ Chức Mạnh Nhất
+F011	opened	Chiến Dịch Nhẫn Giới	Tính Năng → Nhẫn Giới Chiến Dịch
+F012	opened	Thực Nghiệm Cấm Thuật	Tính Năng → Thực Nghiệm Cấm Thuật
+F013	opened	Lục Đạo Bí Cảnh	Tính Năng → Lục Đạo Bí Cảnh
+F014	opened	Luân Hồi Cảnh	Tính Năng → Luân Hồi Cảnh
+F015	opened	Bí Thuật	Tính Năng → Bí Thuật
+F016	opened	Đỉnh Phong Tranh Bá	Tính Năng → Đỉnh Phong Tranh Bá
+F017	opened	Trợ Thủ / Hướng Dẫn	Tính Năng → Trợ Thủ
+F018	opened	Rèn Luyện / Bản Đồ	Tính Năng → Rèn Luyện hoặc Bản đồ
+F019	opened	Ninja Liên Kết	Tính Năng → Ninja Liên Kết
+F020	opened	Quán Trọ Ninja	Tính Năng → Quán Trọ Ninja
+F021	opened	Huyết Kế Giới Hạn	Tính Năng → Huyết Kế Giới Hạn
+F022	opened	Thần Dụ	Tính Năng → Thần Dụ
+F023	opened	Cấm Thuật	Tính Năng → Cấm Thuật
+F024	opened	Vật Chủ Giác Tỉnh	Tính Năng → Vật Chủ Giác Tỉnh
+F025	opened	Tiên Nhân Bảo Cụ	Tính Năng → Tiên Nhân Bảo Cụ
+F026	opened	Bát Môn	Tính Năng → Bát Môn
+F027	opened	Cây Thế Giới	Tính Năng → Cây Thế Giới
+F028	opened	Địa Hạ Thành	Tính Năng → Địa Hạ Thành
+F029	opened	Thất Lạc Thần Khí	Tính Năng → Thất Lạc Thần Khí
+F030	opened	Cánh Ninja	Tính Năng → Cánh Ninja
+F031	partial	Khiêu Chiến Sau Cùng	Tính Năng → Khiêu Chiến Sau Cùng
+F032	opened	Liên Kết Linh Thú	Tính Năng → LK Linh Thú
+F033	opened	Nhẫn Giả Tranh Bá	Tính Năng → Nhẫn Giả Tranh Bá
+F034	opened	Thần Mộc	Tính Năng → Thần Mộc
+F035	opened	Kỳ Thi Nhẫn Giả	Tính Năng → Kỳ Thi Nhẫn Giả
+F036	opened	Sổ Nhiệm Vụ	Tính Năng → Sổ Nhiệm Vụ
+F037	opened	Ảo Nghĩa	Thanh dưới → Ảo Nghĩa
+F038	opened	Trận Hình	Thanh dưới → Trận Hình
+F039	opened	Túi Đồ	Thanh dưới → Túi Đồ
+F040	opened	Pháp Khí	Thanh dưới → Pháp Khí
+F041	opened	Thú Triệu Hồi / Vĩ Thú	Thanh dưới → Vĩ Thú
+F042	opened	Cường Hóa Trang Bị	Thanh dưới → Trang Bị hoặc Cường Hóa bên trái
+F043	opened	Thư	Thanh dưới → Thư
+F044	opened	Thông Linh Thú	Thanh dưới → Thông Linh Thú
+F045	opened	Tổ Chức	Thanh dưới → Tổ Chức
+F046	opened	Tiềm Năng Đột Phá / Chuyển Sinh	Thanh dưới → Chuyển Sinh
+F047	opened	Nhẫn Đội	Thanh dưới → Nhẫn Đội
+F048	opened	Đấu Trường	Thanh trên → Đấu Trường
+F049	opened	Vạn Tượng	Thanh trên → Cảnh Vạn Tượng
+F050	opened	Ký Tên / Đánh Dấu	Thanh trên → Ký Tên
+F051	opened	Tàng Bảo Đồ / Kho Báu	Thanh trên → Tàng Bảo Đồ
+F052	opened	Hội Quán / Chiêu Mộ	Thanh trên → Hội Quán
+F053	opened	Cửa Hàng	Thanh trên → Cửa Hàng
+F054	partial	Nhiệm Vụ Ngày	Thanh trên → Nhiệm Vụ Hằng Ngày
+F055	opened	Bắt Thú Linh Uchiha	Hoạt Động Hằng Ngày → Bắt Thú Linh Uchiha
+F056	opened	Bắt Thú Linh Uzumaki	Hoạt Động Hằng Ngày → Bắt Thú Linh Uzumaki
+F057	opened	Bắt Thú Linh Senju	Hoạt Động Hằng Ngày → Bắt Thú Linh Senju
+F058	opened	Tranh Bá Làng Lá	Hoạt Động Hằng Ngày → Tranh Bá Làng Lá
+F059	opened	Bảo Vệ Làng Lá	Hoạt Động Hằng Ngày → Bảo Vệ Làng Lá
+F060	opened	Phản Nhẫn Đột Kích	Hoạt Động Hằng Ngày → Phản Nhẫn Đột Kích
+F061	opened	Nhập Code	Trang chính → Nhập Code
+F062	opened	Gia Tộc / Huyết Kế / Chakra	Trang chính → Gia Tộc
+F063	opened	Hạng Nạp Liên SV	Trang chính → Hạng Nạp Liên SV
+F064	opened	Shop Ryo	Trang chính → Shop Ryo
+F065	opened	Thí Nghiệm Biến Đổi	Trang chính → Thí Nghiệm Biến Đổi
+F066	opened	Tiệm Ramen Ichiraku	Trang chính → Ichiraku Mì Ramen
+F067	partial	Túi Thanh Xà / Mèo Chiêu Tài	Event → Túi Thanh Xà
+F068	opened	VIP Trả Lễ	Event → VIP Trả Lễ
+F069	opened	Hoan Lạc Tầm Bảo	Event → Hoan Lạc Tầm Bảo
+F070	opened	Thập Vĩ Tặng Quà	Event → Vĩ Thú
+F071	opened	Hộp Bách Biến	Event → Hộp Bách Biến
+F072	opened	Đặc Giá Mỗi Ngày	Event → Đặc Giá Mỗi Ngày
+F073	partial	Tiền Trang Làng Lá	Event → Tiền Trang Làng Lá
+F074	opened	Đặc Quyền VIP	Event → Đặc Quyền VIP
+F075	opened	Nạp Trả Lễ	Event → Nạp Trả Lễ
+F076	opened	Cổ Vực Tầm Bảo	Event → Cổ Vực Tầm Bảo
+F077	opened	Huy Dạ Chi Lực	Trang chính → Huy Dạ Chi Lực
+F078	opened	Nhân Vật / Lãnh Bổng / Danh Vọng	Bấm chân dung nhân vật
+F079	opened	VIP / Quyền Lợi Ngày	Bấm VIP dưới chân dung
+F080	opened	Bảo Vệ Tài Khoản	Biểu tượng khóa dưới thanh hoạt lực
+F081	opened	Quà VIP	Event → Quà VIP
+F082	opened	Giảm Giá Tranh Mua	Event → Tranh Mua
+F083	opened	Tặng Hồng Lợi	Event → Hồng Lợi
+F084	opened	Vòng Quay Vàng / Vật Phẩm	Event → Vòng Quay Vàng
+F085	opened	Cây Rung Tiền	Event → Cây Rung Tiền
+F086	opened	Đại Chiến Ngũ Ảnh	Event → Ngũ Ảnh
+F087	opened	Mèo Trả Lễ	Trang chính → Mèo Trả Lễ
+F088	opened	Đập Trứng / Shop Kẹo	Trang chính → Đập Trứng
+F089	opened	Trả Lễ Tháng	Trang chính → Trả Lễ Tháng
+F090	opened	NPC Hayate	Làng Lá → Hayate → Thần trang giá trị
+F091	opened	NPC Gaara	Làng Lá → Gaara
+F092	opened	NPC Sasuke Áo Trắng	Làng Lá → Sasuke áo trắng
+F093	opened	NPC Tiên Nhân Naruto	Làng Lá → Tiên nhân Naruto
+F094	partial	NPC Sơ Đại Hỏa Ảnh	Làng Lá → Sơ đại hỏa ảnh
+F095	listed	NPC Iruka	Làng Lá → Iruka
+F096	opened	NPC Jiraiya	Làng Lá → Jiraiya
+F097	partial	Biến Hình / Kakashi	Làng Lá → Kakashi → Biến hình
+F098	opened	Quán Rượu / Tsunade	Làng Lá → Tsunade → Quán Rượu
+F099	listed	Thần Trang Tân Thủ	Trang chính → Thần trang tân thủ
+F100	listed	Có Thần Chỉ Lộ	Trang chính → Có Thần Chỉ Lộ
+F101	listed	Nạp Thẻ	Trang chính → Nạp Thẻ
+F102	listed	Nhiệm Vụ Chính / Có Thể Nhận	Thanh bên phải → Hiện tại / Có thể nhận
+F103	listed	Chat / Bạn Bè / Liên SV	Thanh chat / Bạn bè
+F104	listed	Thi Đấu / Tu Luyện Nhanh	Thanh chữ xanh bên trái
+F105	listed	Làm Mới / Xóa Cache / Chiến Báo	Thanh menu client
+F106	listed	Ẩn/Hiện và tốc độ x3	Thanh dưới avatar / cụm bản đồ
+F107	opened	Thợ Rèn / Thợ Than	Làng Lá → Thợ Than → Rèn đúc
+F108	opened	Ngọc / Ibiki	Làng Lá → Ibiki → Ngọc
+F109	opened	NPC Naruto	Làng Lá → Naruto
+F110	opened	NPC Sasuke	Làng Lá → Sasuke
