@@ -1,0 +1,26 @@
+{
+  "run": "M08-20261230-192400",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {"feature":"F038","at":"2026-12-30T19:24:41+07:00","path":"Thanh dưới → Trận hình","kind":"seen","quote":"Trận hình | Sau | Giữa | Trước | Kéo nhẫn giả vào vị trí | Tướng lên trận đã max","finding":"Trận hình chia vị trí theo hàng Sau, Giữa, Trước và đặt nhẫn giả bằng kéo vào vị trí."},
+    {"feature":"F038","at":"2026-12-30T19:24:51+07:00","path":"Trận hình → trợ giúp","kind":"seen","quote":"Người chơi hoàn thành Nhiệm vụ chính cấp 4 sau mở. Nhẫn giả được kéo đi thì có thể cho vào trận hình.","finding":"Điều kiện mở Trận hình và cách đưa nhẫn giả vào trận theo trợ giúp."},
+    {"feature":"F038","at":"2026-12-30T19:24:54+07:00","path":"Trận hình → nhãn Sau","kind":"seen","quote":"Sau | Tốc Độ tăng 15%","finding":"Hàng Sau gắn hiệu ứng tăng Tốc Độ theo tooltip nhãn hàng."},
+    {"feature":"F038","at":"2026-12-30T19:25:26+07:00","path":"Trận hình → nhãn Giữa","kind":"seen","quote":"Giữa | Tỉ lệ Sát thương tăng 15%","finding":"Hàng Giữa gắn hiệu ứng tăng Tỉ lệ Sát thương theo tooltip nhãn hàng."},
+    {"feature":"F038","at":"2026-12-30T19:25:32+07:00","path":"Trận hình → nhãn Trước","kind":"seen","quote":"Trước | Tỉ lệ Sát thương tăng 15%","finding":"Hàng Trước gắn hiệu ứng tăng Tỉ lệ Sát thương theo tooltip nhãn hàng."},
+    {"feature":"F038","at":"2026-12-30T19:24:41+07:00","path":"Trận hình → ô vị trí trên sân","kind":"seen","quote":"1 | 2 | 3 | 4 | 5","finding":"Các ô vị trí trên sân Trận hình được đánh số thứ tự."},
+    {"feature":"F047","at":"2026-12-30T19:26:09+07:00","path":"Thanh dưới → Nhẫn Đội → trợ giúp","kind":"seen","quote":"Người chơi vào nhận chức năng này. Có thể xem Thuộc tính cho Nhẫn giả, Mặc trang bị và Dùng đạo cụ. Xem từng nhẫn giả Lực chiến.","finding":"Nhẫn Đội dùng để xem thuộc tính, mặc trang bị, dùng đạo cụ và xem lực chiến từng nhẫn giả."},
+    {"feature":"F047","at":"2026-12-30T19:26:27+07:00","path":"Nhẫn Đội → Truyền thừa exp","kind":"seen","quote":"Truyền thừa exp | Chọn ninja | Kế thừa 10% exp | Kế thừa 20% exp | Kế thừa","finding":"Truyền thừa exp có hai mức kế thừa exp để chọn trước khi bấm Kế thừa."},
+    {"feature":"F047","at":"2026-12-30T19:26:27+07:00","path":"Nhẫn Đội → Truyền thừa exp → dòng giải thích","kind":"seen","quote":"Sau khi truyền thừa, đẳng cấp Ninja bị truyền thừa không đổi, EXP có thể truyền thừa là bộ phận EXP nhận được sau khi chiêu mộ Ninja đó","finding":"Giới hạn truyền thừa: đẳng cấp bên bị truyền thừa không đổi và chỉ phần EXP nhận sau chiêu mộ mới truyền được."},
+    {"feature":"F047","at":"2026-12-30T19:26:42+07:00","path":"Nhẫn Đội → Đột phá tiềm năng","kind":"seen","quote":"Đột phá tiềm năng | Lv tiềm năng | Lực vật công | Lực vật phòng | Lực Huyền phòng | Tốc độ | Máu","finding":"Đột phá tiềm năng gắn cấp tiềm năng với các chỉ số vật công, vật phòng, Huyền phòng, Tốc độ và Máu."},
+    {"feature":"F047","at":"2026-12-30T19:26:17+07:00","path":"Nhẫn Đội → Huyết kế giới hạn","kind":"seen","quote":"Huyết kế giới hạn | Thấu độn | Huyền Vũ | Sharingan | Thi cốt mạch | Chu Tước | Luân hồi nhãn","finding":"Huyết kế giới hạn liệt kê các dòng Thấu độn, Huyền Vũ, Sharingan, Thi cốt mạch, Chu Tước và Luân hồi nhãn."},
+    {"feature":"F047","at":"2026-12-30T19:26:53+07:00","path":"Nhẫn Đội → Kabuto Snake","kind":"seen","quote":"Kabuto Snake | SSS | Thiên phú Viễn Ảnh | Kĩ năng Bạch Xà Thiểm | Trận hình Hàng cuối","finding":"Kabuto Snake thuộc bậc SSS, thiên phú Viễn Ảnh, kĩ năng Bạch Xà Thiểm và vị trí Hàng cuối."},
+    {"feature":"F047","at":"2026-12-30T19:27:06+07:00","path":"Nhẫn Đội → Thuộc tính","kind":"seen","quote":"Thuộc tính | PVE | PVP | Nộ khí ban đầu | TL sát thương | TL miễn thương | TL chính xác | TL né tránh | TL bạo kích | TL kháng bạo | TL phá kích | TL đỡ đòn | TL hợp kích | TL cứu viện","finding":"Bảng Thuộc tính tách PVE và PVP, gồm Nộ khí ban đầu và các tỉ lệ sát thương, miễn thương, chính xác, né tránh, bạo kích, kháng bạo, phá kích, đỡ đòn, hợp kích, cứu viện."}
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang đã mở: Trận hình kèm trợ giúp và tooltip ba nhãn hàng; Nhẫn Đội kèm trợ giúp, bảng Truyền thừa exp, tooltip Đột phá tiềm năng, Huyết kế giới hạn, Thuộc tính PVE.",
+    "Thứ tự ra đòn theo Tốc độ và phá hòa chưa có dòng chữ trực tiếp trong hai bảng đã mở; chỉ thấy ô vị trí đánh số và hiệu ứng hàng Sau tăng Tốc Độ.",
+    "Chuyển sinh chỉ thấy dạng viết tắt CS cạnh cấp trong Nhẫn Đội, chưa mở được bảng điều kiện hoặc giới hạn chuyển sinh an toàn trong lượt này.",
+    "Chưa mở tab PVP trong Thuộc tính và chưa chọn ninja trong Truyền thừa exp nên phí Bạc hoặc Vàng theo từng cặp chưa đọc được."
+  ]
+}
