@@ -1,0 +1,44 @@
+{
+  "run": "M13-20261230-215900",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F048",
+      "at": "2026-12-30T22:00:58+07:00",
+      "path": "Thanh trên → Đấu Trường",
+      "kind": "seen",
+      "quote": "Đấu trường; Xem hạng; Trước 1~2 người; Trước 3~10 người; Trước 11~40 người; Trước 41~100 người; Đấu trường vĩnh viễn không thời gian CD; Mỗi ngày 19:30 ban thưởng đấu trường hạng càng cao thưởng càng nhiều, tặng trang bị cấp cao, bạc và danh vọng; Khiêu chiến",
+      "finding": "Đấu Trường phát thưởng 19:30 mỗi ngày theo hạng, hạng cao thưởng nhiều gồm trang bị cấp cao, bạc và danh vọng; không có thời gian CD. Tên và hạng cá nhân không chép."
+    },
+    {
+      "feature": "F048",
+      "at": "2026-12-30T22:01:13+07:00",
+      "path": "Thanh trên → Đấu Trường → trợ giúp",
+      "kind": "seen",
+      "quote": "Đẳng cấp đạt cấp 24 mở, nơi người chơi PK thi đấu với nhau. Mỗi ngày theo Đấu trường xếp hạng, gởi thưởng tương ứng. Mỗi ngày Số lần khiêu chiến cao nhất là 100 lần. Mỗi lần khiêu chiến 1 lần, dù thắng hay thua, đều trong 5 phút Thời gian đóng băng, khi đóng băng kết thúc mới có thể khiêu chiến. Thời gian đóng băng dùng Vàng xóa. Người chơi có thể khiêu chiến 10 người chơi, căn cứ vào xếp hạng người chơi, 10 đối thủ sẽ khác nhau Khi người chơi xếp hạng top 100, 10 đối thủ thứ hạng cách 1, khi người chơi xếp hạng từ 101-200, khoảng cách 10 đối thủ là 2, khi người chơi xếp hạng ngoài 200, khoảng cách 10 đối thủ này là 3.",
+      "finding": "Đấu Trường mở cấp 24, tối đa 100 lần khiêu chiến mỗi ngày, đóng băng 5 phút sau mỗi lần và xóa bằng Vàng; danh sách 10 đối thủ giãn cách hạng theo vùng top 100, 101-200 và ngoài 200."
+    },
+    {
+      "feature": "F048",
+      "at": "2026-12-30T22:01:13+07:00",
+      "path": "Thanh trên → Đấu Trường → trợ giúp",
+      "kind": "seen",
+      "quote": "Khi người chơi A thi đấu người chơi B, thứ hạng A thấp hơn B.A chiến thắng B thì, Hagnj của It/B-ASẽ thành hạng cũ của B, Hạng của B giảm1. Xếp hạng người chơi A và B, hạng người chơi sẽ giảm 1. Thưởng đấu trường: Khiêu chiến 1 lần, dù thắng hay thua đều nhận danh vọng và bạc, khiêu chiến thắng nhận nhiều thưởng hơn người thua. Tối mỗi ngày 19:30 Xếp hạng đấu trường xếp hạng căn cứ, sẽ gởi thưởng theo thứ hạng ngày hôm trước.",
+      "finding": "Người hạng thấp thắng sẽ lấy hạng cũ của người bị thách đấu, người thua giảm một hạng; thắng hay thua đều nhận danh vọng và bạc, thắng nhận nhiều hơn; thưởng hạng chốt 19:30 theo hạng ngày hôm trước."
+    },
+    {
+      "feature": "F105",
+      "at": "2026-12-30T22:01:16+07:00",
+      "path": "Thanh trên → Đấu Trường → Xem hạng",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Màn Đấu Trường và trợ giúp không có nhãn chiến báo, thứ tự ra đòn hay phá hòa; không mở danh sách đối thủ, không phát lại trận và không đọc tên đối thủ theo quy tắc."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Đấu Trường Xem hạng, Khiêu chiến và trợ giúp; không mở chiến báo hay phát lại trận.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng và trợ giúp, không khiêu chiến, nhận thưởng hay thêm lần.",
+    "Còn thiếu: hướng dẫn chiến báo công khai, phân biệt PvE/PvP trong chiến báo và thứ tự ra đòn/phá hòa chưa có chữ trực tiếp trong trợ giúp Đấu Trường."
+  ]
+}
