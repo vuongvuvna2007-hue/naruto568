@@ -1,0 +1,21 @@
+# Public coordination files only.
+/*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/QUEUE.md
+!/routes.tsv
+!/START.md
+!/REVIEW.md
+!/tools/
+!/tests/
+!/.github/
+!/reports/
+!/reviews/
+!/templates/
+**/__pycache__/
+*.pyc
+.env*
+*.png
+*.jpg
+*.zip
