@@ -1,0 +1,2263 @@
+[
+  {
+    "index": 1,
+    "article_label": 1,
+    "name": "Chun Li",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Chun Li",
+      "mô_tả_trong_ảnh": "Nữ nhân vật trong game đối kháng Street Fighter, tuyển thủ nữ vừa xinh đẹp vừa máu chiến.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "119500",
+        "Vật phòng": "124000",
+        "Huyền công": "119500",
+        "Huyền phòng": "124000",
+        "Tốc độ": "124000",
+        "Máu": "1010000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "227050",
+        "Vật phòng": "235600",
+        "Huyền công": "227050",
+        "Huyền phòng": "235600",
+        "Tốc độ": "235600",
+        "Máu": "1919000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/1(245).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 2,
+    "article_label": 2,
+    "name": "Tuần Lộc Mũi Đỏ",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tuần Lộc Mũi [bị cắt]",
+      "mô_tả_trong_ảnh": "Noel đến, Tuần Lộc Mũi Đỏ xuất hiện hỗ trợ và mang đến nhiều quà và sự may mắn cho các Ninja.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "132500",
+        "Vật phòng": "126000",
+        "Huyền công": "132500",
+        "Huyền phòng": "126000",
+        "Tốc độ": "138000",
+        "Máu": "1080000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "251750",
+        "Vật phòng": "239400",
+        "Huyền công": "251750",
+        "Huyền phòng": "239400",
+        "Tốc độ": "262200",
+        "Máu": "2052000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/2(60).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 3,
+    "article_label": 3,
+    "name": "Phong Vân",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Phong Vân",
+      "mô_tả_trong_ảnh": "Hình dạng hợp thể của Bộ Kinh Vân và Nhiếp Phong nhằm chiến đấu chống lại Hỏa Lân Ma-Đoạn Lãng, cầm trong tay tuyệt thế hảo kiếm và tuyệt âm đao đối địch ma thần Đoạn Lãng với sức mạnh bất tử bất diệt của long châu. Phong khởi Vân vũ-trảm yêu trừ ma.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "156800",
+        "Vật phòng": "141000",
+        "Huyền công": "156800",
+        "Huyền phòng": "141000",
+        "Tốc độ": "153000",
+        "Máu": "1210000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "297920",
+        "Vật phòng": "267900",
+        "Huyền công": "297920",
+        "Huyền phòng": "267900",
+        "Tốc độ": "290700",
+        "Máu": "2299000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/3(23).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 4,
+    "article_label": 4,
+    "name": "Hinata Kiếm Khách",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hinata Kiếm K [bị cắt]",
+      "mô_tả_trong_ảnh": "Hinata trong thời gian Naruto đi tu luyện tiên nhân thuật đã tìm ra cho mình một thuật mới truyền chakra vào thanh kiếm sắc bén, một lòng mong muốn hỗ trợ Naruto, Hinata không ngừng ngày đêm tập luyện.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "145600",
+        "Vật phòng": "134000",
+        "Huyền công": "145600",
+        "Huyền phòng": "134000",
+        "Tốc độ": "147000",
+        "Máu": "1130000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "276640",
+        "Vật phòng": "254600",
+        "Huyền công": "276640",
+        "Huyền phòng": "254600",
+        "Tốc độ": "279300",
+        "Máu": "2147000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/4(11).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 5,
+    "article_label": 5,
+    "name": "Tả Nhãn Hỏa Long",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tả Nhãn Hóa [bị cắt]",
+      "mô_tả_trong_ảnh": "Mang hình hài là một người sống, nhưng thực chất chàng trai này chỉ là một xác ướp vô hồn. Giống như Sasori, thay vì là trái tim được phong ấn, cơ thể này được điều khiển bởi sức mạnh tà đạo của Tả Nhãn Hóa Long-đôi mắt tà đạo cổ xưa sánh ngang Rinnegan trên lòng bàn tay",
+      "Thuộc tính cấp 1": {
+        "Vật công": "178500",
+        "Vật phòng": "163000",
+        "Huyền công": "178500",
+        "Huyền phòng": "163000",
+        "Tốc độ": "172000",
+        "Máu": "1395000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "339150",
+        "Vật phòng": "309700",
+        "Huyền công": "339150",
+        "Huyền phòng": "309700",
+        "Tốc độ": "326800",
+        "Máu": "2650500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/5(2).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 6,
+    "article_label": 6,
+    "name": "Kitsune Hi Kawa",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Kitsune Hi Ka [bị cắt]",
+      "mô_tả_trong_ảnh": "Xuất thân từ tộc Hồ Ly-Kitsune. Là nữ chủ nhân xinh đẹp ngôi điện thờ pháp sư tại Kyoto, đồng thời là nữ pháp sư mạnh nhất lúc bấy giờ. Có sức mạnh sánh ngang với thần linh, có thể hô phong hoán vũ muôn ngàn vạn dặm, ngàn người khiếp sợ, vạn vật say mê.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "167500",
+        "Vật phòng": "152000",
+        "Huyền công": "167500",
+        "Huyền phòng": "152000",
+        "Tốc độ": "164000",
+        "Máu": "1305000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "318250",
+        "Vật phòng": "288800",
+        "Huyền công": "318250",
+        "Huyền phòng": "288800",
+        "Tốc độ": "311600",
+        "Máu": "2479500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/6(2).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 7,
+    "article_label": 7,
+    "name": "Naruto Thơ Ấu",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Naruto Thơ Ấ [bị cắt]",
+      "mô_tả_trong_ảnh": "Thời thơ ấu của Naruto, sở hữu chakra tiềm ẩn của cửu vĩ.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "218300",
+        "Vật phòng": "198000",
+        "Huyền công": "218300",
+        "Huyền phòng": "198000",
+        "Tốc độ": "212000",
+        "Máu": "1575000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "414770",
+        "Vật phòng": "376200",
+        "Huyền công": "414770",
+        "Huyền phòng": "376200",
+        "Tốc độ": "402800",
+        "Máu": "2992500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/7.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 8,
+    "article_label": 8,
+    "name": "Ngạc nhiên Chưa",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Ngạc nhiên C [bị cắt]",
+      "mô_tả_trong_ảnh": "Hôm nay bạn đã ăn cá chưa?",
+      "Thuộc tính cấp 1": {
+        "Vật công": "187500",
+        "Vật phòng": "171000",
+        "Huyền công": "187500",
+        "Huyền phòng": "171000",
+        "Tốc độ": "184000",
+        "Máu": "1435000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "356250",
+        "Vật phòng": "324900",
+        "Huyền công": "356250",
+        "Huyền phòng": "324900",
+        "Tốc độ": "349600",
+        "Máu": "2726500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/8.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt"
+    ]
+  },
+  {
+    "index": 9,
+    "article_label": 9,
+    "name": "Sindragosa",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Sindragosa",
+      "mô_tả_trong_ảnh": "Sindragosa ý thức được rằng bản thân không thể đến Dragonblight, thề phục thù những kẻ đã làm tổn thương bản thân và cuối cùng trở thành Băng Long Vương.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "222600",
+        "Vật phòng": "215000",
+        "Huyền công": "222600",
+        "Huyền phòng": "215000",
+        "Tốc độ": "226000",
+        "Máu": "1645000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "422940",
+        "Vật phòng": "408500",
+        "Huyền công": "422940",
+        "Huyền phòng": "408500",
+        "Tốc độ": "429400",
+        "Máu": "3125500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/9.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 10,
+    "article_label": 10,
+    "name": "Mộng Chi Chủ",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Mộng Chi Chủ",
+      "mô_tả_trong_ảnh": "Thánh thú trong truyền thuyết, được xưng là Mộng Chi Chủ, là động vật ăn thịt hung mãnh nhất trên thế giới!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "208500",
+        "Vật phòng": "185000",
+        "Huyền công": "208500",
+        "Huyền phòng": "185000",
+        "Tốc độ": "195000",
+        "Máu": "1515000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "396150",
+        "Vật phòng": "351500",
+        "Huyền công": "396150",
+        "Huyền phòng": "351500",
+        "Tốc độ": "370500",
+        "Máu": "2878500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/10.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 11,
+    "article_label": 11,
+    "name": "Chị Hằng",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Chị Hằng",
+      "mô_tả_trong_ảnh": "Chị Hằng là nhân vật cổ tích. Vẻ đẹp phi phàm, phi thiên thành tiên, sống ở cung trăng.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "261800",
+        "Vật phòng": "253800",
+        "Huyền công": "261800",
+        "Huyền phòng": "253800",
+        "Tốc độ": "268600",
+        "Máu": "2035000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "497420",
+        "Vật phòng": "482220",
+        "Huyền công": "497420",
+        "Huyền phòng": "482220",
+        "Tốc độ": "510340",
+        "Máu": "3866500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/11.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 12,
+    "article_label": 12,
+    "name": "Nữ Nô",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Nữ Nô",
+      "mô_tả_trong_ảnh": "Nữ nô tận tình, chu đáo, phục vụ chủ nhân một cách tận tâm.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "243800",
+        "Vật phòng": "235300",
+        "Huyền công": "243800",
+        "Huyền phòng": "235300",
+        "Tốc độ": "249000",
+        "Máu": "1856000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "463220",
+        "Vật phòng": "447070",
+        "Huyền công": "463220",
+        "Huyền phòng": "447070",
+        "Tốc độ": "473100",
+        "Máu": "3526400"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/12.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 13,
+    "article_label": 13,
+    "name": "Teemo",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Teemo",
+      "mô_tả_trong_ảnh": "Đội trưởng Teemo, luôn sẵn sàng!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "288500",
+        "Vật phòng": "279800",
+        "Huyền công": "288500",
+        "Huyền phòng": "279800",
+        "Tốc độ": "294000",
+        "Máu": "2242800"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "548150",
+        "Vật phòng": "531620",
+        "Huyền công": "548150",
+        "Huyền phòng": "531620",
+        "Tốc độ": "558600",
+        "Máu": "4261320"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/13.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 14,
+    "article_label": 14,
+    "name": "Tam Đầu Xà",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tam Đầu Xà",
+      "mô_tả_trong_ảnh": "Một trong những chủ lực của Orochimaru, sức phá hoại kinh người.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "274800",
+        "Vật phòng": "266500",
+        "Huyền công": "274800",
+        "Huyền phòng": "266500",
+        "Tốc độ": "282300",
+        "Máu": "2136000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "522120",
+        "Vật phòng": "506350",
+        "Huyền công": "522120",
+        "Huyền phòng": "506350",
+        "Tốc độ": "536370",
+        "Máu": "4058400"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/14.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 15,
+    "article_label": 15,
+    "name": "Canh Tý",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Canh Tý",
+      "mô_tả_trong_ảnh": "Linh vật biểu tượng của sự nhanh nhẹn và thông minh, ngoài ra còn thể hiện cho sự sung túc, đủ đầy!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "340300",
+        "Vật phòng": "329600",
+        "Huyền công": "340300",
+        "Huyền phòng": "329600",
+        "Tốc độ": "353200",
+        "Máu": "2655300"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "646570",
+        "Vật phòng": "626240",
+        "Huyền công": "646570",
+        "Huyền phòng": "626240",
+        "Tốc độ": "671080",
+        "Máu": "5045070"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/15.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 16,
+    "article_label": 16,
+    "name": "Bạch Lang",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Bạch Lang",
+      "mô_tả_trong_ảnh": "Hình dạng khác của đại thần Thiên Chiếu-Bạch Lang!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "325300",
+        "Vật phòng": "315200",
+        "Huyền công": "325300",
+        "Huyền phòng": "315200",
+        "Tốc độ": "335400",
+        "Máu": "2535500"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "618070",
+        "Vật phòng": "598880",
+        "Huyền công": "618070",
+        "Huyền phòng": "598880",
+        "Tốc độ": "637260",
+        "Máu": "4817450"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/16.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 17,
+    "article_label": 17,
+    "name": "Itachi",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Itachi",
+      "mô_tả_trong_ảnh": "Một ninja thiên tài của tộc Uchiha, kiêm Đội trưởng đội Anbu của Làng Lá. Anh đã trở thành tội phạm quốc tế sau khi thảm sát toàn bộ gia tộc mình, chỉ chừa lại cậu em trai Sasuke, người đã thề lấy mạng Itachi để trả thù cho tộc Uchiha.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "253600",
+        "Vật phòng": "243500",
+        "Huyền công": "253600",
+        "Huyền phòng": "243500",
+        "Tốc độ": "257000",
+        "Máu": "1946000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "481840",
+        "Vật phòng": "462650",
+        "Huyền công": "481840",
+        "Huyền phòng": "462650",
+        "Tốc độ": "488300",
+        "Máu": "3697400"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/17.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 18,
+    "article_label": 18,
+    "name": "Thông Linh Thú Valentine",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Valentine",
+      "mô_tả_trong_ảnh": "Linh thú valentine để ý đến ai, người đó sẽ ngập tràn hạnh phúc!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "347800",
+        "Vật phòng": "336800",
+        "Huyền công": "347800",
+        "Huyền phòng": "336800",
+        "Tốc độ": "362100",
+        "Máu": "2715200"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "660820",
+        "Vật phòng": "639920",
+        "Huyền công": "660820",
+        "Huyền phòng": "639920",
+        "Tốc độ": "687990",
+        "Máu": "5158880"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/18.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 19,
+    "article_label": 19,
+    "name": "Nhất Vĩ Shikaku",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Nhất Vĩ Shuka [bị cắt]",
+      "mô_tả_trong_ảnh": "Vốn là gấu mèo, tính tình ham chơi, thích dùng gió cát chôn vùi mọi thứ trước mắt. Tính cách: Năng động. Sở thích: Xem trộm giấc mơ!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "380500",
+        "Vật phòng": "360500",
+        "Huyền công": "380500",
+        "Huyền phòng": "360500",
+        "Tốc độ": "400500",
+        "Máu": "3005000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "722950",
+        "Vật phòng": "684950",
+        "Huyền công": "722950",
+        "Huyền phòng": "684950",
+        "Tốc độ": "760950",
+        "Máu": "5709500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/19.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt ở cuối: chỉ thấy “Nhất Vĩ Shuka”"
+    ]
+  },
+  {
+    "index": 20,
+    "article_label": 20,
+    "name": "Nhị Vĩ Matatal",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Nhị Vĩ Matatal",
+      "mô_tả_trong_ảnh": "Con mèo ngốc giả ngây thơ, đôi lúc gọi nó cũng giả vờ không nghe thấy. Tính cách: Ngang ngược Sở thích: Ăn uống",
+      "Thuộc tính cấp 1": {
+        "Vật công": "390500",
+        "Vật phòng": "370500",
+        "Huyền công": "390500",
+        "Huyền phòng": "370500",
+        "Tốc độ": "410500",
+        "Máu": "3105000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "741950",
+        "Vật phòng": "703950",
+        "Huyền công": "741950",
+        "Huyền phòng": "703950",
+        "Tốc độ": "779950",
+        "Máu": "5899500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/20.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 21,
+    "article_label": 21,
+    "name": "Hinata Giáng Sinh",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hinata Giáng [bị cắt]",
+      "mô_tả_trong_ảnh": "Hinata Giáng Sinh với khuôn mặt xinh xắn và dễ thương, có mặc trang phục giáng sinh nữ tính mang lại bầu không khí Noel ấm áp!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "317800",
+        "Vật phòng": "308000",
+        "Huyền công": "317800",
+        "Huyền phòng": "308000",
+        "Tốc độ": "326500",
+        "Máu": "2475700"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "603820",
+        "Vật phòng": "585200",
+        "Huyền công": "603820",
+        "Huyền phòng": "585200",
+        "Tốc độ": "620350",
+        "Máu": "4703830"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/1(246).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt trong ảnh gốc"
+    ]
+  },
+  {
+    "index": 22,
+    "article_label": 22,
+    "name": "Cửu Đầu Xà",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Cửu Đầu Xà",
+      "mô_tả_trong_ảnh": "Có 9 đầu, nếu 1 đầu bị chém đứt, lập tức lại sản sinh 2 đầu trở lại. Mỗi đầu của hắn đều đại diện cho cửa vào địa ngục.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "231800",
+        "Vật phòng": "222300",
+        "Huyền công": "231800",
+        "Huyền phòng": "222300",
+        "Tốc độ": "238000",
+        "Máu": "1786000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "440420",
+        "Vật phòng": "422370",
+        "Huyền công": "440420",
+        "Huyền phòng": "422370",
+        "Tốc độ": "452200",
+        "Máu": "3393400"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/2(61).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 23,
+    "article_label": 23,
+    "name": "Kỳ Lân",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Kỳ Lân",
+      "mô_tả_trong_ảnh": "Kỳ Lân là biểu tượng của điềm lành, trường thọ và thái bình thịnh vượng!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "370300",
+        "Vật phòng": "358400",
+        "Huyền công": "370300",
+        "Huyền phòng": "358400",
+        "Tốc độ": "388800",
+        "Máu": "2894600"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "703570",
+        "Vật phòng": "680960",
+        "Huyền công": "703570",
+        "Huyền phòng": "680960",
+        "Tốc độ": "738720",
+        "Máu": "5499740"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/3(24).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 24,
+    "article_label": 24,
+    "name": "Ngũ Vĩ Kukuo",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Ngũ Vĩ Kukuo [bị cắt]",
+      "mô_tả_trong_ảnh": "Ta xuyên không từ thế giới tinh linh! Ta muốn ngủ.... Tính cách: chững chạc Sở thích: Xông hơi",
+      "Thuộc tính cấp 1": {
+        "Vật công": "420500",
+        "Vật phòng": "400500",
+        "Huyền công": "420500",
+        "Huyền phòng": "400500",
+        "Tốc độ": "440500",
+        "Máu": "3405000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "798950",
+        "Vật phòng": "760950",
+        "Huyền công": "798950",
+        "Huyền phòng": "760950",
+        "Tốc độ": "836950",
+        "Máu": "6469500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/4(12).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt trong ảnh gốc"
+    ]
+  },
+  {
+    "index": 25,
+    "article_label": 25,
+    "name": "Bát Vĩ Gyuki",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Bát Vĩ Gyuki",
+      "mô_tả_trong_ảnh": "Chú ăn rất lợi hại đó! Vì rèn luyện năng lực này cho bản thân mà mỗi ngày đều vẽ vòng tròn trên tường. Tính cách: Ít nói Sở thích: Vẽ vòng tròn",
+      "Thuộc tính cấp 1": {
+        "Vật công": "450500",
+        "Vật phòng": "430500",
+        "Huyền công": "450500",
+        "Huyền phòng": "430500",
+        "Tốc độ": "470500",
+        "Máu": "3705000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "855950",
+        "Vật phòng": "817950",
+        "Huyền công": "855950",
+        "Huyền phòng": "817950",
+        "Tốc độ": "893950",
+        "Máu": "7039500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/5(3).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 26,
+    "article_label": 26,
+    "name": "Tam Vĩ Isobu",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tam Vĩ Isobu",
+      "mô_tả_trong_ảnh": "Vĩ thú thường đi khắp nơi chém gió. Tính cách: Bá Đạo Sở thích: Chém gió",
+      "Thuộc tính cấp 1": {
+        "Vật công": "400500",
+        "Vật phòng": "380500",
+        "Huyền công": "400500",
+        "Huyền phòng": "380500",
+        "Tốc độ": "420500",
+        "Máu": "3205000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "760950",
+        "Vật phòng": "722950",
+        "Huyền công": "760950",
+        "Huyền phòng": "722950",
+        "Tốc độ": "798950",
+        "Máu": "6089500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_4(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 27,
+    "article_label": 27,
+    "name": "Tứ Vĩ Goku",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tứ Vĩ Son Gok [bị cắt]",
+      "mô_tả_trong_ảnh": "King Kong là cháu của ta! Tuy ta thích mỹ nữ, nhưng ta vẫn rất thích tên nhóc đó! Tính cách: Kiêu ngạo Sở thích: Mỹ nữ",
+      "Thuộc tính cấp 1": {
+        "Vật công": "410500",
+        "Vật phòng": "390500",
+        "Huyền công": "410500",
+        "Huyền phòng": "390500",
+        "Tốc độ": "430500",
+        "Máu": "3305000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "779950",
+        "Vật phòng": "741950",
+        "Huyền công": "779950",
+        "Huyền phòng": "741950",
+        "Tốc độ": "817950",
+        "Máu": "6279500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_5.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt trong ảnh gốc"
+    ]
+  },
+  {
+    "index": 28,
+    "article_label": 28,
+    "name": "Cửu Vĩ Kurama",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Cửu Vĩ Kuram [bị cắt]",
+      "mô_tả_trong_ảnh": "Hồ ly thích biến thành phụ nữ, năng lực tác chiến mạnh; Nếu bạn không thể kiểm soát, tốt nhất không nên triệu hồi nó! Tính cách: Nóng tính Sở thích: Phá hoại",
+      "Thuộc tính cấp 1": {
+        "Vật công": "480500",
+        "Vật phòng": "460500",
+        "Huyền công": "480500",
+        "Huyền phòng": "460500",
+        "Tốc độ": "500500",
+        "Máu": "3905000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "912950",
+        "Vật phòng": "874950",
+        "Huyền công": "912950",
+        "Huyền phòng": "874950",
+        "Tốc độ": "950950",
+        "Máu": "7419500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_7(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt trong ảnh gốc"
+    ]
+  },
+  {
+    "index": 29,
+    "article_label": 29,
+    "name": "Mèo Ninja Giáng Sinh",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Mèo Ninja Giá [bị cắt]",
+      "mô_tả_trong_ảnh": "Nhân dịp lễ Noel, Mèo Ninja Giáng Sinh xuất hiện!",
+      "Thuộc tính cấp 1": {
+        "Vật công": "370500",
+        "Vật phòng": "350500",
+        "Huyền công": "370500",
+        "Huyền phòng": "350500",
+        "Tốc độ": "390500",
+        "Máu": "2905000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "703950",
+        "Vật phòng": "665950",
+        "Huyền công": "703950",
+        "Huyền phòng": "665950",
+        "Tốc độ": "741950",
+        "Máu": "5519500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/pet_ninja_gs.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt trong ảnh gốc"
+    ]
+  },
+  {
+    "index": 30,
+    "article_label": 30,
+    "name": "Tân Sửu",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tân Sửu",
+      "mô_tả_trong_ảnh": "Mừng xuân Tân Sửu, linh thú Tân Sửu giáng lâm, mang đến nhiều sự may mắn và an lành.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "505500",
+        "Vật phòng": "505500",
+        "Huyền công": "505500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "505500",
+        "Máu": "4055000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "960450",
+        "Vật phòng": "960450",
+        "Huyền công": "960450",
+        "Huyền phòng": "960450",
+        "Tốc độ": "960450",
+        "Máu": "7704500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_6(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 31,
+    "article_label": 31,
+    "name": "Mèo Deka",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Mèo Deka",
+      "mô_tả_trong_ảnh": "Mèo Ninja sở hữu trang phục Thần Tài, mang đến tài lộc cho mọi người.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "500500",
+        "Vật phòng": "300500",
+        "Huyền công": "500500",
+        "Huyền phòng": "300500",
+        "Tốc độ": "320500",
+        "Máu": "3555000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "950950",
+        "Vật phòng": "570950",
+        "Huyền công": "950950",
+        "Huyền phòng": "570950",
+        "Tốc độ": "608950",
+        "Máu": "6754500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_8(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 32,
+    "article_label": 32,
+    "name": "Mèo Hina",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Mèo Hina",
+      "mô_tả_trong_ảnh": "Mèo Ninja Hina với thời trang khoe sắc xuân.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "305500",
+        "Vật phòng": "505500",
+        "Huyền công": "305500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "555500",
+        "Máu": "3555000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "580450",
+        "Vật phòng": "960450",
+        "Huyền công": "580450",
+        "Huyền phòng": "960450",
+        "Tốc độ": "1055450",
+        "Máu": "6754500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_9(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 33,
+    "article_label": 33,
+    "name": "Lục Vĩ Saiken",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Lục Vĩ Saiken",
+      "mô_tả_trong_ảnh": "Người yêu của Katsuyu-thông linh thú của Tsunade, sau khi Katsuyu bị Tsunade dẫn đi, vì buồn chán mà phát minh ra nhẫn thuật thổi bong bóng! Tính cách: Tự ti Sở thích: Thổi bong bóng",
+      "Thuộc tính cấp 1": {
+        "Vật công": "430500",
+        "Vật phòng": "410500",
+        "Huyền công": "430500",
+        "Huyền phòng": "410500",
+        "Tốc độ": "450500",
+        "Máu": "3505000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "817950",
+        "Vật phòng": "779950",
+        "Huyền công": "817950",
+        "Huyền phòng": "779950",
+        "Tốc độ": "855950",
+        "Máu": "6659500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/luc_vi.jpg",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 34,
+    "article_label": 34,
+    "name": "Thất Vĩ Chomei",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Thất vĩ Chom [bị cắt]",
+      "mô_tả_trong_ảnh": "Xem thân hình mi nhon của ta, ngưỡng mộ không! Đỗ kỵ không! Người muốn cũng không được! Tính cách: Yêu bản thân Sở thích: Rèn luyện",
+      "Thuộc tính cấp 1": {
+        "Vật công": "440500",
+        "Vật phòng": "420500",
+        "Huyền công": "440500",
+        "Huyền phòng": "420500",
+        "Tốc độ": "460500",
+        "Máu": "3605000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "836950",
+        "Vật phòng": "798950",
+        "Huyền công": "836950",
+        "Huyền phòng": "798950",
+        "Tốc độ": "874950",
+        "Máu": "6849500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/that_vi.jpg",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt sau 'Thất vĩ Chom'",
+      "mô_tả_trong_ảnh: dấu của 'Đỗ/Đố' và 'Người/Ngươi' không đọc chắc"
+    ]
+  },
+  {
+    "index": 35,
+    "article_label": 35,
+    "name": "Thập Vĩ Juubi",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Thập vĩ Juubi",
+      "mô_tả_trong_ảnh": "Hợp thể của toàn bộ vĩ thú, vĩ thú siêu cấp sở hữu chakra mạnh nhất trong truyền thuyết! Tính Cách: Yêu bản thân Sở thích: Rèn luyện",
+      "Thuộc tính cấp 1": {
+        "Vật công": "500500",
+        "Vật phòng": "480500",
+        "Huyền công": "500500",
+        "Huyền phòng": "480500",
+        "Tốc độ": "520500",
+        "Máu": "4005000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "950950",
+        "Vật phòng": "912950",
+        "Huyền công": "950950",
+        "Huyền phòng": "912950",
+        "Tốc độ": "988950",
+        "Máu": "7609500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/thap_vi.jpg",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 36,
+    "article_label": 36,
+    "name": "Cóc Hồ Lô",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Cóc Hồ Lô",
+      "mô_tả_trong_ảnh": "Cóc hồ lô ẩn cư ở Diệu Mộc Sơn, là thông linh thú đạt thành khế ước với Jiraiya, sở hữu chakra cực mạnh.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "405500",
+        "Vật phòng": "385500",
+        "Huyền công": "405500",
+        "Huyền phòng": "385500",
+        "Tốc độ": "425500",
+        "Máu": "3255000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "770450",
+        "Vật phòng": "732450",
+        "Huyền công": "770450",
+        "Huyền phòng": "732450",
+        "Tốc độ": "808450",
+        "Máu": "6184500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_16(2).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 37,
+    "article_label": 37,
+    "name": "Shima",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Shima",
+      "mô_tả_trong_ảnh": "Lãnh đạo cấp cao của Diệu Mộc Sơn, thân tín của Tiên Nhân Cóc, sở hữu Chakra Tiên Thuật mạnh mẽ.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "500500",
+        "Vật phòng": "485500",
+        "Huyền công": "500500",
+        "Huyền phòng": "485500",
+        "Tốc độ": "500500",
+        "Máu": "3655000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "950950",
+        "Vật phòng": "922450",
+        "Huyền công": "950950",
+        "Huyền phòng": "922450",
+        "Tốc độ": "950950",
+        "Máu": "6944500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_15(1).png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 38,
+    "article_label": 38,
+    "name": "Fukasaku",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Fukasaku",
+      "mô_tả_trong_ảnh": "Sống ẩn dật ở Diệu Mộc Sơn, cùng với Shima đều là thân tín đắc lực của Gamamaru trưởng lão.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "500500",
+        "Vật phòng": "485500",
+        "Huyền công": "500500",
+        "Huyền phòng": "485500",
+        "Tốc độ": "500500",
+        "Máu": "3655000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "950950",
+        "Vật phòng": "922450",
+        "Huyền công": "950950",
+        "Huyền phòng": "922450",
+        "Tốc độ": "950950",
+        "Máu": "6944500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Screenshot_44.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 39,
+    "article_label": 39,
+    "name": "Thập vĩ Juubi 2",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Thập vĩ Juubi",
+      "mô_tả_trong_ảnh": "Con quái vật kỳ lạ giống với Dị Ma Thần Tượng nhưng chi có 1 mắt là sự kết hợp giữa Mangekyou Sharingan và Rinegan. Nó được được mệnh danh là \"King of King of Bijuu\".",
+      "Thuộc tính cấp 1": {
+        "Vật công": "555500",
+        "Vật phòng": "505500",
+        "Huyền công": "555500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "555500",
+        "Máu": "4555000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1055450",
+        "Vật phòng": "960450",
+        "Huyền công": "1055450",
+        "Huyền phòng": "960450",
+        "Tốc độ": "1055450",
+        "Máu": "8654500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/b%E1%BB%95_sung_%E1%BA%A3nh/pet_10_vi.jpg",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 40,
+    "article_label": 40,
+    "name": "Gamamaru",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Gamamaru",
+      "mô_tả_trong_ảnh": "Tổ sư của Diệu Mộc Sơn, sở hữu khả năng tiên đoán cực kỳ chính xác.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "568000",
+        "Vật phòng": "568000",
+        "Huyền công": "568000",
+        "Huyền phòng": "568000",
+        "Tốc độ": "568000",
+        "Máu": "4568000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1079200",
+        "Vật phòng": "1079200",
+        "Huyền công": "1079200",
+        "Huyền phòng": "1079200",
+        "Tốc độ": "1079200",
+        "Máu": "8679200"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/b%E1%BB%95_sung_%E1%BA%A3nh/photo_2021-09-23_15-55-30.jpg",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 41,
+    "article_label": 41,
+    "name": "Sinh nhật 8 tuổi naruto",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Sinh Nhật 8 r [bị cắt]",
+      "mô_tả_trong_ảnh": "Naruto mừng sinh nhật 8 năm game Naruto568.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "568000",
+        "Vật phòng": "568000",
+        "Huyền công": "568000",
+        "Huyền phòng": "568000",
+        "Tốc độ": "568000",
+        "Máu": "5060800"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1079200",
+        "Vật phòng": "1079200",
+        "Huyền công": "1079200",
+        "Huyền phòng": "1079200",
+        "Tốc độ": "1079200",
+        "Máu": "9615520"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/b%E1%BB%95_sung_%E1%BA%A3nh/nu13.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt sau 'Sinh Nhật 8 r'"
+    ]
+  },
+  {
+    "index": 42,
+    "article_label": 42,
+    "name": "Hinata áo dài",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hinata Áo Dài",
+      "mô_tả_trong_ảnh": "Hinata mặc áo dài, mừng ngày Phụ Nữ Việt Nam.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "506000",
+        "Vật phòng": "456000",
+        "Huyền công": "506000",
+        "Huyền phòng": "456000",
+        "Tốc độ": "506000",
+        "Máu": "4560000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "961400",
+        "Vật phòng": "866400",
+        "Huyền công": "961400",
+        "Huyền phòng": "866400",
+        "Tốc độ": "961400",
+        "Máu": "8664000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/c45.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 43,
+    "article_label": 43,
+    "name": "Naruto Halloween",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Naruto Hallow [bị cắt]",
+      "mô_tả_trong_ảnh": "Cho kẹo hay bị ghẹo.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "606000",
+        "Vật phòng": "505000",
+        "Huyền công": "606000",
+        "Huyền phòng": "505000",
+        "Tốc độ": "606000",
+        "Máu": "5050000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1151400",
+        "Vật phòng": "959500",
+        "Huyền công": "1151400",
+        "Huyền phòng": "959500",
+        "Tốc độ": "1151400",
+        "Máu": "9595000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/c71.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt sau 'Naruto Hallow'"
+    ]
+  },
+  {
+    "index": 44,
+    "article_label": 44,
+    "name": "Shiba",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Shiba",
+      "mô_tả_trong_ảnh": "Shiba là một trong bảy chú chó ninja luôn trung thành đồng hành cùng Kakashi, có thể đưa vào đánh hơi để tìm kiếm và theo dõi ai đó.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "535000",
+        "Vật phòng": "485000",
+        "Huyền công": "535000",
+        "Huyền phòng": "485000",
+        "Tốc độ": "535000",
+        "Máu": "4585000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1016500",
+        "Vật phòng": "921500",
+        "Huyền công": "1016500",
+        "Huyền phòng": "921500",
+        "Tốc độ": "1016500",
+        "Máu": "8711500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/3.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 45,
+    "article_label": 45,
+    "name": "Naruto Noel",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Naruto Noel",
+      "mô_tả_trong_ảnh": "Nhân dịp Noel đến, Naruto mặc trang phục Noel, gửi quà Giáng Sinh đến mọi người.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "568200",
+        "Vật phòng": "568100",
+        "Huyền công": "568400",
+        "Huyền phòng": "568200",
+        "Tốc độ": "568200",
+        "Máu": "5682100"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1079580",
+        "Vật phòng": "1079390",
+        "Huyền công": "1079960",
+        "Huyền phòng": "1079580",
+        "Tốc độ": "1079580",
+        "Máu": "10795990"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/14.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 46,
+    "article_label": 46,
+    "name": "Toramaru",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Toramaru",
+      "mô_tả_trong_ảnh": "Toramaru sở hữu hình xăm chữ Mao xanh đậm ngay trán, từng so tài với Nhị Vĩ.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "586000",
+        "Vật phòng": "556000",
+        "Huyền công": "586000",
+        "Huyền phòng": "556000",
+        "Tốc độ": "586000",
+        "Máu": "5450000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1113400",
+        "Vật phòng": "1056400",
+        "Huyền công": "1113400",
+        "Huyền phòng": "1056400",
+        "Tốc độ": "1113400",
+        "Máu": "10355000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/23.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 47,
+    "article_label": 47,
+    "name": "Đạn tranh hổ",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Đạn Tranh Hổ",
+      "mô_tả_trong_ảnh": "Đạn Tranh Hổ là 1 trong những phong ấn rất mạnh và được xếp vào hàng cấm thuật.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "572500",
+        "Vật phòng": "542500",
+        "Huyền công": "572500",
+        "Huyền phòng": "542500",
+        "Tốc độ": "572500",
+        "Máu": "5250000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1087750",
+        "Vật phòng": "1030750",
+        "Huyền công": "1087750",
+        "Huyền phòng": "1030750",
+        "Tốc độ": "1087750",
+        "Máu": "9975000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/24.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 48,
+    "article_label": 48,
+    "name": "Gaara Thơ Ấu",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Gaara Thơ Ấ [bị cắt]",
+      "mô_tả_trong_ảnh": "Từ thuở bé, Gaara đã bị mọi người trong dân làng xa lánh, không có bạn bè.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "616000",
+        "Vật phòng": "595000",
+        "Huyền công": "616000",
+        "Huyền phòng": "595000",
+        "Tốc độ": "616000",
+        "Máu": "5550000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1170400",
+        "Vật phòng": "1130500",
+        "Huyền công": "1170400",
+        "Huyền phòng": "1130500",
+        "Tốc độ": "1170400",
+        "Máu": "10545000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/25.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt sau 'Gaara Thơ Ấ'"
+    ]
+  },
+  {
+    "index": 49,
+    "article_label": 49,
+    "name": "Gamahiro",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Gamahiro",
+      "mô_tả_trong_ảnh": "Gamahiro là một con cóc khổng lồ sống tại núi Myoboku. Cầm hai thanh kiếm lớn cùng với trình độ tuyệt vời.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "555500",
+        "Vật phòng": "505500",
+        "Huyền công": "555500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "555500",
+        "Máu": "4555000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1055450",
+        "Vật phòng": "960450",
+        "Huyền công": "1055450",
+        "Huyền phòng": "960450",
+        "Tốc độ": "1055450",
+        "Máu": "8654500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/32.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 50,
+    "article_label": 50,
+    "name": "Hyuga Neji",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hyuga Neji",
+      "mô_tả_trong_ảnh": "Quyết tâm trở nên mạnh hơn bất cứ ai để có thể tạo dựng tương lai mà cậu muốn với gia đình và bạn bè.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "550500",
+        "Vật phòng": "505500",
+        "Huyền công": "550500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "550500",
+        "Máu": "3955000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1045950",
+        "Vật phòng": "960450",
+        "Huyền công": "1045950",
+        "Huyền phòng": "960450",
+        "Tốc độ": "1045950",
+        "Máu": "7514500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/them%20anh/Screenshot_42.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 51,
+    "article_label": 51,
+    "name": "Hatake Kakashi",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hatake Kakas [bị cắt]",
+      "mô_tả_trong_ảnh": "Một trong những Ninja tài giỏi nhất của Làng Lá và thường được mọi người hỏi xin cao kiến hay tiến cử vào các vị trí lãnh đạo dù bản thân không thích phải gánh vác trách nhiệm.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "550500",
+        "Vật phòng": "505500",
+        "Huyền công": "550500",
+        "Huyền phòng": "505500",
+        "Tốc độ": "530500",
+        "Máu": "4155000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1045950",
+        "Vật phòng": "960450",
+        "Huyền công": "1045950",
+        "Huyền phòng": "960450",
+        "Tốc độ": "1007950",
+        "Máu": "7894500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/them%20anh/Screenshot_43.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt ở mép khung tên"
+    ]
+  },
+  {
+    "index": 52,
+    "article_label": 52,
+    "name": "Garaga",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Garaga",
+      "mô_tả_trong_ảnh": "Linh thú rắn mạnh nhất trong hang Ryuchi được Boruto triệu hồi, màu đỏ rực, mắt trái có vết sẹo dài.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "656800",
+        "Vật phòng": "656800",
+        "Huyền công": "656800",
+        "Huyền phòng": "656800",
+        "Tốc độ": "656800",
+        "Máu": "5865000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1247920",
+        "Vật phòng": "1247920",
+        "Huyền công": "1247920",
+        "Huyền phòng": "1247920",
+        "Tốc độ": "1247920",
+        "Máu": "11143500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Screenshot_3.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 53,
+    "article_label": 52,
+    "name": "Hidan Cousin",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hidan Cousin",
+      "mô_tả_trong_ảnh": "Anh em của Jerry mặc thời trang Hidan đi tìm Tom.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "575500",
+        "Vật phòng": "535000",
+        "Huyền công": "575500",
+        "Huyền phòng": "535000",
+        "Tốc độ": "575500",
+        "Máu": "4357500"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1093450",
+        "Vật phòng": "1016500",
+        "Huyền công": "1093450",
+        "Huyền phòng": "1016500",
+        "Tốc độ": "1093450",
+        "Máu": "8279250"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/6.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 54,
+    "article_label": 53,
+    "name": "NejChu",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "NejChu",
+      "mô_tả_trong_ảnh": "NejChu trạng thái Bát Quái Chưởng.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "565300",
+        "Vật phòng": "556000",
+        "Huyền công": "565300",
+        "Huyền phòng": "556000",
+        "Tốc độ": "565300",
+        "Máu": "4575000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1074070",
+        "Vật phòng": "1056400",
+        "Huyền công": "1074070",
+        "Huyền phòng": "1056400",
+        "Tốc độ": "1074070",
+        "Máu": "8692500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/7.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 55,
+    "article_label": 54,
+    "name": "Urushi",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Urushi",
+      "mô_tả_trong_ảnh": "Urushi có bộ lông màu trắng và nâu nhạt, các giác quan cao cấp để theo dõi mục tiêu một cách dễ dàng.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "656800",
+        "Vật phòng": "656800",
+        "Huyền công": "656800",
+        "Huyền phòng": "656800",
+        "Tốc độ": "656800",
+        "Máu": "5865000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1247920",
+        "Vật phòng": "1247920",
+        "Huyền công": "1247920",
+        "Huyền phòng": "1247920",
+        "Tốc độ": "1247920",
+        "Máu": "11143500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/48.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 56,
+    "article_label": 55,
+    "name": "TobiSquirt",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "TobiSquirt",
+      "mô_tả_trong_ảnh": "Đội trưởng anti Uchiha.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "570000",
+        "Vật phòng": "570000",
+        "Huyền công": "570000",
+        "Huyền phòng": "570000",
+        "Tốc độ": "570000",
+        "Máu": "4457000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1083000",
+        "Vật phòng": "1083000",
+        "Huyền công": "1083000",
+        "Huyền phòng": "1083000",
+        "Tốc độ": "1083000",
+        "Máu": "8468300"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/47.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 57,
+    "article_label": 56,
+    "name": "Susanoo Tom",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Susanoo Tom [bị cắt]",
+      "mô_tả_trong_ảnh": "Trạng thái Susanoo mới của tộc Uchiha.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "570500",
+        "Vật phòng": "545000",
+        "Huyền công": "570500",
+        "Huyền phòng": "545000",
+        "Tốc độ": "570500",
+        "Máu": "4457500"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1083950",
+        "Vật phòng": "1035500",
+        "Huyền công": "1083950",
+        "Huyền phòng": "1035500",
+        "Tốc độ": "1083950",
+        "Máu": "8469250"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/49.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt ở mép khung tên"
+    ]
+  },
+  {
+    "index": 58,
+    "article_label": 57,
+    "name": "Hurricane Tom",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Hurricane Tom [bị cắt]",
+      "mô_tả_trong_ảnh": "Mèo Tom cosplay thành Uchiha Sasuke.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "554700",
+        "Vật phòng": "570500",
+        "Huyền công": "554700",
+        "Huyền phòng": "570500",
+        "Tốc độ": "554700",
+        "Máu": "4895000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1053930",
+        "Vật phòng": "1083950",
+        "Huyền công": "1053930",
+        "Huyền phòng": "1083950",
+        "Tốc độ": "1053930",
+        "Máu": "9300500"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/50.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt ở mép khung tên"
+    ]
+  },
+  {
+    "index": 59,
+    "article_label": 58,
+    "name": "Mitsuki",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Mitsuki",
+      "mô_tả_trong_ảnh": "Là một đứa trẻ bí ẩn, được tạo ra từ thí nghiệm của Orochimaru.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "637000",
+        "Vật phòng": "587500",
+        "Huyền công": "637000",
+        "Huyền phòng": "587500",
+        "Tốc độ": "637000",
+        "Máu": "4900000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1210300",
+        "Vật phòng": "1116250",
+        "Huyền công": "1210300",
+        "Huyền phòng": "1116250",
+        "Tốc độ": "1210300",
+        "Máu": "9310000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/51.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "clear",
+    "unreadable_parts": []
+  },
+  {
+    "index": 60,
+    "article_label": 59,
+    "name": "Tiên Nhân Jiraiya",
+    "category": "Thông Linh Thú",
+    "fields": {
+      "tên_trong_ảnh": "Tiên Nhân Ji [bị cắt]",
+      "mô_tả_trong_ảnh": "Sannin huyền thoại của Nhẫn giới, sở hữu khí phách và kinh nghiệm của một bậc thầy nhẫn giả.",
+      "Thuộc tính cấp 1": {
+        "Vật công": "568000",
+        "Vật phòng": "568000",
+        "Huyền công": "568000",
+        "Huyền phòng": "568000",
+        "Tốc độ": "568000",
+        "Máu": "5680000"
+      },
+      "Thuộc tính max cấp": {
+        "Vật công": "1079200",
+        "Vật phòng": "1079200",
+        "Huyền công": "1079200",
+        "Huyền phòng": "1079200",
+        "Tốc độ": "1079200",
+        "Máu": "10792000"
+      },
+      "không_hiển_thị_trong_ảnh": [
+        "phẩm/bậc",
+        "kỹ năng chủ động",
+        "kỹ năng bị động",
+        "điều kiện kích hoạt"
+      ]
+    },
+    "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260927162421-1.png",
+    "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+    "source_type": "official_web_image",
+    "read_status": "partial",
+    "unreadable_parts": [
+      "tên_trong_ảnh bị cắt ở mép khung tên"
+    ]
+  }
+]
