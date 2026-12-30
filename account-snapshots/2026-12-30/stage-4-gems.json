@@ -1,0 +1,78 @@
+{
+  "stage": "stage-4-gems",
+  "status": "partial",
+  "observed_at": "2026-12-30T23:50:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "equipped_gems_from_gear_tooltips": {
+      "relaxed (Main)": [
+        "Ngọc Chu Tước 10 sao Lực tay +53.0%",
+        "Ngọc Bạch Hổ 10 sao Nhanh nhẹn +53.0%",
+        "Ngọc Huyền Vũ 10 sao Thể lực +53.0%",
+        "Ngọc c.xác cấp 12 Chính xác +20.0%",
+        "Ngọc Né tránh cấp 12 Né tránh +20.0%",
+        "Ngọc bạo kích cấp 12 Bạo kích +20.0%",
+        "Ngọc tổn thương cấp 7 Tổn thương +10%",
+        "Ngọc Phá kích cấp 12 Phá kích +20.0%",
+        "Ngọc Kháng bạo cấp 12 Kháng bạo +20.0%"
+      ],
+      "Lục Đạo Naruto": [
+        "Ngọc Chu Tước 17 sao Lực tay +75.0%",
+        "Ngọc Bạch Hổ 10 sao Nhanh nhẹn +53.0%",
+        "Ngọc Huyền Vũ 12 sao Thể lực +59.0%",
+        "Ngọc c.xác cấp 12 Chính xác +20.0%",
+        "Ngọc bạo kích cấp 12 Bạo kích +20.0%",
+        "Ngọc đỡ đòn cấp 12 Chống đỡ +20.0%",
+        "Ngọc tổn thương cấp 10 Tổn thương +18.0%",
+        "Ngọc Phá kích cấp 12 Phá kích +20.0%",
+        "Ngọc Bát Chi Quỳnh Câu Nộ khí ban đầu +24.0%"
+      ],
+      "Sasuke-Itachi": [
+        "Ngọc Chu Tước 12 sao Lực tay +59.0%",
+        "Ngọc Bạch Hổ 10 sao Nhanh nhẹn +53.0%",
+        "Ngọc Huyền Vũ 12 sao Thể lực +59.0%",
+        "Ngọc c.xác cấp 12 Chính xác +20.0%",
+        "Ngọc Né tránh cấp 12 Né tránh +20.0%",
+        "Ngọc bạo kích cấp 12 Bạo kích +20.0%",
+        "Ngọc tổn thương cấp 9 Tổn thương +15.0%",
+        "Ngọc Phá kích cấp 12 Phá kích +20.0%",
+        "Ngọc miền thương cấp 7-9 Miễn thương +10-15%",
+        "Ngọc Kháng bạo cấp 12 Kháng bạo +20.0%"
+      ],
+      "Indra-Ashura": [
+        "Ngọc Bạch Hổ 11 sao Nhanh nhẹn +56.0%",
+        "Ngọc Thanh Long 12 sao Tinh thần +59.0%",
+        "Ngọc Huyền Vũ 12-13 sao Thể lực +59.0-62.0%",
+        "Ngọc c.xác cấp 12 Chính xác +20.0%",
+        "Ngọc bạo kích cấp 12 Bạo kích +20.0%",
+        "Ngọc đỡ đòn cấp 12 Chống đỡ +20.0%",
+        "Ngọc Phá kích cấp 12 Phá kích +20.0%",
+        "Ngọc Bát Chi Quỳnh Câu Nộ khí ban đầu +24.0%",
+        "Ngọc miền thương cấp 11-12 Miễn thương +21-25%"
+      ],
+      "Kabuto Snake": [
+        "Ngọc Bạch Hổ 17 sao Nhanh nhẹn +75.0%",
+        "Ngọc Thanh Long 15-17 sao Tinh thần +68.0-75.0%",
+        "Ngọc Huyền Vũ 12 sao Thể lực +59.0%",
+        "Ngọc c.xác cấp 12 Chính xác +20.0%",
+        "Ngọc bạo kích cấp 12 Bạo kích +20.0%",
+        "Ngọc đỡ đòn cấp 12 Chống đỡ +20.0%",
+        "Ngọc tổn thương cấp 12 Tổn thương +25.0%",
+        "Ngọc Phá kích cấp 12 Phá kích +20.0%",
+        "Ngọc Bát Chi Quỳnh Câu Nộ khí ban đầu +24.0%"
+      ]
+    },
+    "reserve_gem_storage": "[chưa mở Ibiki - bổ sung nếu kịp]",
+    "notes": "Danh sách ngọc khảm lặp lại trên tooltip từng món trang bị; số lượng từng viên theo món chưa tách riêng.",
+    "ngoc_tren_vu_khi_5_tuong": {
+      "relaxed_Main": "Chu Tước 10 sao Lực tay+53%, Bạch Hổ 10 sao Nhanh nhẹn+53%, Huyền Vũ 10 sao Thể lực+53%, c.xác cấp12 +20%, Né tránh cấp12 +20%, bạo kích cấp12, tổn thương cấp7 +10%, Phá kích cấp12",
+      "Luc_Dao_Naruto": "Chu Tước 17 sao Lực tay+75%, Bạch Hổ 10 sao Nhanh nhẹn+53%, Huyền Vũ 12 sao Thể lực+59%, c.xác12 +20%, bạo kích12 Chống đỡ+20% [nhãn tooltip], đỡ đòn12, tổn thương10 +18%, Phá kích12 +20%",
+      "Sasuke_Itachi": "Chu Tước 12 sao Lực tay+59%, Bạch Hổ 10 sao Nhanh nhẹn+53%, Huyền Vũ 12 sao Thể lực+59%, c.xác12 +20%, Né tránh12 +20%, bạo kích12, tổn thương9 +15%, Phá kích12",
+      "Indra_Ashura": "Bạch Hổ 11 sao Nhanh nhẹn+56%, Thanh Long 12 sao Tinh thần+59%, Huyền Vũ 13 sao Thể lực+62%, c.xác12 +20%, bạo kích12, đỡ đòn12, Phá kích12 +20%, Bát Chỉ Quỳnh Câu Nộ khí ban đầu+24%",
+      "Kabuto_Snake_Sage": "Bạch Hổ 17 sao Nhanh nhẹn+75%, Thanh Long 17 sao Tinh thần+75%, Huyền Vũ 12 sao Thể lực+59%, c.xác12 +20%, bạo kích12, đỡ đòn12, tổn thương12 +25%, Phá kích12",
+      "note": "Ngọc trên các món còn lại + tab Khảm nạm Ibiki chưa đối chiếu từng ô trong lượt này; kho ngọc dự bị trong túi đã thống kê ở stage-7 (6 Chu Tước 10 sao, Đá Vương Giả 369, ~54 viên cấp thấp)."
+    }
+  }
+}

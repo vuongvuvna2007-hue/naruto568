@@ -1,0 +1,68 @@
+{
+  "stage": "stage-6-summons-global",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "thong_linh_thu_F044": {
+      "main": "Jiraiya Lv.20",
+      "sub": "4 Hiệp Lv.20",
+      "khe_uoc": "50%",
+      "slots": "24/48",
+      "bonus": {
+        "Vật công": 1247920,
+        "Vật phòng": 1247920,
+        "Huyền công": 1247920,
+        "Huyền phòng": 1247920,
+        "Tốc độ": 1247920,
+        "Máu": 11143500
+      },
+      "tu_luyen": {
+        "Vật công": 11610,
+        "Vật phòng": 5805,
+        "Huyền công": 11610,
+        "Huyền phòng": 5805,
+        "Tốc độ": 16254,
+        "Máu": 61533
+      }
+    },
+    "vi_thu_F041": {
+      "form": "Tiên·7 vĩ Kaku / Tiên·7 Vĩ Trọng",
+      "cap_hon": "7 Đuôi 9 cấp",
+      "luyen_hon_bonus": "94.0%",
+      "hon_tran": [
+        {
+          "name": "Xà Bàn Trận",
+          "level": 40,
+          "rank": "Cấp Tân Thủ"
+        },
+        {
+          "name": "Ngư Lân Trận",
+          "level": 40,
+          "rank": "Cấp Nhẫn",
+          "active": true
+        },
+        {
+          "name": "Phương Viên Trận",
+          "level": 40,
+          "rank": "Cấp Ảnh"
+        }
+      ]
+    },
+    "lien_ket_linh_thu_F032": "[chưa mở]",
+    "ninja_lien_ket_F019": "8/8 nhóm Siêu cấp liên kết 5/5, 4 tổ hợp đầu LV.100 + tổ hợp Thần bí LV.1 mỗi nhóm: Đội ninja (Đội 7/10/8/3/Anbu), Akatsuki (Chu-Nam/Ngọc-Thanh/Tam-Bắc/Bạch-Linh/Ngọc-Huyền), Biệt đội (Đặc giám/Sannin/Ràng buộc sinh tử/Đội Ưng/Vật chủ Thập Vĩ), Kage (Hokage/Tsuchikage/Mizukage/Raikage/Ánh sáng vàng), Ninja đại chiến (Susanoo/Thủ hộ làng lá/Truyền thừa Lục Đạo/Uế thổ chuyển sinh/Nhẫn giới nữ thần), Chiến Đội (Kế Thừa Otsutsuki/Nữ Thần Giáng Lâm/Huynh Đệ Chi Tranh/Hợp Tác Tốt Nhất/Phản Công), Hội Tụ (Đồng Thuật/Akatsuki/Gắn Kết Phu Thê/Ninja đặc biệt/Mangekyou Sharingan), Khởi Chiến (Phản diện/Ngoại quốc/Phong cách mới/Thời đại cũ/Kỹ năng đặc biệt). Không nhóm nào thiếu.",
+    "canh_ninja_F030": "[chưa mở]",
+    "than_moc_F034": "[chưa mở]",
+    "sach_ao_nghia_F037": "[chưa mở]",
+    "co_than_chi_lo_F100": "[chưa mở]",
+    "r3": {
+      "F032_lien_ket_linh_thu": "Tro Thu 1,2,4,5 Sieu cap 5/5; Tro Thu 3 chi 3/5 (thieu Doi 11 cong kich va Doi 15 Than bi). Doi LV100 cong/phong/mau/toc; Than bi LV20 +30% hieu qua to hop (Tro1-2-4-5). Bonus chi tiet trong anh r3-trothu*.",
+      "F030_canh": "Bac 10 Sao 10 day cap; toan doi L.Tay/T.Than/N.Ben 121410, The luc 486010, TL sat/mien thuong 40%; ao hoa: toc+40%, Vat/Huyen cong+30%, con 7 ngay; Ngu Sac Long Vu 577",
+      "F034_than_moc": "Thap Vi-Bien Doi Tan Cong, Cap Chakra 55 (1613051/30000000); Luc tay/Tinh than/Nhay ben 15400, The luc 30800, M.Thuong 9%, Hop kich 8%, Cuu vien 8% (cong them trong ngoac); Trai Chakra x23. Chi tac dung PVE theo mo ta.",
+      "F037_sach_ao_nghia": "Hu sach; Thuc 112258, Ao 10047657; node Hu5 Ky Hoa Thu Bi Y-Loi: cong toan bo 120%, toan quan +2% toc 1 luot, can 1600000 Ao + 160000 Thuc; Hu6: Doi truong TL Luc Tay+1.8 can 640000 Ao + 100000 Thuc. Kich hoat sach thu 6 mo Thuc Tinh Dia Ha Thanh.",
+      "F100_co_than": "Nuoc Co Than 2210; 8/9 Dao Quan 100% 5 sao (Lam/Binh/Dau/Gia/Tien/Ta/Giai/Tran), Liet Dao Quan 95% 4/5 sao; tooltip hieu ung tung quan khong hien khi hover"
+    }
+  }
+}

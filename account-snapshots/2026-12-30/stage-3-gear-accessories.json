@@ -1,0 +1,161 @@
+{
+  "stage": "stage-3-gear-accessories",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "heroes": {
+      "relaxed (Main)": {
+        "set": "Mitsuki-Tiên Thuật (6/6)",
+        "base_stat": 90000,
+        "accessories": [
+          "Nón Madara-Tam Mục",
+          "Dây Chuyền Madara-Tam Mục",
+          "Madara Ngọc Bội",
+          "Madara Hộ Phù",
+          "Madara Vòng Tay",
+          "Madara Lắc Tay"
+        ],
+        "phap_khi": [
+          "Tam Nhật Tinh Đao bậc 12 L.Tay+586245",
+          "Nhật Ảnh Thiên Điền T.Thần+97120",
+          "Thiên Chi Cung N.Bén+405961",
+          "Ngọc Mộc Khai Hoa Thể lực+1848395"
+        ]
+      },
+      "Lục Đạo Naruto": {
+        "set": "Madara-Tam Mục (6/6)",
+        "base_stat": "190000-230000",
+        "accessories": [
+          "Nón Mamushi-Thập vĩ",
+          "Dây Chuyền Mamushi-Thập vĩ",
+          "Ngọc Bội Isshiki",
+          "Hộ Phù Isshiki",
+          "Vòng Tay Madara-Tam Mục",
+          "Lắc Tay Madara-Tam Mục"
+        ],
+        "phap_khi": [
+          "Thiên Chiếu Mâu L.Tay+1949337",
+          "Bộc Phá Kính T.Thần+314200",
+          "Bát Xích Quỳnh Khúc Ngọc N.Bén+1481496",
+          "Pháp Khí Hồ Lô Cát Thể lực+7878262"
+        ]
+      },
+      "Sasuke-Itachi": {
+        "set": "Eida-Toàn Năng (6/6)",
+        "base_stat": "190000-230000",
+        "accessories": [
+          "Nón Ryu-Thập vĩ",
+          "Dây Chuyền Ryu-Thập vĩ",
+          "Ngọc Bội Boruto-Uzuhiko",
+          "Hộ Phù Boruto-Uzuhiko",
+          "Vòng Tay Ryu-Thập vĩ",
+          "Lắc Tay Ryu-Thập vĩ"
+        ],
+        "phap_khi": [
+          "Thất Tinh Kiếm L.Tay+1067808",
+          "Nhật Ảnh Thiên Điền bậc 12 T.Thần+140250",
+          "Thiên Chi Cung bậc 12 N.Bén+511912",
+          "Hũ Phách Tịnh Bình Thể lực+4787884"
+        ]
+      },
+      "Indra-Ashura": {
+        "set": "Lục Đạo Luân Hồi (6/6)",
+        "base_stat": "190000-230000",
+        "accessories": [
+          "Nón Madara-Tam Mục",
+          "Dây Chuyền Madara-Tam Mục",
+          "Ngọc Bội Hidari-Thập vĩ",
+          "Hộ Phù Hidari-Thập vĩ",
+          "Vòng Tay Matsuri-Thập vĩ",
+          "Lắc Tay Matsuri-Thập vĩ"
+        ],
+        "phap_khi": [
+          "Tam Nhật Tinh Đao bậc 12 L.Tay+140250",
+          "Yata Mirror T.Thần+1609089",
+          "Thiên Chi Cung bậc 12 N.Bén+611489",
+          "Hổ Phách Hồ Lô Thể lực+6748747"
+        ]
+      },
+      "Kabuto Snake": {
+        "set": "Lục Đạo Luân Hồi (6/6)",
+        "base_stat": "190000-230000",
+        "accessories": [
+          "Nón Mamushi-Thập vĩ",
+          "Dây Chuyền Mamushi-Thập vĩ",
+          "Ngọc Bội Jura-Thập vĩ",
+          "Hộ Phù Jura-Thập vĩ",
+          "Vòng Tay Hidari-Thập vĩ",
+          "Lắc Tay Hidari-Thập vĩ"
+        ],
+        "phap_khi": [
+          "Tam Nhật Tinh Đao L.Tay+97120",
+          "Yata Mirror T.Thần+1850098",
+          "Bát Xích Quỳnh Khúc Ngọc N.Bén+2693630",
+          "Hổ Phách Hồ Lô Thể lực+6704445"
+        ]
+      }
+    },
+    "common": "Mọi món trang bị 6 món/tướng: Cấp giám định 20, Đục lỗ 2/2. Tên từng món/cấp cường hóa bị cắt ở đầu tooltip nên chưa chép được; chỉ số gốc và dòng tẩy luyện chính đã xem trên tooltip từng món.",
+    "tien_nhan_bao_cu_F025": "[chưa mở - bổ sung chặng 6]",
+    "so_nhiem_vu_F036": "[chưa mở]",
+    "sets_5_tuong_chinh": {
+      "relaxed_Main": "Bộ Mitsuki-Tiên Thuật (6/6), vũ khí Lv.200 giám định 20, Lực vật công 90000 (+8400), tẩy luyện T.Lệ đỡ đòn +4.1%/T.Thần +647/T.Lệ né tránh +4.1%, đục lỗ 2/2",
+      "Luc_Dao_Naruto": "Bộ Madara-Tam Mục (6/6), giám định 20, Lực vật công 215000 (+7200), tẩy luyện T.Lệ né tránh +4.2%/T.Thần +654/T.Lệ C.Xác +5.2%, đục lỗ 2/2. 6 món: miễn thương+450%, sát thương+450%, Phá kích+300%, giảm công địch+300%, trừ giảm thủ địch+350%; sau thi triển kỹ năng ngẫu nhiên khiến 2 kẻ địch không thể nhận trạng thái tăng ích 2 lượt (không thể giải)",
+      "Sasuke_Itachi": "Bộ Eida-Toàn Năng (6/6), giám định 20, Lực vật công 215000 (+8400), tẩy luyện T.Lệ đỡ đòn +4.1%/Thể lực +1870/T.Lệ C.Xác +5.0%, đục lỗ 2/2. 6 món: miễn thương+450%, sát thương+450%, C.Xác+300%, giảm công địch+300%, giảm thủ địch+350%, trừ giảm thủ địch+260%; sau thi triển kỹ năng có 1000% tỉ lệ ngẫu nhiên khiến toàn quân địch hỗn loạn và giúp toàn quân ta vào Trạng Thái Siêu Né 2 lượt",
+      "Indra_Ashura": "Bộ Lục Đạo Luân Hồi (6/6), giám định 20, Lực Huyền Công 215000 (+8400), tẩy luyện N.Bén +688/T.Thần +671/T.Lệ C.Xác +5.2%, đục lỗ 2/2. 6 món: N.Bén+500000, miễn thương+450%, sát thương+450%, Máu+65%, giảm công địch+250%, giảm thủ địch+210%; sau thi triển kỹ năng ngẫu nhiên 3 đồng đội vào trạng thái miễn khống chế và tăng toàn quân ta 10% tốc độ 2 lượt",
+      "Kabuto_Snake_Sage": "Bộ Lục Đạo Luân Hồi (6/6), giám định 20, Lực Huyền Công 215000 (+8400), tẩy luyện L.Tay +654/T.Lệ C.Xác +5.2%/Thể lực +1829, đục lỗ 2/2, hiệu ứng 6 món như Indra",
+      "trang_suc_hieu_qua_bo": {
+        "Luc_Dao_Naruto": "Lực tay 1000000, Tinh thần 400000, Thể lực 3100000, Nhạy bén 400000; Tăng phe ta T.Lệ thành công kỹ năng khống chế+320%, T.Lệ C.Xác+210%, T.Lệ Kháng bạo+210%, Bản thân giảm công địch+420%",
+        "Sasuke_Itachi": "Lực tay 1000000, Tinh thần 400000, Thể lực 4050000, Nhạy bén 1000000; Máu+40%, T.Lệ C.Xác+250%, T.Lệ né tránh+250%, Bản thân trừ giảm thủ địch+420%, T.Lệ Phá kích+120%, T.Lệ sát thương+200%, Bản thân [bị cắt]",
+        "Indra_Ashura": "Lực tay 400000, Tinh thần 1000000, Thể lực 4050000, Nhạy bén 1000000; Sau khi tạo thành sát thương, sát thương tăng thêm+120%, Giảm phe địch T.Lệ thành công kỹ năng khống chế+180%, Bản thân giảm công địch+180%",
+        "Kabuto_Snake_Sage": "Lực tay 1000000, Tinh thần 400000, Thể lực 3100000, Nhạy bén 400000; hiệu ứng như Lục Đạo Naruto"
+      },
+      "note": "Tên từng món/cấp cường hóa từng ô chưa hover hết 6 món x 5 tướng; set + vũ khí + trang sức tổng đã đọc. F025/F036 chưa mở riêng."
+    },
+    "gear_detail_r3": {
+      "note": "Tooltip ten mon bi cat mep tren; ten/Lv/cap cuong hoa lay tu man Cuong hoa. Tat ca giam dinh 20, duc lo 2/2. Ngoc kham nam trong tooltip la tong cua tuong, khong tach theo mon.",
+      "Main_Mitsuki_TienThuat": {
+        "set_effect": "2: TL hop kich/mien thuong/sat thuong +90%, Vat/Huyen phong +90%. 4: N.Ben+120000, giam thu/cong dich +120%, tru giam thu/cong dich +120%. 6: tang phe ta TL thanh cong khong che +180%, giam phe dich -180%, Vat/Huyen cong +60%, TL mien/sat thuong +90%, sau skill toan dich trung doc mat mau 2 luot he so 200%.",
+        "g1_vu_khi": "Vat cong 90000(+8400), giam dinh tang 43308, tay: TL do don+4.1%, T.Than+647, TL ne tranh+4.1%",
+        "g2": "Vat phong 90000(+2100), tang 16254, T.Than+627 L.Tay+662 TL B.Kich+4.2%",
+        "g3_giay": "Toc 90000(+5040), tang 32508, The luc+1724 N.Ben+675 L.Tay+697",
+        "g4": "Vat phong 90000(+2100), tang 16254, L.Tay+665 The luc+1708 TL B.Kich+4.1%",
+        "g5": "Huyen phong 90000(+4200), tang 32508, N.Ben+667 TL B.Kich+4.2% T.Than+681",
+        "g6_dai": "The luc 900000(+15750), tang 97524, TL do don+4.0% B.Kich+3.8% ne+4.1%",
+        "accessories": "a1 Non Madara-Tam Muc L.Tay200000 + a4 Day Chuyen Madara-Tam Muc L.Tay200000 (Bo Thu Kich 2/2: sat thuong them+120% sau gay sat thuong, giam dich TL khong che+180%, giam cong dich+180%, sau bi tan cong 3 dong doi +200% mien thuong 1 luot khong xoa); a2 Madara Ngoc Boi T.Than100000 + a5 Madara Ho Phu T.Than100000 (Bo Bat Khuat Madara: Vat/Huyen cong+30%, Mau+40%, giam thu dich+60%, sau skill 500% 1-2 dich cam hoi no 1 luot); a3 Gang TRONG, a6 Nhan TRONG"
+      },
+      "LucDao_Madara_TamMuc": {
+        "set_effect": "2: mien/sat thuong+250%, hop kich+120%, do don+300%. 4: tru giam cong+120% thu+150%, Vat/Huyen cong+70%, giam dich TL khong che+600%, C.Xac+150%. 6: tru giam cong+180%, mien/sat+450%, Pha kich+300%, giam cong+300% thu+260%, tru giam thu+350%, sau skill ngau nhien 2 dich khong nhan tang ich 2 luot.",
+        "g1": "Vat cong 215000(+7200) tang43308 TL ne+4.2% T.Than+654 C.Xac+5.2% gia3301973600",
+        "g2": "Vat phong 190000(+1800) tang16254 T.Than+692 ne+4.2% do don+4.0%",
+        "g3": "Toc 215000(+4320) tang32508 The luc+1915 do don+4.1% B.Kich+4.2%",
+        "g4": "Vat phong 190000(+1800) tang16254 T.Than+654 C.Xac+5.1% N.Ben+686",
+        "g5": "Huyen phong 230000(+3600) tang32508 L.Tay+675 ne+4.0% B.Kich+4.2%",
+        "g6": "The luc 1750000(+13500) tang97524 C.Xac+4.8% do don+4.2% ne+4.2%",
+        "accessories": "Non+Day Chuyen Mamushi-Thap vi L.Tay500000 (tang phe ta TL khong che+320%, C.Xac+210%, Khang bao+210%, giam cong dich+420%); Ngoc Boi+Ho Phu Isshiki T.Than200000 (sat thuong+200%, giam cong+180%, tru giam thu+180%, mien thuong+200%); Gang+Nhan Boruto-Uzuhiko The luc1550000 (do don+120%, mien+200%, tru giam thu+250%, sau bi tan cong 3 dich Uzuhiko -30% mau hien tai 2 luot)"
+      },
+      "SasukeItachi_Eida_ToanNang": {
+        "set_effect": "2: mien/sat+250%, ne+300%, giam dich TL khong che+90%. 4: tru giam cong+150% thu+120%, Vat/Huyen cong+70%, Pha kich+150%, tang phe ta TL khong che+600%. 6: mien/sat+450%, C.Xac+300%, giam cong+180%, tru giam cong+300%, giam thu+350%, tru giam thu+260%, sau skill 1000% toan dich hon loan + toan ta Sieu Ne 2 luot.",
+        "items": "g1 Vat cong215000(+8400) do don+4.1% The luc+1870 C.Xac+5.0%; g2 Vat phong190000(+2100) do don+4.2% C.Xac+4.9% L.Tay+683; g3 Toc215000(+5040) C.Xac+5.0% The luc+1917 L.Tay+673; g4 Vat phong190000(+2100) N.Ben+682 C.Xac+4.9% T.Than+689; g5 Huyen phong230000(+4200) T.Than+698 The luc+1816 N.Ben+662; g6 The luc1750000(+15750) N.Ben+693 do don+3.9% ne+4.1%",
+        "accessories": "Non+Day Chuyen Ryu-Thap vi L.Tay500000 (Mau+40%, C.Xac+250%, ne+250%, tru giam thu+420%); Ngoc Boi+Ho Phu Boruto-Uzuhiko T.Than200000 (Pha kich+120%, sat+200%, tru giam thu+250%, Uzuhiko 3 dich -30% mau 2 luot sau bi tan cong); Gang+Nhan Mamushi-Thap vi The luc2025000 (tang TL khong che+320%, do don+210%, Khang bao+210%, tru giam cong+420%)"
+      },
+      "Indra_LucDao_LuanHoi": {
+        "set_effect": "2: mien/sat+250%, hop kich+120%, Huyen/Vat phong+150%. 4: tru giam cong+120% thu+150%, Vat/Huyen cong+70%, giam dich TL khong che+600%, tang phe ta +450%. 6: N.Ben+500000, mien/sat+450%, Mau+65%, giam cong+250% thu+210%, sau skill 3 dong doi mien khong che + toan ta +10% toc 2 luot.",
+        "items": "g1 Huyen cong215000(+8400) N.Ben+688 T.Than+671 C.Xac+5.2%; g2 Vat phong190000(+2114) ne+4.1% do don+3.9% C.Xac+4.7%; g3 Toc215000(+5040) The luc+1884 N.Ben+694 T.Than+661; g4 Vat phong190000(+2114) do don+4.1% L.Tay+662 C.Xac+4.9%; g5 Huyen phong230000(+4228) The luc+1830 do don+3.9% B.Kich+4.1%; g6 The luc1750000(+15750) C.Xac+4.8% L.Tay+685 ne+4.1%",
+        "accessories": "Non+Day Chuyen Madara-Tam Muc L.Tay200000 (nhu Main); Ngoc Boi+Ho Phu Hidari-Thap vi T.Than500000 (tang TL khong che+320%, Pha kich+210%, C.Xac+210%, tru giam thu+420%); Gang+Nhan Matsuri-Thap vi The luc2025000 (giam dich TL khong che+320%, do don+210%, Khang bao+210%, giam cong dich+420%)"
+      },
+      "Kabuto": "[blocked] anh gear/acc Kabuto chup trung panel Indra-Ashura, chua co so lieu rieng; set Luc Dao Luan Hoi 6/6 da biet tu luot truoc. VM restart 00:29 31/12 truoc khi chup lai.",
+      "F025_F036": "[blocked] chua mo rieng trong luot nay truoc khi mat phien"
+    },
+    "gear_names_r3": {
+      "Main": "Kiem Mitsuki-Tien Thuat Lv200 c.hoa200; Ho Ngach/Giap/Phi Phong/Giay/Dai Mitsuki-Tien Thuat Lv150 c.hoa150",
+      "LucDao": "Phi Tieu Madara-Tam Muc Lv200/200; Ho Ngach/Giap/Phi Phong/Giay/Dai Madara-Tam Muc Lv150/150",
+      "Sasuke": "Phi Tieu Eida-Toan Nang Lv200/200; 5 mon con lai Eida-Toan Nang Lv150/150",
+      "Indra": "Sach Luc Dao Luan Hoi Lv200/200; Ho Ngach/Giap/Phi Phong Lv151/151; Giay/Dai Lv150/150",
+      "Kabuto": "Sach Luc Dao Luan Hoi Lv200/200; Ho Ngach Lv192/192; Giap Lv162/162; Phi Phong Lv150/150; Giay/Dai Lv151/151"
+    }
+  }
+}

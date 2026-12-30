@@ -1,0 +1,320 @@
+{
+  "stage": "stage-5-roster-investments",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "roster_count": "Tướng 15/29",
+    "page1": [
+      "relaxed",
+      "Lục Đạo Naruto",
+      "Sasuke-Itachi",
+      "Indra-Ashura",
+      "Kabuto Snake",
+      "Akatsuki Itachi [bị cắt]",
+      "Hokage Đệ I [bị cắt]",
+      "Pain-Ningendo [bị cắt]",
+      "Otsutsuki Toneri [bị cắt]",
+      "Otsutsuki Isshiki [bị cắt]"
+    ],
+    "reserve_seen": [
+      {
+        "name": "Akatsuki Itachi",
+        "tier": "SSS",
+        "level": "3 CS 43 cấp",
+        "power": 101737130,
+        "gear": "trống"
+      },
+      {
+        "name": "Hokage Đệ I",
+        "tier": "SSS",
+        "level": "3 CS 38 cấp",
+        "power": 118978690
+      },
+      {
+        "name": "Pain-Ningendo",
+        "tier": "SSS",
+        "level": "3 CS 37 cấp",
+        "power": 140412640
+      },
+      {
+        "name": "Otsutsuki Isshiki",
+        "tier": "SSS",
+        "level": "3 CS 37 cấp",
+        "power": 126071460
+      }
+    ],
+    "page2": [
+      {
+        "name": "Baryon-Kurama [tên bị cắt trong danh sách]",
+        "tier": "SSS",
+        "level": "3 CS 32 cấp",
+        "power": 120939720,
+        "gear": "2 món (vũ khí + 1 món), còn lại trống",
+        "pve": {
+          "Vật công": 28479850,
+          "Vật phòng": 32600340,
+          "Huyền phòng": 28407712,
+          "Máu": 99631720,
+          "Tốc độ": 30514094,
+          "Nộ khí ban đầu": 50,
+          "TL sát thương": "1046.11%",
+          "TL miễn thương": "706.2%",
+          "TL chính xác": "119.3%",
+          "TL né tránh": "61.88%",
+          "TL bạo kích": "40%",
+          "TL kháng bạo": "63%",
+          "TL phá kích": "54%",
+          "TL đỡ đòn": "55.1%",
+          "TL hợp kích": "131.1%",
+          "TL cứu viện": "37.5%"
+        }
+      },
+      {
+        "name": "Orochimaru Ất Tý",
+        "tier": "SSS",
+        "level": "3 CS 30 cấp",
+        "power": 109097500,
+        "gear": "trống (khỏa thân)",
+        "pve": {
+          "Huyền công": 24529154,
+          "Vật phòng": 18929262,
+          "Huyền phòng": 16905452,
+          "Máu": 99592736,
+          "Tốc độ": 29700358,
+          "Nộ khí ban đầu": 50,
+          "TL sát thương": "703.11%",
+          "TL miễn thương": "1210.2%",
+          "TL chính xác": "115%",
+          "TL né tránh": "111.2%",
+          "TL bạo kích": "10%",
+          "TL kháng bạo": "0%",
+          "TL phá kích": "0%",
+          "TL đỡ đòn": "6%",
+          "TL hợp kích": "41.1%",
+          "TL cứu viện": "29.5%"
+        }
+      },
+      {
+        "name": "Uzumaki Boruto [tên bị cắt]",
+        "tier": "SSS",
+        "level": "3 CS 13 cấp",
+        "power": 94221780,
+        "gear": "3 món, còn lại trống",
+        "pve": {
+          "Huyền công": 24093600,
+          "Vật phòng": 18645166,
+          "Huyền phòng": 16765900,
+          "Máu": 97683088,
+          "Tốc độ": 28837628,
+          "Nộ khí ban đầu": 50,
+          "TL sát thương": "838.11%",
+          "TL miễn thương": "521.7%",
+          "TL chính xác": "115%",
+          "TL né tránh": "60.56%",
+          "TL bạo kích": "10%",
+          "TL kháng bạo": "0%",
+          "TL phá kích": "0%",
+          "TL đỡ đòn": "14.8%",
+          "TL hợp kích": "41.1%",
+          "TL cứu viện": "29.5%"
+        }
+      },
+      {
+        "name": "Hashirama-Madara [tên bị cắt]",
+        "tier": "SSS",
+        "level": "2 CS 47 cấp",
+        "power": 92809740,
+        "gear": "2 món, còn lại trống",
+        "pve": {
+          "Huyền công": 24133026,
+          "Vật phòng": 18712758,
+          "Huyền phòng": 16661252,
+          "Máu": 98297720,
+          "Tốc độ": 27599620,
+          "Nộ khí ban đầu": 50,
+          "TL sát thương": "883.11%",
+          "TL miễn thương": "467.7%",
+          "TL chính xác": "121.2%",
+          "TL né tránh": "64.88%",
+          "TL bạo kích": "12.4%",
+          "TL kháng bạo": "0%",
+          "TL phá kích": "0%",
+          "TL đỡ đòn": "6%",
+          "TL hợp kích": "41.1%",
+          "TL cứu viện": "29.5%"
+        }
+      },
+      {
+        "name": "Mitsuki",
+        "tier": "SSS",
+        "level": "2 CS 45 cấp",
+        "power": 95860470,
+        "gear": "trống (khỏa thân)",
+        "pve": {
+          "Huyền công": 23772422,
+          "Vật phòng": 18571106,
+          "Huyền phòng": 16558410,
+          "Máu": 97438672,
+          "Tốc độ": 26664126,
+          "Nộ khí ban đầu": 50,
+          "TL sát thương": "808.11%",
+          "TL miễn thương": "602.7%",
+          "TL chính xác": "115%",
+          "TL né tránh": "93.2%",
+          "TL bạo kích": "40%",
+          "TL kháng bạo": "30%",
+          "TL phá kích": "36%",
+          "TL đỡ đòn": "36%",
+          "TL hợp kích": "71.1%",
+          "TL cứu viện": "59.5%"
+        }
+      }
+    ],
+    "investments_F023_F021_F024_F026_F015": "[chưa mở từng hệ - bổ sung nếu kịp]",
+    "roster_total": "15 tướng sở hữu / 29 ô (5 xuất chiến + 10 dự bị, tất cả SSS trong danh sách Nhẫn Đội)",
+    "reserve_detail_r3": [
+      {
+        "name": "Akatsuki Itachi",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "3 CS 43 cấp",
+        "potential": "3 CS 43 cấp",
+        "power": 101737130,
+        "gear": "trống (khỏa thân)",
+        "talent_name": "Mangekyou Sharingan [tên bị cắt trong ô]",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh Thần, sinh ra có 190% Tốc độ, 250% tỉ lệ Sát thương, 150% tỉ lệ Miễn thương, 90% tỉ lệ chính xác. Lúc Ninja lên trận, giảm toàn quân địch 32% tốc độ, 20% máu, 150% tỉ lệ miễn thương, 70% trừ giảm công địch, 90% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 90% tỉ lệ khống chế địch, tăng bản thân 30% máu, bản thân bỏ qua 330% tỉ lệ khống chế địch, bản thân có 190% giảm thủ địch và có 50% giảm sát thương cuối, giảm toàn quân địch 40% công kích, giảm toàn quân địch 50% tỉ lệ hợp kích, giảm toàn quân địch 35% tổng tỉ lệ tổn thương và giảm thêm 20% tổng tỉ lệ miễn thương. Khi bị tấn công, có 40% cơ hội xoá tất cả hiệu ứng bất lợi cho bản thân và có 100% phản thương toàn quân địch 90% máu mất đi. Sau khi chết hồi sinh với 80% máu và xóa bỏ mọi trạng thái bất lợi, có lợi, khống chế cho bản thân (2 lần hồi sinh). Miễn dịch Tử Vong Chủng.",
+        "skill_name": "Tsukuyomi Amaterasu",
+        "skill_text": "(Đòn đánh thường: Công toàn bộ, hệ số 200%, tăng hàng đầu 10% tốc độ trong 2 lượt, tăng hàng giữa 30% tỉ lệ hợp kích trong 1 lượt, tăng hàng sau 20% tỉ lệ khống chế trong 1 lượt, giảm toàn quân địch 50% phòng thủ trong 2 lượt.) Công toàn bộ, hệ số 350%, có 90% xóa bỏ toàn địch trạng thái tăng ích (bao gồm cả siêu né), có 90% giải toàn quân ta hiệu ứng bất lợi, tăng toàn quân ta 15% tốc độ trong 1 lượt, tăng toàn quân ta 90% tỉ lệ tổn thương và 60% công kích trong 2 lượt, giảm toàn quân địch 70% phòng thủ trong 2 lượt, giảm toàn quân địch 50% né tránh và 50% đỡ đòn trong 2 lượt. Hồi bản thân 50 nộ, hồi đồng đội 30 nộ."
+      },
+      {
+        "name": "Hokage Đệ I",
+        "tier": "SSS",
+        "row": "Hàng giữa",
+        "level": "3 CS 39 cấp",
+        "potential": "3 CS 39 cấp",
+        "power": 115430340,
+        "gear": "6 món (vũ khí/áo/giày + 3 món phải)",
+        "talent_name": "Mộc Thụ",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Lực Tay, sinh ra có 148% Tốc độ, 190% tỉ lệ Sát thương, 130% tỉ lệ Miễn thương, 90% tỉ lệ đỡ đòn, 90% tỉ lệ bạo kích. Lúc Ninja lên trận, tăng toàn quân ta 54% tốc độ, 30% công kích, 20% máu, 150% tỉ lệ tổn thương, 70% trừ giảm thủ địch, 90% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 90% tỉ lệ khống chế địch, giảm toàn quân địch 30% công kích, giảm toàn quân địch 20% máu, giảm toàn quân địch 35% tổng tỉ lệ tổn thương và giảm thêm 20% tổng tỉ lệ miễn thương. Bản thân bỏ qua 180% tỉ lệ khống chế địch. Khi bị tấn công, có 25% cơ hội xoá tất cả hiệu ứng bất lợi cho bản thân. Sau khi bị tấn công, phản thương 120% máu mất đi. Miễn dịch Tử Vong Chủng, Giảm nộ. (2 CS kích hoạt thiên phú ẩn)",
+        "skill_name": "Mộc Nhân Thuật",
+        "skill_text": "Công toàn bộ, hệ số 360%, có 50% xóa bỏ toàn địch trạng thái tăng ích (bao gồm cả siêu né), có 50% giải toàn quân ta hiệu ứng bất lợi, tăng hàng đầu 50% phòng thủ trong 2 lượt, tăng toàn quân ta 90% tỉ lệ miễn thương trong 1 lượt, tăng toàn quân ta 90% tỉ lệ tổn thương trong 1 lượt, giảm toàn quân địch 50% phòng thủ trong 2 lượt. Hồi bản thân 50 nộ, hồi đồng đội 30 nộ."
+      },
+      {
+        "name": "Pain-Ningendo",
+        "tier": "SSS",
+        "row": "Hàng giữa",
+        "level": "3 CS 38 cấp",
+        "potential": "3 CS 38 cấp",
+        "power": 118978690,
+        "gear": "6 món",
+        "talent_name": "Đọc ký Ức [tên bị cắt trong ô]",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Lực Tay, sinh ra có 152% Tốc độ, 140% tỉ lệ Sát thương, 220% tỉ lệ Miễn thương. Lúc Ninja lên trận, tăng toàn quân ta 52% tốc độ, 50% phòng thủ, 90% tỉ lệ miễn thương, tăng toàn quân ta 250% tỉ lệ khống chế địch, tăng đồng đội 60% trừ giảm thủ địch, tăng bản thân 180% trừ giảm thủ địch, bản thân bỏ qua 200% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 170% tỉ lệ khống chế địch, giảm toàn quân địch 150% tỉ lệ tổn thương, 90% cứu viện và 30% công kích. Mỗi giảm 10% máu tăng 30% tỉ lệ sát thương. Khi bị tấn công, có 90% tỉ lệ tăng bản thân 300% tỉ lệ miễn thương trong 1 lượt. Sau khi chết hồi sinh với 95% máu và xóa bỏ mọi trạng thái bất lợi, có lợi, khống chế cho bản thân (1 lần hồi sinh). Miễn dịch Giảm Nộ, Hỗn Loạn, Giam Cầm.",
+        "skill_name": "Rút Linh Hồn",
+        "skill_text": "Công toàn quân hệ số 400%, 500% tỉ lệ Hỗn loạn ngẫu nhiên 3 kẻ địch trong 2 lượt, giảm toàn quân địch 150% miễn thương, 90% phòng thủ, 90% tỉ lệ tổn thương, 90% tỉ lệ đỡ đòn, 90% tỉ lệ né tránh, 9% tỉ lệ kháng bạo trong 2 lượt, tăng toàn quân ta 60% phòng thủ trong 2 lượt. Hồi bản thân 45 nộ khí, hồi đồng đội 20 nộ khí."
+      },
+      {
+        "name": "Otsutsuki Toneri",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "3 CS 37 cấp",
+        "potential": "3 CS 37 cấp",
+        "power": 140412640,
+        "gear": "6 món Noel",
+        "talent_name": "Tenseigan",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh Thần, sinh ra có 155% Tốc độ, 660% tỉ lệ Sát thương, 240% tỉ lệ Miễn thương. Lúc Ninja lên trận, giảm toàn quân địch 36% tốc độ, 150% tỉ lệ sát thương, 30% công kích, tăng toàn quân ta 140% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 170% tỉ lệ khống chế địch, giảm toàn quân địch 50% tỉ lệ miễn thương và giảm thêm 50% tổng tỉ lệ miễn thương, bản thân bỏ qua 190% tỉ lệ khống chế địch. Sở hữu Lực chakra của Hamura tăng mạnh các chỉ số tấn công. Ninja này lúc tấn công bỏ qua phòng thủ địch và bản thân trừ giảm công địch 110%. Sau khi bị tấn công có 50% tỉ lệ xoá hiệu ứng tiêu cực cho bản thân. Sau khi bị tấn công, có 100% tỉ lệ tăng bản thân 50% công kích 1 lượt và có 50% tỉ lệ giúp bản thân vào trạng thái miễn khống chế 1 lượt [không chịu bất kỳ khống chế]. Sau khi chết hồi sinh với 50% máu và xóa bỏ mọi trạng thái bất lợi, có lợi, khống chế cho bản thân (2 lần hồi sinh). Miễn dịch Choáng, Tử Vong Chủng, Giảm nộ.",
+        "skill_name": "Ginrin Tensei Baku",
+        "skill_text": "Công toàn quân hệ số 300%, 50% tỉ lệ bản thân vào trạng thái miễn khống chế 1 lượt [không chịu bất kỳ khống chế], có 500% tỉ lệ Choáng toàn quân địch trong 1 lượt, 50% giải toàn quân ta hiệu ứng bất lợi, bản thân giảm 20% phòng thủ 1 lượt (không thể giải), giảm toàn quân địch 50% phòng thủ, 50% tỉ lệ sát thương và 80% tỉ lệ miễn thương trong 2 lượt, tăng bản thân 50% công kích trong 1 lượt. Hồi bản thân 100 nộ, hồi đồng đội 45 nộ."
+      },
+      {
+        "name": "Otsutsuki Isshiki",
+        "tier": "SSS",
+        "row": "Hàng giữa",
+        "level": "3 CS 37 cấp",
+        "potential": "3 CS 37 cấp",
+        "power": 126071460,
+        "gear": "6 món",
+        "talent_name": "Sukonahikona",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Lực tay, sinh ra có 150% Tốc độ, 150% tỉ lệ Sát thương, 350% tỉ lệ Miễn thương, 30% tỉ lệ bạo kích, 90% tỉ lệ phá kích, 90% tỉ lệ kháng bạo, 30% tỉ lệ đỡ đòn. Bản thân bỏ qua 250% tỉ lệ khống chế địch, bản thân bỏ qua phần thương hệ số 80%. Ninja này lúc tấn công xuyên giáp 50%. Lúc Ninja lên trận, giảm toàn quân địch 34% tốc độ, 30% công kích và 60% tỉ lệ miễn thương, tăng toàn quân ta 30% máu, giảm toàn quân địch 60% tỉ lệ tổn thương, giảm toàn quân địch 50% công kích, giảm toàn quân địch 90% tỉ lệ cứu viện, giảm hàng giữa và sau địch 45% tỉ lệ hợp kích, giúp đồng đội bỏ qua 150% tỉ lệ khống chế địch. Mỗi giảm 10% máu tăng bản thân 20% giảm thủ địch. Sau khi bị tấn công có 100% tăng bản thân 200% tỉ lệ sát thương trong 1 lượt. Sau khi bị tấn công có 50% tăng toàn quân ta 30% tỉ lệ đỡ đòn (đột phá giới hạn) trong 1 lượt. Sau khi chết hồi sinh với 50% máu và xóa bỏ mọi trạng thái bất lợi, có lợi, khống chế cho bản thân (2 lần hồi sinh). Miễn dịch Tử Vong Chủng, Giảm nộ.",
+        "skill_name": "Daikokuten",
+        "skill_text": "(Đòn đánh thường: Công toàn bộ, hệ số 450%, có 100% tỉ lệ bản thân vào trạng thái miễn khống chế 1 lượt [không chịu bất kỳ khống chế], tăng bản thân 100% công kích trong 2 lượt, giảm hàng giữa địch 50% tỉ lệ bạo kích trong 1 lượt, giảm toàn quân địch 30% tỉ lệ phá kích trong 1 lượt (không thể giải), giảm toàn quân địch 150% tỉ lệ miễn thương trong 2 lượt, tăng toàn quân ta 80% phòng thủ trong 2 lượt, tăng bản thân 200% tỉ lệ sát thương trong 2 lượt, tăng đồng đội 120% tỉ lệ sát thương trong 2 lượt.) Công toàn bộ, hệ số 450%, có 100% tỉ lệ bản thân vào trạng thái miễn khống chế 1 lượt [không chịu bất kỳ khống chế], tăng bản thân 100% công kích trong 2 lượt, giảm hàng giữa địch 50% tỉ lệ bạo kích trong 1 lượt, giảm toàn quân địch 30% tỉ lệ phá kích trong 1 lượt (không thể giải), giảm toàn quân địch 150% tỉ lệ miễn thương trong 2 lượt, tăng toàn quân ta 80% phòng thủ trong 2 lượt, tăng bản thân 200% tỉ lệ sát thương trong 2 lượt, tăng đồng đội 120% tỉ lệ sát thương trong 2 lượt. Hồi đồng đội 50 nộ."
+      },
+      {
+        "name": "Baryon-Kurama",
+        "tier": "SSS",
+        "row": "Hàng đầu",
+        "level": "3 CS 32 cấp",
+        "potential": "3 CS 32 cấp",
+        "power": 120939720,
+        "gear": "2 món (vũ khí + 1 món phải)",
+        "talent_name": "Cửu Vĩ Kurama",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Lực Tay, sinh ra có 190% Tốc độ, 300% tỉ lệ Sát thương, 180% tỉ lệ Miễn thương, 30% tỉ lệ bạo kích, 45% tỉ lệ phá kích, 45% tỉ lệ kháng bạo, 30% tỉ lệ đỡ đòn. Lúc Ninja lên trận, giảm toàn quân địch 30% tốc độ, 50% giảm thủ địch, và 50% tỉ lệ sát thương, giảm toàn quân địch 40% công kích, 75% tỉ lệ cứu viện, 75% tỉ lệ hợp kích, giúp đồng đội bỏ qua 120% tỉ lệ khống chế địch, bản thân bỏ qua 250% tỉ lệ khống chế địch. Bản thân có Trạng Thái Baryon 100% (tăng siêu lượng lớn công kích và giảm miễn thương địch dựa trên lượng máu mất đi của bản thân) ngoài ra bản thân bị giảm 10% máu tối đa mỗi lượt (có thể giải) và không thể hồi máu trong suốt trận đấu (không thể giải). Sau khi bị tấn công có 70% tỉ lệ giúp bản thân vào trạng thái miễn khống chế 1 lượt [không chịu bất kỳ khống chế] và 20% xóa trạng thái tiêu cực cho toàn quân ta. Miễn dịch Giảm nộ, Tử Vong Chủng.",
+        "skill_name": "Baryon-Rasengan",
+        "skill_text": "Công toàn bộ hệ số 300%, 100% xóa bỏ ngẫu nhiên 2 kẻ địch trạng thái tăng ích (bao gồm cả siêu né), tăng bản thân 80% công kích trong 2 lượt, tăng bản thân 80% tỉ lệ sát thương và 80% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 80% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 120% tỉ lệ cứu viện trong 1 lượt (không thể giải), giảm ngẫu nhiên 2 kẻ địch 150% tỉ lệ hợp kích trong 1 lượt (không thể giải). Hồi bản thân 100 nộ, đồng đội 30 nộ. Đòn Đánh Thường: Công từ sau ra trước (Thứ tự ưu tiên: hàng sau, hàng giữa, hàng đầu) hệ số 300%, 100% xóa bỏ ngẫu nhiên 2 kẻ địch trạng thái tăng ích (bao gồm cả siêu né), tăng bản thân 80% công kích trong 2 lượt, tăng bản thân 60% tỉ lệ sát thương và 60% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 60% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 120% tỉ lệ cứu viện trong 1 lượt (không thể giải), giảm ngẫu nhiên 2 kẻ địch 150% tỉ lệ hợp kích trong 1 lượt (không thể giải). Hồi bản thân 100 nộ."
+      },
+      {
+        "name": "Orochimaru Ất Tý",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "3 CS 30 cấp",
+        "potential": "3 CS 30 cấp",
+        "power": 109097500,
+        "gear": "trống (khỏa thân)",
+        "talent_name": "Rắn Bất Tử",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh Thần, sinh ra có 153% Tốc độ, 130% tỉ lệ Sát thương, 650% tỉ lệ Miễn thương, 45% tỉ lệ né tránh. Lúc Ninja lên trận, giảm toàn quân địch 35% tốc độ, tăng hàng đầu/giữa/sau 30%/40%/50% phòng thủ, tăng toàn quân ta 230% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 150% tỉ lệ khống chế địch, bản thân bỏ qua 300% tỉ lệ khống chế địch, tăng hàng đầu/giữa/sau phe ta 300%/150%/150% trừ giảm thủ địch, tăng hàng đầu/giữa/sau phe ta 50%/45%/40% trừ giảm công địch, giảm hàng sau địch 90% tỉ lệ hợp kích, giảm toàn quân địch 50% công kích. Bản thân có trạng thái Đổi Xác (giúp bản thân càng ít máu càng trở nên mạnh hơn). Sau khi chết hồi sinh với 50% máu và xóa bỏ mọi trạng thái bất lợi, có lợi, khống chế cho bản thân (3 lần hồi sinh). Miễn dịch Tử Vong Chủng, bỏ qua Siêu Né.",
+        "skill_name": "Bát Xà Chú",
+        "skill_text": "(Đòn đánh thường: Công toàn bộ hệ số 150%, hồi máu toàn quân ta hệ số 80%, tăng hàng giữa và sau phe ta 50% tỉ lệ né tránh trong 2 lượt, tăng toàn quân ta 110% tỉ lệ tổn thương trong 2 lượt, giảm toàn quân địch 100% tỉ lệ tổn thương trong 2 lượt, giảm toàn quân địch 50% tỉ lệ chính xác trong 1 lượt, Hồi bản thân thêm 50 nộ.) Công toàn bộ hệ số 410%, hồi máu toàn quân ta hệ số 80%, tăng hàng giữa và sau phe ta 80% tỉ lệ né tránh trong 2 lượt, tăng toàn quân ta 110% tỉ lệ tổn thương trong 2 lượt, giảm toàn quân địch 100% tỉ lệ tổn thương trong 2 lượt, giảm toàn quân địch 50% tỉ lệ chính xác trong 1 lượt, Hồi bản thân 100 nộ, hồi đồng đội 30 nộ."
+      },
+      {
+        "name": "Uzumaki Boruto",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "3 CS 13 cấp",
+        "potential": "3 CS 13 cấp",
+        "power": 94221780,
+        "gear": "3 món",
+        "talent_name": "Jougan",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh Thần, sinh ra có 152% Tốc độ, 220% tỉ lệ Sát thương, 140% tỉ lệ Miễn thương. Lúc Ninja lên trận, tăng toàn quân ta 52% tốc độ, 100% phòng thủ, 30% công kích, tăng toàn quân ta 150% tỉ lệ khống chế địch, bản thân bỏ qua 200% tỉ lệ khống chế địch, giúp đồng đội bỏ qua 150% tỉ lệ khống chế địch, giảm toàn quân địch 230% tỉ lệ miễn thương, 120% cứu viện, giảm hàng đầu địch 20% máu, giảm hàng giữa và sau địch 15% tốc độ và 50% hợp kích. Mỗi giảm 10% máu tăng 30% tỉ lệ sát thương. Khi bị tấn công, có 40% cơ hội xoá tất cả hiệu ứng bất lợi cho bản thân và có 80% tỉ lệ tăng bản thân 100 nộ. Miễn dịch Tử Vong Chủng, Giam Cầm, Mù, Băng Phong.",
+        "skill_name": "Odama Rasengan",
+        "skill_text": "Công toàn quân hệ số 360%, 550% tỉ lệ Giam cầm ngẫu nhiên 3 kẻ địch trong 2 lượt (không thể giải), xóa bỏ toàn địch trạng thái tăng ích (bao gồm cả siêu né), giải toàn quân ta hiệu ứng bất lợi, giảm toàn quân địch 50% miễn thương và 50% bạo kích trong 2 lượt, tăng toàn quân ta 40% Công kích trong 2 lượt. Hồi bản thân 68 nộ khí, hồi đồng đội 30 nộ khí."
+      },
+      {
+        "name": "Hashirama-Madara",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "2 CS 47 cấp",
+        "potential": "2 CS 46 cấp",
+        "power": 92809740,
+        "gear": "2 món (vũ khí + 1 món phải)",
+        "talent_name": "Sức Mạnh Làng Lá",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh Thần, sinh ra có 130% Tốc độ, 250% tỉ lệ Sát thương, 100% tỉ lệ Miễn thương. Lúc Ninja lên trận, tăng toàn quân ta 52% tốc độ, 70% tỉ lệ sát thương, 30% giảm thủ địch, giảm toàn quân địch 70% tỉ lệ miễn thương, giảm hàng đầu địch 30% công kích, giảm hàng giữa địch 50% tỉ lệ tổn thương, giảm hàng sau địch 50% tỉ lệ hợp kích. Giúp đồng đội bỏ qua 70% tỉ lệ khống chế địch, bản thân bỏ qua 200% tỉ lệ khống chế địch. Ninja này lúc tấn công xuyên giáp 30%. Sau khi bị tấn công có 40% tỉ lệ xoá hiệu ứng tiêu cực cho bản thân và có 100% giảm ngẫu nhiên 1 mục tiêu phe địch 70% phòng thủ 1 lượt. Miễn dịch Băng Phong, Giam Cầm, Tê Liệt, Tử Vong Chủng, Giảm nộ.",
+        "skill_name": "CS Susanoo Senju",
+        "skill_text": "(Đòn đánh thường: Công hàng đầu/giữa/sau hệ số tương ứng 500/400/300%, giảm ngẫu nhiên 3 mục tiêu phe địch 50 nộ. có 550% tỉ lệ ngẫu nhiên 1 kẻ địch Mù trong 2 lượt (không thể giải), tăng toàn quân ta 50% công kích trong 2 lượt và 80% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 80% tỉ lệ miễn thương trong 2 lượt.) Công hàng đầu/giữa/sau hệ số tương ứng 560/460/360%, giảm ngẫu nhiên 3 mục tiêu phe địch 50 nộ. có 550% tỉ lệ ngẫu nhiên 1 kẻ địch Mù trong 2 lượt (không thể giải), tăng toàn quân ta 50% công kích trong 2 lượt và 80% tỉ lệ miễn thương trong 2 lượt, giảm toàn quân địch 80% tỉ lệ miễn thương trong 2 lượt. Hồi đồng đội 30 nộ."
+      },
+      {
+        "name": "Mitsuki",
+        "tier": "SSS",
+        "row": "Hàng cuối",
+        "level": "2 CS 45 cấp",
+        "potential": "2 CS 45 cấp",
+        "power": 95860470,
+        "gear": "trống (khỏa thân)",
+        "talent_name": "Xà Lôi",
+        "talent_text": "Tăng % siêu lớn Nhạy Bén và Tinh thần, sinh ra có 120% Tốc độ, 200% tỉ lệ Sát thương, 200% tỉ lệ Miễn thương, 30% tỉ lệ chính xác, 30% tỉ lệ bạo kích, 30% tỉ lệ phá kích, 30% tỉ lệ hợp kích, 30% tỉ lệ né tránh, 30% tỉ lệ kháng bạo, 30% tỉ lệ đỡ đòn, 30% tỉ lệ cứu viện. Lúc Ninja lên trận, tăng toàn quân ta 60% tốc độ, 50% tỉ lệ sát thương và 30% phòng thủ, tăng hàng giữa và sau 30% máu, tăng bản thân 60% máu, giúp đồng đội bỏ qua 100% tỉ lệ khống chế địch, giúp đồng đội tăng 50% tỉ lệ khống chế địch. Bản thân trừ giảm công địch 50%. Lúc ninja này tấn công bỏ qua 75% phòng thủ địch. Bản thân bỏ qua 200% tỉ lệ khống chế địch, bản thân bỏ qua phản thương hệ số 150%. Bản thân còn dưới 30% máu vào trạng thái Tiên Nhân (giảm lượng lớn sát thương nhận vào và tăng lượng lớn sát thương gây ra). Sau khi bị tấn công có 50% tỉ lệ xoá hiệu ứng tiêu cực cho bản thân. Sau khi bị tấn công, phản thương 300% máu mất đi, ngẫu nhiên 3 mục tiêu địch bị Độc Rắn (giảm lượng máu địch tương đương 10% máu hiện tại của địch) trong 1 lượt. Miễn dịch Câm Lặng, Mù, Giam Cầm, Tử Vong Chủng, Giảm nộ và bỏ qua Siêu Né, Né Tức Thì, Thiên Thủ.",
+        "skill_name": "Đại Xà Lôi",
+        "skill_text": "Công hàng đầu/giữa/sau hệ số tương ứng 560/460/360%, tăng toàn quân 25% công kích trong 1 lượt, tăng hàng đầu/giữa/sau tương ứng 30% tỉ lệ đỡ đòn (vượt giới hạn)/30% tỉ lệ phá kích (vượt giới hạn)/30% tỉ lệ kháng bạo (vượt giới hạn) trong 1 lượt, giảm toàn quân địch 50% tỉ lệ miễn thương trong 1 lượt, giảm hàng đầu/giữa/sau địch tương ứng 30% chính xác/30% bạo kích/30% tỉ lệ bạo kích trong 1 lượt. Hồi bản thân 100 nộ, hồi đồng đội 45 nộ."
+      }
+    ],
+    "roster_note_r3": "Nhẫn Đội 15/29: 5 xuất chiến + 10 dự bị SSS liệt kê đủ 2 trang; chưa kiểm Quán Trọ riêng trong lượt này.",
+    "investments_r3": {
+      "F023_cam_thuat": "5 tuong chinh x 5 nhanh (Ba The/Uu Nha/Cuong Bao/Bich Luy/Binh Chuong) deu Tien do 100%, 6 hang Kich hoat thay duoc; chi so nhanh: Ba The/Uu Nha The luc 591360, Cuong Bao Vat/Huyen cong 73920, Bich Luy Vat phong 51744, Binh Chuong Huyen phong 51744 (giong nhau ca 5 tuong; Ba The va Uu Nha hien giong het nhau trong anh)",
+      "F015_bi_thuat_main": "Trang bi Bi thuat.kim Lv10 (sau cong kich giam mien thuong dich 10% 2 hiep). 8 bi thuat: hoa Lv12 +24% cong 2 hiep, phong Lv11 +22% toc, thuy Lv12 -12% phong dich, kim Lv10 -10% mien dich, anh Lv10 -20 no dich, tho Lv11 +5.5% mien ban than, loi Lv10 +30% sat thuong, moc Lv11 +22% phong ban than. Nguyen lieu linh: Van2010 Hoa14355 Phong1530 Thuy3740 Kim12300 Anh6825 Tho11205 Loi2670 Moc13290",
+      "F026_bat_mon_main": "8 cong mo toan (Khai/Huu/Sinh/Thuong/Do/Canh/Kinh/Tu), Tu mon 3 Doan Cuu Cuc, Tinh Khi 4376",
+      "F024_vat_chu": "Main: Phan No (cong+36000) + Chien Y lv3 (+30% cong khi vao tran). Luc Dao: Phan No + Thau Cot (bo qua 30% phong dich). Sasuke: Co Thu lv3 (phong+24000) + Kien Thu (+27% phong vao tran). Indra: Phan No + Chien Y lv3. Kabuto: Qua Doan (toc+36000) + Chien Y lv3. Tui ky nang thuong con 1 Qua Doan.",
+      "F021_huyet_ke": "[partial] Man Huyết ke gioi han global, icon Ac mong; nang luc dang lap tung tuong chua doc duoc rieng",
+      "lucdao_skill_note": "Sieu Bom Vi Thu tooltip chi 1 cau: Cong toan quan bang Bom Vi Thu. Khong thay hieu ung Hon Loan trong tooltip skill; Hon Loan toan dich den tu set Eida-Toan Nang 6 mon cua Sasuke-Itachi (1000% sau skill), khong phai skill Luc Dao. [chua du du kien] he so/no cua Sieu Bom Vi Thu."
+    }
+  }
+}

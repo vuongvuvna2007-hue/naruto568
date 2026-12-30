@@ -1,0 +1,23 @@
+{
+  "stage": "stage-8-combat-and-ui",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "combat_history": "Đấu Trường F048: Hạng 1, hạng cao nhất 1, liên thắng 3828, cấp bậc Dân Chơi Cấm. Lịch sử hôm nay: nhiều trận khiêu chiến Đối thủ A (hạng 2, 3 CS 1 cấp), thắng, thứ hạng không đổi. Nút xem lại không mở được sau 1 lần bấm an toàn nên chưa ghi chi tiết lượt đánh.",
+    "ui_checks": {
+      "duc_lo_F042": "[chưa xác nhận trong lượt này]",
+      "row_tooltip_F038": "[chưa xác nhận - bảng Túi đồ không đóng được bằng nút X/Esc sau các lần thử an toàn]",
+      "ninja_lien_ket_F019": "[chưa xác nhận]"
+    },
+    "r3": {
+      "dau_truong": "Hang 1, hang cao nhat 1, lien thang 3828, cap bac Dan Choi Cam; hom qua nhieu tran thang Doi thu A (hang 2), thu hang khong doi",
+      "tranh_ba": "Hang 164, diem XH 1105, hang diem 308, lien thang 11, so lan 10; hom qua thang nhieu tran tang hang (an danh Doi thu A/B/C)",
+      "F042_duclo_verbatim": "Trang bi do cap 50 tro len trang bi duc than moi co the duc lo. Duc Lo can ton Da va Bac. Duc Than da duc lo se duoc giu lai. (khong co chu hoac; Da co 110)",
+      "F038_hang": "[blocked] chua hover tooltip hang o Tran Hinh truoc khi mat phien",
+      "F019_quan_tro": "[blocked] chua kiem Quan Tro; Ninja Lien Ket 8/8 nhom 5/5 da biet tu luot truoc"
+    }
+  }
+}

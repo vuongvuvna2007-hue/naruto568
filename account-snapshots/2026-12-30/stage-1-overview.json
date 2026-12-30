@@ -1,0 +1,54 @@
+{
+  "stage": "stage-1-overview",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "server": "S01.Giáp Thìn",
+    "character": "relaxed",
+    "vip": 10,
+    "level": "3 CS 44 cấp",
+    "total_power_displayed": 3036521540,
+    "total_power_note": "Chiến lực hiển thị ở màn chính; chưa tách PVE/PVP ở màn này",
+    "balances": {
+      "gold": 333007,
+      "le_kim": 11589,
+      "silver": 870928592,
+      "ryo": 105
+    },
+    "pvp_currencies": {
+      "Ryo": 105,
+      "Chakra-Huyền Thoại (trong túi/F065)": 1775,
+      "Lõi Ngọc Vương Giả": 1115,
+      "Đá Vương Giả": 369,
+      "Khiêu Chiến Lệnh/Huy Chương/Điểm Shop NG/Mảnh Tà Ác/Cổ Thần/Đá Ấn/Đá Thất Lạc/Áo Nghĩa/Tinh Khí/Trái Năng Lượng": "[chưa đọc - ở các shop/hệ tương ứng]"
+    },
+    "activity": "Hoạt lực 101/130",
+    "exp": "39678351729/105038429600",
+    "pvp_power_r3": {
+      "power_pve": 3036521540,
+      "power_pvp": 3709267520,
+      "nhan_gia_tranh_ba_rank": 164,
+      "rank_highest": 164,
+      "diem_xh_tich_luy": 1105,
+      "hang_diem_tich_luy": 308,
+      "lien_thang_tranh_ba": 11,
+      "dau_truong_rank": 1,
+      "dau_truong_lien_thang": 3828
+    },
+    "currencies_r3": {
+      "shop_ng_balance": 42391,
+      "huy_chuong_balance": 1213,
+      "nuoc_co_than": 2210,
+      "tinh_khi_bat_mon": 4376,
+      "thuc_tinh_ao_nghia": 112258,
+      "diem_ao_nghia": 10047657,
+      "trai_chakra_than_moc": 23,
+      "ngu_sac_long_vu": 577,
+      "da_duc_lo_co": 110,
+      "ryo": 105
+    }
+  }
+}
