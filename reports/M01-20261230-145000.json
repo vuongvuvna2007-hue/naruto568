@@ -1,0 +1,43 @@
+{
+  "run": "M01-20261230-145000",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F047",
+      "at": "2026-12-30T14:50:22+07:00",
+      "path": "Thanh dưới → Nhẫn Đội → Kĩ năng",
+      "kind": "seen",
+      "quote": "Hóa Thử Bỉ Y-Lôi",
+      "finding": "Tên kĩ năng hiển thị ở dòng Kĩ năng. Tooltip ghi hệ số công toàn bộ 300%, tăng toàn quân 20% tốc độ 1 lượt, giảm hàng giữa địch 30% tỉ lệ sát thương 2 lượt, tăng hàng giữa ta 25% tỉ lệ khống chế 2 lượt, giảm hàng giữa địch 50% tỉ lệ cứu viện 2 lượt, tăng hàng giữa ta 25% tỉ lệ sát thương 2 lượt, khiến toàn quân địch vào trạng thái không thể trị liệu (không thể hồi máu 2 lượt, không thể xóa bỏ), hồi bản thân 50 nộ và đồng đội 25 nộ. Một số dấu tiếng Việt không hiển thị trong tooltip khi quan sát."
+    },
+    {
+      "feature": "F047",
+      "at": "2026-12-30T14:50:41+07:00",
+      "path": "Thanh dưới → Nhẫn Đội → Thiên phú",
+      "kind": "seen",
+      "quote": "Tử Môn (Cổng 8 mở)",
+      "finding": "Tên thiên phú hiển thị ở dòng Thiên phú. Tooltip ghi tăng lượng lớn Lực Tay và Nhạy Bén, tăng 80% tỉ lệ sát thương và 80% tỉ lệ miễn thương, bản thân bỏ qua 100% khả năng khống chế của phe địch, giảm sát thương cuối của kẻ địch lên bản thân 40%, tấn công bỏ qua siêu né và né tốc thì, thiên phú miễn dịch giảm nộ, choáng, cấm nộ, hỗn loạn, cấm kỹ, cấm phản công, điểm huyệt, choáng nhịp, Tử vong chung. Một số dấu tiếng Việt không hiển thị trong tooltip khi quan sát."
+    },
+    {
+      "feature": "F047",
+      "at": "2026-12-30T14:51:12+07:00",
+      "path": "Thanh dưới → Nhẫn Đội → Kĩ năng",
+      "kind": "seen",
+      "quote": "Siêu Bom Vĩ Thú",
+      "finding": "Tên kĩ năng hiển thị ở dòng Kĩ năng. Tooltip chỉ ghi một dòng: Công toàn quân bằng Bom Vĩ Thú. Tooltip không hiển thị hệ số phần trăm, số lượt hay hiệu ứng miễn/giải trong lần rê chuột này."
+    },
+    {
+      "feature": "F047",
+      "at": "2026-12-30T14:51:27+07:00",
+      "path": "Thanh dưới → Nhẫn Đội → Thiên phú",
+      "kind": "seen",
+      "quote": "Lục Đạo Tiên Nhân",
+      "finding": "Tên thiên phú hiển thị ở dòng Thiên phú. Tooltip ghi tăng phần trăm siêu lớn Thể Lực và Lực Tay, sinh ra có 158% Tốc độ, 450% tỉ lệ Miễn thương, 450 tỉ lệ Tổn thương, 90% tỉ lệ phá kích, 90% tỉ lệ chính xác, 90% tỉ lệ bạo kích, 90% tỉ lệ kháng bạo, 90% tỉ lệ né tránh, 90% tỉ lệ đỡ đòn. Lục Ninja lên trận, chia sẻ chakra vĩ thú cho toàn quân ta. Bản thân có trạng thái chakra lục đạo. Miễn dịch Hỗn Loạn, Tử Vong Chung, Giảm nộ, bỏ qua Siêu Né, Né Tốc Thì và Thiên Thủ. Một số dấu tiếng Việt và ký hiệu phần trăm không hiển thị đầy đủ trong tooltip khi quan sát."
+    }
+  ],
+  "remaining": [
+    "Hệ số phần trăm, số lượt và hiệu ứng kèm theo của kĩ năng Siêu Bom Vĩ Thú chưa hiển thị trong tooltip ở bảng Nhẫn Đội; cần nguồn mô tả khác trong giao diện để kiểm tiếp.",
+    "Một số dấu tiếng Việt trong tooltip không hiển thị khi quan sát qua Ruffle; cần đối chiếu lại trên client chính thức để chép toàn văn chính tả."
+  ]
+}
