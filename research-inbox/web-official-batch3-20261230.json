@@ -1,0 +1,218 @@
+[
+  {
+    "id": "web-official-batch3-20261230-001",
+    "topic": "Bài 3463 phần cuối — Nạp thẻ 1 lần lễ thượng lễ",
+    "claim": "Bài 3463 mục Nạp thẻ 1 lần lễ thượng lễ ghi thời gian 00:01 07/11/2026 - 23:59 11/11/2026, lặp lại nạp thẻ 1 lần có thể lặp lại nhận phần thưởng, thưởng phát qua Hộp Thư và phát ngay lập tức.",
+    "quote": "Nạp thẻ 1 lần lễ thượng lễ [...] Thời gian hoạt động: 00:01 07/11/2026 - 23:59 11/11/2026 [...] Lặp lại việc nạp thẻ 1 lần, có thể lặp lại nhận phần thưởng nạp thẻ 1 lần. [...] Phần thưởng sẽ phát qua hình thức Hộp Thư, mong người chơi chú ý nhận thư. [...] Thời gian phát thưởng: phát ngay lập tức.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-07-12-2026-3463.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2026-11-07",
+    "conflicts": [
+      "Mốc tháng 11/2026 lệch đợt chính 07/12/2026 của bài 3463; giữ nguyên chữ gốc, không tự sửa tháng, không dùng làm mốc hiệu lực chắc chắn.",
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên mục, mốc thời gian và quy tắc lặp lại nhận thưởng như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-002",
+    "topic": "Bài 3463 phần cuối — Đạo cụ cao cấp tích nạp tặng",
+    "claim": "Bài 3463 mục Đạo cụ cao cấp tích nạp tặng ghi thời gian 00:01 07/11/2026 - 23:59 11/11/2026 và ví dụ tích lũy: nạp 1000 Vàng trước nhận lễ bao một lần 1000 Vàng*1 và tích lũy 1000 Vàng*1, tiếp tục nạp đạt 10000 Vàng nhận lễ bao một lần 10000 Vàng*1, tích lũy lễ bao 5000 Vàng *1 và tích lũy lễ bao 10000 Vàng*1.",
+    "quote": "Đạo cụ cao cấp tích nạp tặng [...] Thời gian hoạt động: 00:01 07/11/2026 - 23:59 11/11/2026 [...] Người chơi A nạp 1000 Vàng trước, có thể nhận lễ bao một lần 1000 Vàng*1, tích lũy 1000 Vàng*1, sau đó người chơi A tiếp tục nạp đạt 10000 Vàng, có thể nhận lễ bao một lần 10000 Vàng*1, tích lũy lễ bao 5000 Vàng *1, tích lũy lễ bao 10000 Vàng*1.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-07-12-2026-3463.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2026-11-07",
+    "conflicts": [
+      "Mốc tháng 11/2026 lệch đợt chính 07/12/2026 của bài 3463; giữ nguyên chữ gốc.",
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng ví dụ tích lũy và các mốc lễ bao như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-003",
+    "topic": "Bài 3463 phần cuối — Túi Tiền Thanh Oa",
+    "claim": "Bài 3463 mục TÚI TIỀN THANH OA “NHẬT TIẾN ĐẤU KIM” ghi thời gian 00:01 07/11/2026 - 23:59 11/12/2026; liên tục 5 ngày đều nạp thẻ có thể nhận thêm 50% tổng giá trị nạp, Vàng trả lễ nhận ở giao diện hoạt động vào ngày thứ 6, Vàng tặng không tính vào kinh nghiệm VIP và các hoạt động khác, không nạp liên tục 5 ngày sẽ không thể nhận thêm 50%.",
+    "quote": "TÚI TIỀN THANH OA “NHẬT TIẾN ĐẤU KIM” [...] Thời gian hoạt động: 00:01 07/11/2026 - 23:59 11/12/2026 [...] Liên tục 5 ngày đều nạp thẻ, có thể nhận được thêm 50% tổng giá trị nạp; [...] Vàng trả lễ có thể nhận ở giao diện hoạt động vào ngày thứ 6 lúc hoạt động mở [...] Vàng tặng sẽ không được tính vào kinh nghiệm VIP và các hoạt động khác; [...] Không nạp liên tục 5 ngày sẽ không thể nhận thêm 50%;",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-07-12-2026-3463.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2026-11-07",
+    "conflicts": [
+      "Mốc bắt đầu 07/11/2026 lệch đợt chính 07/12/2026 của bài 3463; giữ nguyên chữ gốc, không tự sửa tháng.",
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng điều kiện 5 ngày liên tục, mốc ngày thứ 6 và loại trừ kinh nghiệm VIP như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-004",
+    "topic": "Bài 3457 phần cuối — Nạp thẻ 1 lần (quy tắc)",
+    "claim": "Phần cuối bài 3457 ghi quy tắc nạp thẻ 1 lần: mức nạp thẻ 1 lần đạt mốc yêu cầu có thể nhận phần thưởng, nạp thẻ 1 lần không thể nhận phần thưởng mức độ thấp hơn, lặp lại nạp thẻ 1 lần có thể lặp lại nhận phần thưởng, thưởng phát qua Hộp Thư và phát ngay lập tức.",
+    "quote": "Trong thời gian hoạt động diễn ra, mức nạp thẻ 1 lần đạt mốc yêu cầu của hoạt động tương ứng có thể nhận phần thưởng. [...] Nạp thẻ 1 lần không thể nhận phần thưởng mức độ thấp hơn. [...] Lặp lại việc nạp thẻ 1 lần, có thể lặp lại nhận phần thưởng nạp thẻ 1 lần. [...] Phần thưởng sẽ phát qua hình thức Hộp Thư, mong người chơi chú ý nhận thư. [...] Thời gian phát thưởng: phát ngay lập tức.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "published_at=null và effective_date=null: đoạn cuối đã đọc (dòng 462–535) không kèm mốc thời gian của riêng mục này; không suy từ slug.",
+      "Cùng quy tắc chữ với mục tương ứng ở bài 3463 (claim batch3-001) nhưng là bài/đợt khác, không gộp."
+    ],
+    "client_check_question": "Client có hiển thị đúng quy tắc không nhận mức thấp hơn và lặp lại nhận thưởng như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-005",
+    "topic": "Bài 3457 phần cuối — Đạo cụ cao cấp tích nạp tặng",
+    "claim": "Bài 3457 mục Đạo cụ cao cấp tích nạp tặng ghi thời gian 00:01 07/11/2026 - 23:59 11/11/2026, thưởng phát qua Hộp Thư và phát ngay lập tức.",
+    "quote": "Đạo cụ cao cấp tích nạp tặng [...] Thời gian hoạt động: 00:01 07/11/2026 - 23:59 11/11/2026 [...] Phần thưởng sẽ phát qua hình thức Hộp Thư, mong người chơi chú ý nhận thư. [...] Thời gian phát thưởng: phát ngay lập tức.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2026-11-07",
+    "conflicts": [
+      "Mốc tháng 11/2026 lệch đợt chính 02/12/2026 của bài 3457; giữ nguyên chữ gốc.",
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng tên mục và mốc thời gian như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-006",
+    "topic": "Bài 3457 phần cuối — Báo Danh",
+    "claim": "Bài 3457 mục BÁO DANH ghi thời gian 00:01 02/12/2026 - 23:59 21/12/2026; báo danh theo tuần tự từ trái qua phải, từ trên xuống dưới, báo danh bù cùng tuần tự, event chỉ dùng Vàng báo danh bù.",
+    "quote": "BÁO DANH [...] Thời gian hoạt động: 00:01 02/12/2026 - 23:59 21/12/2026 [...] Người chơi ở giao diện event báo danh, cần báo danh theo tuần tự. (Báo danh tuần tự từ trái qua phải, từ trên xuống dưới). [...] Ở giao diện event có thể báo danh bù, tuần tự báo danh bù giống tuần tự báo danh. [...] Event này chỉ dùng Vàng báo danh bù.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2026-12-02",
+    "conflicts": [
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có hiển thị đúng tuần tự báo danh/báo danh bù và loại tiền Vàng như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-007",
+    "topic": "Bài 3457 phần cuối — Báo Danh quỹ giá trị",
+    "claim": "Bài 3457 mục BÁO DANH ghi người chơi tiêu 2000 Vàng kích hoạt quỹ giá trị, nhận 20 lần Vàng và đạo cụ trả lễ qua thư, sau kích hoạt nhận ngay lần trả lễ đầu tiên, 19 lần còn lại mỗi ngày 0:30 phát qua thư.",
+    "quote": "Người chơi tiêu 2000 Vàng, kích hoạt quỹ giá trị, nhận 20 lần Vàng và đạo cụ trả lễ. Trả lẽ qua thư, sau khi kích hoạt nhận ngay lần trả lễ đầu tiên, 19 lần còn lại mỗi ngày 0:30 phát qua thư.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-hoat-dong-02-12-2026-3457.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng; effective_date=null vì câu trích không kèm mốc riêng (mốc mục Báo Danh ở claim batch3-006)."
+    ],
+    "client_check_question": "Client có hiển thị đúng mốc tiêu 2000 Vàng, 20 lần trả lễ và giờ phát 0:30 như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-008",
+    "topic": "Bài 2713 (2022) — Đập Trứng giá cũ",
+    "claim": "Bài 2713 mục Hoạt Động 7: Đập Trứng ghi thời gian 00:01 13/11/2022 - 23:59 17/11/2022, mỗi ngày 1 búa miễn phí, 1 búa = 100 Vàng, lượng trứng là 9, tiêu phí làm mới mỗi lần 100 Vàng, Đập nhiều mỗi lần tiêu 800 Vàng.",
+    "quote": "Hoạt Động 7: Đập Trứng [...] Thời gian hoạt động: 00:01 13/11/2022 - 23:59 17/11/2022 [...] mỗi ngày có 1 búa miễn phí, dùng búa đập trứng, nhận thưởng đạo cụ trong trứng. [...] tiêu Vàng thay búa, 1 búa = 100 Vàng; [...] Lượng trứng đập là 9, tương ứng với 9 phần thưởng; [...] tiêu phí làm mới (Mỗi lần 100 Vàng). [...] Người chơi dùng \"Đập nhiều\", 1 lần mở toàn bộ trứng, mỗi lần tiêu 800 Vàng.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-13-11-2022-2713.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2022-11-13",
+    "conflicts": [
+      "Giá 2022 khác số đã ghi ở đợt 12/2026 trong PR #3/PR #13 (búa/làm mới/Đập nhiều cao hơn); giữ cả hai vế theo đợt, không suy giá hiện hành từ bài 2022.",
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng; không dùng ngày trong slug làm ngày đăng."
+    ],
+    "client_check_question": "Client hiện tại ghi giá búa/làm mới/Đập nhiều bao nhiêu, có khớp đợt 12/2026 hơn bài 2022 không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-009",
+    "topic": "Bài 2713 (2022) — Dung Luyện",
+    "claim": "Bài 2713 mục Hoạt Động Đặc Biệt: Dung Luyện ghi thời gian 00:01 13/11/2022 - 23:59 30/11/2022, Bảng Xếp Hạng mỗi 5 phút làm mới điểm Dung luyện, phần thưởng phát lúc 23h15 ngày cuối của hoạt động dựa vào Bảng Xếp Hạng qua thư.",
+    "quote": "Hoạt Động Đặc Biệt: Dung Luyện [...] Thời gian hoạt động: 00:01 13/11/2022 - 23:59 30/11/2022 [...] Bảng Xếp Hạng (BXH): Cứ mỗi 5 phút sẽ làm mới và cập nhật điểm Dung luyện trên BXH. [...] Phần thưởng: sẽ được phát vào lúc 23h15 ngày cuối của hoạt động dựa vào BXH nhận thưởng tương ứng qua thư.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-13-11-2022-2713.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2022-11-13",
+    "conflicts": [
+      "published_at=null: bản chữ đã đọc không hiển thị ngày đăng."
+    ],
+    "client_check_question": "Client có còn mục Dung Luyện với chu kỳ làm mới Bảng Xếp Hạng và giờ phát thưởng như bài 2022 không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-010",
+    "topic": "Ứng viên 2861 — Xổ Số (chữ update)",
+    "claim": "Bài 2861 mục Xổ Số ghi mỗi ngày 00:00-23:00 tiến hành cược, sau 23:00 tạm dừng cược, 23:30 công bố kết quả trúng thưởng và phát thưởng qua thư, 00:00 vào kỳ mới và update số liệu mở thưởng kỳ trước.",
+    "quote": "1. Mỗi ngày 00:00-23:00 tiến hành cược, Sau 23:00 tạm dừng cược, 23:30 công bố kết quả trúng thưởng và phát thưởng người trúng (phát qua thư), 00:00 Vào kỳ mới, update số liệu mở thưởng kỳ trước và làm mới chọn số.",
+    "source_url": "http://naruto.568play.vn/su-kien/noi-dung-hoat-dong-29-09-2023-2861.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "Chữ update ở đây là cập nhật số liệu Xổ Số, không phải bản vá hệ thống; cùng câu xuất hiện ở 2867, 2889, 2963, 2981, 3035 (xem inventory trong tệp .md).",
+      "published_at=null: không ghi ngày đăng từ slug."
+    ],
+    "client_check_question": "Client có mục Xổ Số với khung giờ cược/công bố như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-011",
+    "topic": "Ứng viên 3075 — remake trong tên Ninja",
+    "claim": "Bài 3075 mục Hoạt Động 1: Chào Đón Noel - 2024 ghi tên Ninja dạng Otsutsuki Toneri (remake Tenseigan Toneri).",
+    "quote": "Hoạt Động 1: Chào Đón Noel - 2024 [...] Otsutsuki Toneri (remake Tenseigan Toneri)",
+    "source_url": "http://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-17-12-2024-3075.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "Chữ remake chỉ nằm trong tên/mô tả Ninja, không phải mục remake/cân bằng hệ thống.",
+      "published_at=null: không ghi ngày đăng từ slug."
+    ],
+    "client_check_question": "Client có hiển thị tên Ninja kèm chữ remake như bài web không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-012",
+    "topic": "Cẩm Nang — danh mục chỉ có 2 bài",
+    "claim": "Danh mục Cẩm Nang hiển thị 2 bài: [Cẩm Nang] Đặc Điểm Hệ Phái ngày 30-10-2018 và [Cẩm Nang] Kinh Nghiệm Tân Thủ ngày 30-10-2018.",
+    "quote": "Cẩm Nang [...] [Cẩm Nang] Đặc Điểm Hệ Phái 30-10-2018 [...] [Cẩm Nang] Kinh Nghiệm Tân Thủ 30-10-2018",
+    "source_url": "https://naruto.568play.vn/cam-nang",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "Không thấy bài cẩm nang Lv 21–69 trong danh mục Cẩm Nang đã đọc; không suy là không tồn tại ngoài danh mục này."
+    ],
+    "client_check_question": "Client có lối vào cẩm nang theo cấp Lv 21–69 nào không?"
+  },
+  {
+    "id": "web-official-batch3-20261230-013",
+    "topic": "Cẩm Nang Đặc Điểm Hệ Phái — 03 hệ phái",
+    "claim": "Bài [Cẩm Nang] Đặc Điểm Hệ Phái ghi Naruto sẽ cho các bạn 03 sự lựa chọn hệ phái, mỗi hệ phái có sở trường và kỹ năng khác nhau.",
+    "quote": "Đặc Điểm Hệ Phái [...] Naruto sẽ cho các bạn 03 sự lựa chọn hệ phái trong cuộc hành trình. Mỗi hệ phái có những sở trường và những kỹ năng khác nhau.",
+    "source_url": "https://naruto.568play.vn/cam-nang/cam-nang-dac-diem-he-phai-1577.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T18:41:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch3 đợt D004 ngày 30/12/2026 (giãn 2–3s/request, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": null,
+    "conflicts": [
+      "published_at=null: bản chữ bài đã đọc không hiển thị ngày đăng (danh mục ghi 30-10-2018, xem claim batch3-012)."
+    ],
+    "client_check_question": "Client có hiển thị đúng 03 hệ phái khi tạo nhân vật không?"
+  }
+]
