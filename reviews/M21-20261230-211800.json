@@ -1,0 +1,6 @@
+{
+  "run": "M21-20261230-211800",
+  "decision": "accepted",
+  "accepted_rows": [2, 4, 5, 6],
+  "note": "Chốt M21 (F019/F020/F052, duyệt 4/6 dòng [2,4,5,6], đủ môi trường Basilisk+Flash): F019 hiệu quả kích hoạt 1–5 tổ hợp; F020 Quán Trọ lọc hàng + Rời đội/Về đội/Giải cố; F052 mở cấp 20, Giấy chứng nhận Hokage, giải tán không trả nguyên liệu chiêu mộ/tiến bậc. Loại dòng 1 và 3 khỏi accepted_rows vì quote dính bộ đếm cá nhân 5/5 và trạng thái Đã chiêu mộ/Tình bạn 100 — nhắc bỏ hẳn số/trạng thái tài khoản ở các lượt sau."
+}
