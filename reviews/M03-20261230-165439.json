@@ -1,0 +1,6 @@
+{
+  "run": "M03-20261230-165439",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18],
+  "note": "Chốt M03 (Basilisk/Flash rõ dấu). Duyệt 16/18 dòng: F075 (hạn 30/12, 10 mốc nạp 1 lần), F089 (hạn 27-31/12, 7 mốc nạp 1 lần + 7 mốc tích lũy kèm tooltip), F069 (hạn 27-31/12, Chi tiết xóa điểm, 5 mốc trả lễ, tooltip Rương Gió). Chưa duyệt dòng 6 (blocked) và dòng 14 (ba số trần 100000/5000/100000 không nằm trong quote). Cần ghi quote ba trần F069 và kiểm thêm 5 rương còn lại ở lượt sau."
+}

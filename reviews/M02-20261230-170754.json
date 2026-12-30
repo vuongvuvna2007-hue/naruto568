@@ -1,0 +1,6 @@
+{
+  "run": "M02-20261230-170754",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3, 4, 7, 8, 9],
+  "note": "Chốt M02 (Basilisk/Flash rõ dấu). Duyệt dòng 1,2,3,4,7,8,9: xác nhận làm mới mất 200 Vàng/lần trong Chi tiết (không phải 100), Đập nhiều toàn bộ 9 trứng mất 2400 Vàng, Shop Kẹo trang 1/5 và tab Quay Vật Phẩm (1 lượt miễn phí/ngày + tiêu 500 Vàng/LK max 20/ngày). Chưa duyệt dòng 5 (số lượng 5 không nằm trong quote) và dòng 6 (blocked). Lưu ý nhỏ: dòng 7 nên bỏ tử số 0 trước /5000. Trang 2-5 Shop Kẹo và tooltip ô vòng Vật Phẩm giữ trong backlog."
+}
