@@ -1,0 +1,60 @@
+{
+  "run": "M25-20261230-214400",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F040",
+      "at": "2026-12-30T21:45:15+07:00",
+      "path": "Thanh dưới → Pháp Khí → tooltip Tam Nhật Tinh Đao",
+      "kind": "seen",
+      "quote": "Tam Nhật Tinh Đao bậc 12 +10; Loại hình: L.Tay; Thuộc tính cơ bản: L.Tay +60250 (+80000); Miêu tả: Pháp khí Lực Tay bậc 12, Ninja bậc Đỏ mới được mặc. Thần Khí khi nâng tối đa 10 cấp có thể chế tạo Thần Khí Bậc 13; Tăng cấp thuộc tính tăng thêm: Tăng đến cấp 3 Lực vật công+40000 (Đã kích hoạt); Tăng đến cấp 7 Lực vật phòng+80000 (Đã kích hoạt); Tăng đến cấp 10 T.Lệ sát thương+15% (Đã kích hoạt); Giá bán: 350000",
+      "finding": "Pháp khí bậc 12 chỉ ninja bậc Đỏ mặc được; mốc cấp 3, 7, 10 kích hoạt thuộc tính thêm gồm tỉ lệ sát thương +15% ở cấp 10; nâng tối đa 10 cấp chế tạo được Thần Khí bậc 13."
+    },
+    {
+      "feature": "F040",
+      "at": "2026-12-30T21:45:18+07:00",
+      "path": "Thanh dưới → Pháp Khí → trợ giúp",
+      "kind": "seen",
+      "quote": "Người chơi hoàn thành Nhiệm vụ chính cấp 29 Chức năng này Pháp khí thao tác. Trong giao diện nhẫn trang ở trên có thể chuyển trang bị. Trang bị Pháp khí: Nhấn pháp khí ở ô đạo cụ để mặc, Nhấn mặc phải khi có pháp khí Cởi. Pháp khí thăng bậc: Sau khi chọn pháp khí tiêu hao pháp khí cùng loại để thăng cấp, có thể dùng Vàng trực tiếp thăng cấp, và sau thăng cấp tăng mạnh Tăng thuộc tính Pháp khí. Pháp khí chuyển hoán: Sau khi nhân trái chọn Pháp khí, tiêu hao Phù chuyển hoán pháp khí để chuyển thành một trong ba pháp khí. Thăng bậc pháp khí: Chọn pháp khí trong túi đồ để thăng bậc Thăng đến pháp khí cao hơn 1 phẩm chất, cần Tiêu hao lượng vàng nhất định. Pháp khí khi không cấp cần, Nhưng pháp khí cao không thể trang bị cho nhẫn giả cấp thấp. Ví dụ pháp khí vàng không thể trang bị cho nhẫn giả tím. (Chú ý: Pháp khí mặc trên người và thăng bậc không thể tiến hành thăng bậc, đổi)",
+      "finding": "Pháp Khí mở sau nhiệm vụ chính cấp 29; thăng bậc tiêu hao pháp khí cùng loại hoặc Vàng; chuyển hoán tốn phù; pháp khí phẩm chất cao không trang bị cho nhẫn giả phẩm chất thấp hơn; pháp khí đang mặc không thăng bậc hay đổi được."
+    },
+    {
+      "feature": "F046",
+      "at": "2026-12-30T21:45:45+07:00",
+      "path": "Thanh dưới → Chuyển Sinh → Thăng cấp tiềm năng",
+      "kind": "seen",
+      "quote": "Tiềm năng đột phá; Thăng cấp tiềm năng; Chuyển sinh; Chọn đạo cụ cần tiêu; Đạo cụ đổi thành EXP; Đạo cụ sử dụng sẽ mất vĩnh viễn. Cấp tiềm năng không thể hơn cấp k.nghiệm. Các vật phẩm chuyển hóa tiềm năng có kinh nghiệm khác nhau.; Truyền thừa",
+      "finding": "Thăng cấp tiềm năng đổi đạo cụ thành EXP, đạo cụ dùng mất vĩnh viễn; cấp tiềm năng không vượt cấp kinh nghiệm; mỗi vật phẩm cho lượng kinh nghiệm khác nhau."
+    },
+    {
+      "feature": "F046",
+      "at": "2026-12-30T21:45:59+07:00",
+      "path": "Thanh dưới → Chuyển Sinh → Chuyển sinh",
+      "kind": "seen",
+      "quote": "Chưa đạt yêu cầu cấp chuyển sinh; Tăng trưởng; Thiên phú; Kĩ năng; Chuyển sinh cần; Mua; Chuyển sinh; Cấp Ninja đạt Lv 120, cấp tiềm năng đạt 100 tiến hành Chuyển Sinh lần 1. Cấp Ninja đạt Lv 1CS50, cấp tiềm năng đạt 1CS50 tiến hành Chuyển Sinh lần 2. Cấp Ninja đạt Lv 2CS50, cấp tiềm năng đạt 2CS50 tiến hành Chuyển Sinh lần 3. Chuyển sinh Nhân Vật mới đến Tướng.",
+      "finding": "Điều kiện chuyển sinh: lần 1 cần ninja Lv 120 và tiềm năng 100; lần 2 cần 1CS50 cả cấp ninja lẫn tiềm năng; lần 3 cần 2CS50; chuyển sinh nhân vật mới đến tướng."
+    },
+    {
+      "feature": "F062",
+      "at": "2026-12-30T21:46:50+07:00",
+      "path": "Trang chính → Gia Tộc → Huyết Kế",
+      "kind": "seen",
+      "quote": "Gia Tộc; Huyết Kế; Chakra; Thời gian: 27/12/2026 00:01~31/12/2026 23:58; Để cảm ơn mọi người kiến thiết Làng Lá, 4 đại gia tộc mang phần thưởng cảm tạ mọi người!; Người chơi đã thu thập Huyết Kế mới có thể nhận; Tộc Hyuga; Tích nạp 100 Vàng; Thưởng Huyết Kế: 1 Điểm; Tộc Uzumaki; Tích nạp 500 Vàng; Thưởng Huyết Kế: 1 Điểm; Tộc Uchiha; Tích nạp 1000 Vàng; Thưởng Huyết Kế: 1 Điểm; Tộc Senju; Tích nạp 5000 Vàng; Thưởng Huyết Kế: 1 Điểm; Tộc Otsutsuki; Sau khi toàn SV tổng thu thập 20 điểm Huyết Kế, mở thưởng Tộc Otsutsuki",
+      "finding": "Sự kiện Gia Tộc 27-31/12/2026: tích nạp mốc 100, 500, 1000, 5000 Vàng nhận điểm Huyết Kế từng tộc; toàn máy chủ thu thập 20 điểm mở thưởng Otsutsuki. Không nạp hay nhận."
+    },
+    {
+      "feature": "F062",
+      "at": "2026-12-30T21:47:04+07:00",
+      "path": "Trang chính → Gia Tộc → Chakra",
+      "kind": "seen",
+      "quote": "Mỗi nạp 100 Vàng miễn phí đi 1 bước; Sau khi nạp và nhận LB Gia Tộc tương ứng sẽ mở Hoặc tiêu 100 Vàng mở; Tộc Hyuga; Hoặc tiêu 200 Vàng mở; Tộc Uzumaki; Hoặc tiêu 300 Vàng mở; Tộc Uchiha; Hoặc tiêu 400 Vàng mở; Tộc Senju; Đi 1 bước 100; Đi 5 bước 500; Shop",
+      "finding": "Vòng Chakra 40 ô chia bốn tộc; mỗi nạp 100 Vàng được đi miễn phí 1 bước, hoặc tiêu Vàng mở tộc và đi bước 100 Vàng một bước, 500 Vàng năm bước."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Pháp Khí Trang bị, Thăng cấp, Chuyển đổi và trợ giúp; Tiềm Năng Đột Phá Thăng cấp tiềm năng và Chuyển sinh; Gia Tộc tab Huyết Kế và Chakra.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng, tab, trợ giúp và rê chuột, không thăng cấp, chuyển đổi, dùng đạo cụ, chuyển sinh, nạp hay nhận thưởng.",
+    "Còn thiếu: hao hụt thuộc tính khi chuyển sinh và tỉ lệ truyền thừa tiềm năng chưa có chữ trực tiếp; phần thưởng từng ô Chakra chưa mở tooltip; phí thăng bậc pháp khí từng phẩm chất chưa hiển thị khi chưa chọn."
+  ]
+}
