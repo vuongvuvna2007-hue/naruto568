@@ -1,0 +1,20 @@
+{
+  "run": "M10-20261230-200100",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {"feature":"F031","at":"2026-12-30T20:02:22+07:00","path":"Tính Năng → Khiêu Chiến Sau Cùng","kind":"seen","quote":"Khiêu Chiến Sau Cùng | Ninja đề cử hôm nay | Trước | Giữa | Sau | Khiêu Chiến Sau Cùng chỉ lên trận Ninja trong Ninja đề cử hôm nay","finding":"Khiêu Chiến Sau Cùng chỉ cho lên trận Ninja thuộc danh sách đề cử của ngày, xếp theo hàng Trước, Giữa, Sau."},
+    {"feature":"F031","at":"2026-12-30T20:02:22+07:00","path":"Khiêu Chiến Sau Cùng → thời gian và lượt","kind":"seen","quote":"Thời gian khiêu chiến còn | Lần k.chiến hôm nay | Khiêu Chiến","finding":"Bảng hiển thị thời gian khiêu chiến còn lại và số lần khiêu chiến trong ngày trước nút Khiêu Chiến."},
+    {"feature":"F031","at":"2026-12-30T20:02:53+07:00","path":"Khiêu Chiến Sau Cùng → Thưởng Ngày","kind":"seen","quote":"Thưởng mỗi ngày | Hoàn thành khiêu chiến mỗi ngày nhận thưởng tương ứng | Tham dự 1 lần Khiêu Chiến Sau Cùng | Tham dự 2 lần Khiêu Chiến Sau Cùng | Tham dự 3 lần Khiêu Chiến Sau Cùng | Tham dự 4 lần Khiêu Chiến Sau Cùng | Tham dự 5 lần Khiêu Chiến Sau Cùng","finding":"Thưởng mỗi ngày chia theo mốc số lần tham dự Khiêu Chiến Sau Cùng trong ngày."},
+    {"feature":"F031","at":"2026-12-30T20:03:07+07:00","path":"Khiêu Chiến Sau Cùng → Thưởng Ngày → biểu tượng thưởng","kind":"seen","quote":"Ngân lượng | Giá bán: 1000","finding":"Một loại thưởng ngày là Ngân lượng."},
+    {"feature":"F031","at":"2026-12-30T20:03:09+07:00","path":"Khiêu Chiến Sau Cùng → Thưởng Ngày → biểu tượng thưởng","kind":"seen","quote":"Mảnh Tà Ác | Cấp sử dụng: 90 cấp | Miêu tả: Ở Khiêu Chiến Sau Cùng Trong Shop đổi đạo cụ hiếm | Giá bán: 1000","finding":"Mảnh Tà Ác là thưởng của Khiêu Chiến Sau Cùng và dùng đổi đạo cụ hiếm trong Shop của hoạt động."},
+    {"feature":"F033","at":"2026-12-30T20:05:50+07:00","path":"Tính Năng → Nhẫn Giả Tranh Bá","kind":"blocked","quote":"","finding":"Mất phiên game do máy khởi động lại trước khi mở được bảng Nhẫn Giả Tranh Bá; không dựng lại phiên lần hai theo chỉ đạo chuỗi."},
+    {"feature":"F016","at":"2026-12-30T20:05:50+07:00","path":"Tính Năng → Đỉnh Phong Tranh Bá","kind":"blocked","quote":"","finding":"Mất phiên game do máy khởi động lại trước khi mở được bảng Đỉnh Phong Tranh Bá; không dựng lại phiên lần hai theo chỉ đạo chuỗi."}
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang đã mở: Tính Năng, Khiêu Chiến Sau Cùng và bảng Thưởng mỗi ngày; bảng xếp hạng bên phải bị bỏ qua theo quy tắc, không ghi tên người chơi.",
+    "Giờ mở theo ngày, điều kiện đăng ký và xử lý ngoài giờ của Khiêu Chiến Sau Cùng chưa đọc được; chỉ thấy đồng hồ thời gian khiêu chiến còn lại trong ngày.",
+    "Nhẫn Giả Tranh Bá và Đỉnh Phong Tranh Bá chưa mở được do mất phiên; cần lượt client sau đọc giờ mở, đăng ký, điều kiện, thưởng và ngoài giờ của hai hoạt động này.",
+    "Thưởng Hạng và Shop Đổi trong Khiêu Chiến Sau Cùng chưa mở trước khi mất phiên."
+  ]
+}
