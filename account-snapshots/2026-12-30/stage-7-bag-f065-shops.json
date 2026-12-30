@@ -1,0 +1,116 @@
+{
+  "stage": "stage-7-bag-f065-shops",
+  "status": "partial",
+  "observed_at": "2026-12-31T00:29:00+07:00",
+  "gold_after": 333007,
+  "le_kim_after": 11589,
+  "silver_after": 870928592,
+  "data": {
+    "bag_F039": {
+      "slots": "331/720",
+      "dao_cu_pages": 6,
+      "trang_bi": "3 món dự bị (1 Lv.149)",
+      "nguyen_lieu_pages": 3,
+      "ngoc_pages": 2,
+      "phap_khi": "trống",
+      "trang_suc": "2 món",
+      "kho_tam": "0/100 trống",
+      "note": "Hover bổ sung lượt 2: Đạo cụ trang 1,5,6 chi tiết; trang 2-4 chỉ chụp lưới (phi tiêu/mảnh/chakra stacks 999) chưa hover từng ô. Nguyên liệu hover chọn lọc. Pháp khí tab trống, Kho tạm trống.",
+      "dao_cu_notable": {
+        "Cuốn kinh nghiệm cực phẩm": 59,
+        "Thẻ ngân lượng cấp 2": 144,
+        "Thẻ ngân lượng cấp 10": 720,
+        "Trái Chakra (Thần Mộc)": 23,
+        "Giấy thông linh": 100,
+        "Ngũ quỷ chiêu tài phù": 761,
+        "Pháp khí thăng cấp phù": "6304+9999 (2 chồng)",
+        "Pháp khí chuyển hóa phù": 14,
+        "Luyện hồn đan": 10,
+        "Lực hoạt động": 40,
+        "Túi Sổ Nhiệm Vụ S": 25,
+        "Túi Sổ Nhiệm Vụ A": 50,
+        "Túi Sổ Nhiệm Vụ B": "[không đọc rõ số lượng]",
+        "Túi Sổ Nhiệm Vụ D": "[không đọc rõ số lượng]",
+        "Rương Chakra Ngẫu Nhiên (Sơ/Trung/Cao)": 91,
+        "Mảnh Ninja Bậc SSS": 56,
+        "Mảnh Ninja Bậc SS": 7,
+        "Thẻ Trang Sức VIP": 3,
+        "Thẻ VIP Trang Sức Chí Tôn": "75 [số trên ô, tên bị cắt một phần]",
+        "Thẻ VIP Chí Tôn": 1,
+        "Thánh Đản Itachi": 1,
+        "LB Cánh Kaguya Noel": 1,
+        "LB Cánh Tình Yêu Của Cát": 1,
+        "LB Cánh Final Kurama": 1,
+        "Sách chiêu mộ Chị Hằng": 1,
+        "Hạng LB 6": 1,
+        "Lõi Ngọc Vương Giả": "116+999 (2 chồng)",
+        "Rương Chakra Bậc Cao Ngẫu Nhiên (Thượng/Kage/Huyền Thoại)": "903+664 (2 chồng)",
+        "Hộp ngọc cấp 1": 1,
+        "Hộp ngọc cấp 2": 10,
+        "Hộp ngọc cấp 3": 2,
+        "Hộp ngọc cấp 4": 6,
+        "Hộp ngọc cấp 5": 2,
+        "Rương tài liệu thường": 824,
+        "Rương tài liệu cao cấp": 104,
+        "Rương tài liệu cực phẩm": 258,
+        "Rương Tam Nhật Nguyệt": 51
+      },
+      "nguyen_lieu_notable": {
+        "Tinh Thạch": 440,
+        "Thiên Thần kim phù": 24,
+        "thiên thần Kim Cương": 12,
+        "Tiên Linh Tinh Thạch": 150,
+        "Tiên Linh Nhẫn Bì": 6,
+        "Hậu Duệ Tinh Thạch": 128,
+        "Mực-Sổ Nhiệm Vụ": "9999 x3 chồng (chỉ hover 1 chồng)",
+        "Thần Dụ Mã Não": 7,
+        "Thần Dụ Bạch Ngọc": 6,
+        "Thần Dụ Phỉ Thúy": 11,
+        "Thần Dụ Nhẫn Bì": 7,
+        "Thần Dụ Kiên Nha": 8
+      },
+      "ngoc_du_bi_trong_tui": {
+        "Ngọc Chu Tước 10 sao (Lực tay +53.0%)": 6,
+        "Đá Vương Giả": 369,
+        "ngoc_cap_thap": "~54 viên cấp 1-9 các loại (miễn thương/hợp kích/cứu viện/sức mạnh/nè tránh/bạo kích/đỡ đòn/phá kích/kháng bạo), mỗi loại 1 viên, không có ngọc Vương Giả/Tứ Linh/cấp 11-17 trong túi"
+      },
+      "trang_bi_du_bi": [
+        "Vũ khí bộ Madara-Tam Mục Lv.149 giám định 20",
+        "Vũ khí bộ Noel-Merry Christmas giám định 20",
+        "Vũ khí bộ Eida-Toàn Năng giám định 20"
+      ],
+      "trang_suc_du_bi": [
+        "La Sát bùa hộ (bộ La sát bất khuất 0/2)",
+        "La Sát dây chuyền (bộ La sát thư kích 0/2)"
+      ]
+    },
+    "thi_nghiem_bien_doi_F065": {
+      "ghep_ngoc_vuong_gia_bao_kich": {
+        "cap13": "Lõi Ngọc Vương Giả x50 (hiện có 1115) + Ngọc bạo kích cấp 12 x15 + Ngọc sức mạnh cấp 12 x10 + Ngọc trí lực cấp 12 x10 + Ngọc thể lực cấp 12 x10",
+        "cap14": "[chưa đọc - danh sách cuộn nhảy 13 sang 15]",
+        "cap15": "Lõi x500 + ngọc bạo kích cấp dưới x30 + 1 viên [không đọc rõ tên] + trí lực x30 + thể lực x30",
+        "cap16": "Lõi x800 + bạo kích x35 + 1 viên [không đọc rõ] + trí lực x40 + thể lực x40",
+        "cap17": "Lõi x999 + bạo kích x40 + 1 viên [không đọc rõ] + trí lực x50 + thể lực x50"
+      },
+      "tach_sss_kabuto_snake_sage": "Nhận: Mảnh Ninja Bậc SSS x350 + Chakra-Huyền Thoại x450 + Rương Chakra Bậc Cao Ngẫu Nhiên x80",
+      "ghep_manh_tuong_otsutsuki_toneri": "Mảnh Ninja Bậc SSS x3 (hiện có 7 theo ô này) + Chakra-Huyền Thoại x1 (hiện có 1775) + Rương Chakra Bậc Cao x1 (hiện có 1567)",
+      "boruto_uzuhiko_daemon_eida_thap_vi": "blocked - không thấy trong danh sách Ninja SSS (Kabuto/Hinata-The Last/Chomei-Fuu/Kukuo-Han/Madara Nguyệt Nhân/Lục Đạo Naruto/Gai Cực Hạn...) và SS+ Đặc Biệt (5 tướng) đã cuộn; có thể ở mục khác chưa xác định",
+      "danh_muc_ghep": "Vật Phẩm, Trang Bị D-SSS, Trang sức D-SSS, Ninja D-SSS + SS+ Đặc Biệt, Thông Linh Thú, Ngọc, Ngọc Vương Giả (Đỡ Đòn/Né Tránh/Kháng Bạo/Phá Kích/Chính Xác/Bạo Kích), Thẻ Trang Bị VIP, Trang Bị/Trang Sức Thần Otsutsuki"
+    },
+    "shops_F064_F004_F016_F033": {
+      "shop_ryo_F064": {
+        "ryo_balance": 105,
+        "items": "Danh Nhẫn 1 lần: Orochimaru Ất Tý/Indra-Ashura/Uế Thổ Deidara/Sasuke-Itachi/Kashin Koji/Yugao-Hayate 50000 Ryo; Hinata-The Last/Mitsuki Snake Sage/Lục Đạo Naruto 100000 Ryo. Trang Bị set Madara/Obito/Eida từng món 5000 Ryo 1 lần; Trang Sức Trống/Trang Bị Trống 5 Ryo giới hạn 100"
+      },
+      "cua_hang_lenh_F004_shop_huy_chuong_F016_shop_ng_F033": "[chưa mở - cần vào Nhẫn Giả Tranh Bá/Đỉnh Phong qua Tính Năng]"
+    },
+    "shops_r3": {
+      "F033_shop_NG_balance": 42391,
+      "F033_items": "p1 Mat Kakashi20 Suriken Susano x2 20 Mat Sasuke100 Cung ten x2 100 Chia Khoa Phong100 Tu An Thuat x2 100 Linh Thach Lam x10 15 Tim x10 30 Vang x10 55; p2 Linh Thach Do x10 100, Trai Nang Luong 8 loai x1 gia5; p3 Tiem Nang Hoan x5 4, Sakura Bach Hao100000, Uchiha Naori50000, Kabuto Snake350000, Hinata-The Last350000, Kashin Koji200000, set Obito 50000/mon; p4 set Obito/Madara trang suc 50000/mon; p5 Madara/Kawaki trang suc 50000-100000; p6-7 Thong linh thu 50000 xuong 16000",
+      "F016_shop_huy_chuong_balance": 1213,
+      "F016_items": "Tui So NV S600 A450 B300 C200 D100; manh tuong Otsutsuki/Kawaki 999; Cuon KN cuc 5; Giay chieu mo 10/30/60/120; Ngoc duc lo 500; Vat chu tu luyen hoan 20; Tinh khi 20; Da luan hoi 20; Sach tien hoa vang 200; set Kinh Nguyet/Huyet Gioi/Thien Khien/Tien Nhan/Bang Suong/Yen Diet/Huyet Nha/Hu Thuc 4000-47000/mon; Neji-Hinata 65000, Haku 100000, Samehada 70000",
+      "F004_cua_hang_lenh": "[blocked] chua tim duoc loi vao trong luot nay",
+      "bag_pages_2_4": "[blocked] chua hover tung o truoc khi mat phien"
+    }
+  }
+}
