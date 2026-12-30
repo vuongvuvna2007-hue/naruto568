@@ -1,0 +1,102 @@
+{
+  "run": "M04-20261230-171428",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F067",
+      "at": "2026-12-30T17:16:27+07:00",
+      "path": "Event → Túi thanh xà → Mèo chiêu tài",
+      "kind": "seen",
+      "quote": "Thời gian 21/12/2026 00:01~26/12/2026 23:58 Đếm ngược 00:00:00 1. Mỗi con Mèo chỉ kích hoạt được 1 lần. 2. Nạp thẻ 1 lần 20000 vàng có thể kích hoạt 3 con. 3.Mèo chiêu tài mỗi ngày tặng 1 lần Vàng và Đạo cụ. 4. Mèo đã kích hoạt vẫn tồn tại cho đến khi nhận xong (Bảo đảm nhận được tất cả)",
+      "finding": "Tab Mèo chiêu tài ghi đợt 21/12/2026 00:01~26/12/2026 23:58, đếm ngược 00:00:00 tại thời điểm xem nên đợt kích hoạt đã hết; mỗi con chỉ kích hoạt 1 lần, nạp thẻ 1 lần 20000 vàng kích hoạt được 3 con, mèo đã kích hoạt vẫn tồn tại tới khi nhận xong."
+    },
+    {
+      "feature": "F067",
+      "at": "2026-12-30T17:16:27+07:00",
+      "path": "Event → Túi thanh xà → Mèo chiêu tài → ba thẻ mèo",
+      "kind": "seen",
+      "quote": "Nạp 1 lần 1000 Vàng Được thêm 1000 Vàn (Chia 5 lần nhận) Đã kết thúc; Nạp 1 lần 5000 Vàng Được thêm 5000 Vàn (Chia 5 lần nhận) Đã kết thúc; Nạp 1 lần 10000 Vàng Được thêm 10000 Và (Chia 5 lần nhận) Đã kết thúc",
+      "finding": "Ba thẻ mèo theo nạp 1 lần 1000, 5000 và 10000 Vàng, được thêm đúng số Vàng tương ứng chia 5 lần nhận, cả ba đều ghi Đã kết thúc; chữ Vàng bị cắt thành Vàn/Và trên thẻ, giữ nguyên khi trích."
+    },
+    {
+      "feature": "F067",
+      "at": "2026-12-30T17:16:50+07:00",
+      "path": "Event → Túi thanh xà → Mèo chiêu tài → tooltip đạo cụ thẻ 10000 Vàng",
+      "kind": "seen",
+      "quote": "Ngọc nộ khí nguyên thủy Cấp sử dụng: 4 cấp Miêu tả: Nộ khí ban đầu +8.0%; Hộp ngọc cấp 7 Cấp sử dụng: 1 cấp Miêu tả: Ngẫu nhiên nhận được 1 viên ngọc cấp 7",
+      "finding": "Đạo cụ kèm thẻ mèo 10000 Vàng gồm Ngọc nộ khí nguyên thủy số lượng 3 và Hộp ngọc cấp 7 số lượng 1 theo ô hiển thị; tooltip ghi ngọc nộ khí cho nộ khí ban đầu +8.0%, hộp ngọc mở ngẫu nhiên 1 viên ngọc cấp 7."
+    },
+    {
+      "feature": "F067",
+      "at": "2026-12-30T17:17:07+07:00",
+      "path": "Event → Túi thanh xà → Tiền vô như nước",
+      "kind": "seen",
+      "quote": "Thời gian 27/12/2026 00:01~31/12/2026 23:57 Đếm ngược 1 ngày Người chơi mỗi ngày nạp thẻ mốc tương ứng nhận thêm vàng trả lại. Liên tục nạp 5 ngày nhận thêm 50% vàng tặng thêm. Tất cả vàng tặng thêm sau 24h hoạt động kết thúc sẽ nhận thủ công. Chú ý: Chưa nạp liên tục đủ 5 [không đọc rõ]",
+      "finding": "Tab Tiền vô như nước còn hiệu lực đợt 27/12/2026 00:01~31/12/2026 23:57, đếm ngược 1 ngày; nạp mỗi ngày theo mốc nhận vàng trả lại, liên tục nạp 5 ngày nhận thêm 50% vàng tặng thêm, vàng tặng thêm nhận thủ công sau 24h hoạt động kết thúc; câu chú ý về chưa nạp liên tục đủ 5 ngày bị cắt trên giao diện."
+    },
+    {
+      "feature": "F067",
+      "at": "2026-12-30T17:17:07+07:00",
+      "path": "Event → Túi thanh xà → Tiền vô như nước → thang Nạp hôm nay",
+      "kind": "seen",
+      "quote": "Nạp hôm nay 0% 10 Vàng; 10% 1000 Vàng; 15% 2000 Vàng; 20% 5000 Vàng; 25% 10000 Vàng; 30% 20000 Vàng Ngày 1 Ngày 2 Ngày 3 Ngày 4 Ngày 5",
+      "finding": "Thang nạp hôm nay ghi sáu mốc trả lại 0% tại 10 Vàng, 10% tại 1000 Vàng, 15% tại 2000 Vàng, 20% tại 5000 Vàng, 25% tại 10000 Vàng và 30% tại 20000 Vàng; bảng ngày có Ngày 1 tới Ngày 5, không chép trạng thái nạp cá nhân từng ngày."
+    },
+    {
+      "feature": "F073",
+      "at": "2026-12-30T17:18:45+07:00",
+      "path": "Event → Tiền Trang Làng Lá → Mua Quỹ",
+      "kind": "seen",
+      "quote": "Thời gian Kỳ Đăng Ký Mua 17/12/2026 00:01~21/12/2026 23:58 Kỳ Trả Lễ: 22/12/2026 00:02~8/1/2027 23:58 Kỳ mua quỹ kết thúc. Xin đợi kỳ event sau!",
+      "finding": "Tiền Trang Làng Lá ghi kỳ đăng ký mua 17/12/2026 00:01~21/12/2026 23:58 đã kết thúc, kỳ trả lễ 22/12/2026 00:02~8/1/2027 23:58 đang trong thời gian trả lễ tại ngày xem 30/12/2026."
+    },
+    {
+      "feature": "F073",
+      "at": "2026-12-30T17:18:45+07:00",
+      "path": "Event → Tiền Trang Làng Lá → Mua Quỹ → Chú thích",
+      "kind": "seen",
+      "quote": "5 ngày đầu là Kỳ Đăng Ký Mua Quỹ,17 ngày sau là Kỳ Trả Lễ Quỹ; Vàng tiêu đăng ký mua Quỹ sẽ ở Kỳ Trả Lễ trả lại toàn bộ cho mọi người, ngoài ra còn có Vàng và vật phẩm đạo cụ tặng thêm.",
+      "finding": "Chú thích ghi 5 ngày đầu đăng ký mua quỹ, 17 ngày sau trả lễ; Vàng tiêu đăng ký mua quỹ được trả lại toàn bộ ở kỳ trả lễ, ngoài ra còn Vàng và vật phẩm đạo cụ tặng thêm."
+    },
+    {
+      "feature": "F073",
+      "at": "2026-12-30T17:19:02+07:00",
+      "path": "Event → Tiền Trang Làng Lá → Mua Quỹ → bảng phần quỹ",
+      "kind": "seen",
+      "quote": "Mua 1-10 phần quỹ. 7500 Vốn+ 50 %Lãi; Mua 11-20 phần quỹ. Vốn+ 60% Lãi; Mua 21-40 phần quỹ. Vốn+ 70% Lãi; Mua 41-60 phần quỹ. Vốn+ 80% Lãi; Mua 61-100 phần quỹ. Vốn+ 100% Lãi Note: Trả lễ mỗi 1 ngày phát 1 lần, tổng 10 lượt, phía trên là tổng trả lễ của 10 lượt",
+      "finding": "Bảng tích lũy phần quỹ có năm bậc lãi 50%, 60%, 70%, 80% và 100% theo số phần 1-10, 11-20, 21-40, 41-60, 61-100; trả lễ phát mỗi ngày 1 lần, tổng 10 lượt, số trên bảng là tổng của 10 lượt; riêng hàng đầu hiện thêm số 7500 cạnh biểu tượng tiền, chưa rõ đơn vị của số này trên giao diện."
+    },
+    {
+      "feature": "F073",
+      "at": "2026-12-30T17:19:29+07:00",
+      "path": "Event → Tiền Trang Làng Lá → Mua Quỹ → Chi tiết",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Bấm nút Chi tiết hai lần an toàn và chờ, không mở thêm bảng giải thích; chưa đọc được giá một phần quỹ, cách tính số 7500 ở hàng đầu và điều kiện bỏ lỡ ngoài văn bản ở hai tab."
+    },
+    {
+      "feature": "F073",
+      "at": "2026-12-30T17:19:56+07:00",
+      "path": "Event → Tiền Trang Làng Lá → Nhận trả lễ",
+      "kind": "seen",
+      "quote": "Thời gian: 17/12/2026 00:01~8/1/2027 23:58 1. Người chơi căn cứ số phần mua Quỹ mỗi ngày nhận 1 lần Quỹ thưởng trả lễ, trả lễ bao gồm trả lễ Vàng và đạo cụ. 2. Mỗi kỳ thưởng nếu trong 24h chưa nhận thưởng, 00:30 ngày tiếp theo hệ thống gửi trả lễ qua thư cho người [không đọc rõ] Thưởng trong ngày chưa nhận sẽ ở ngày kế tiếp sau 0:30 gửi qua thư",
+      "finding": "Tab Nhận trả lễ ghi mỗi ngày nhận 1 lần thưởng gồm Vàng và đạo cụ theo số phần quỹ; thưởng chưa nhận trong ngày được hệ thống gửi qua thư lúc 00:30 ngày tiếp theo, không chép lịch nhận và lượng trả lễ cá nhân."
+    },
+    {
+      "feature": "F085",
+      "at": "2026-12-30T17:24:13+07:00",
+      "path": "Event → Cây Rung Tiền",
+      "kind": "blocked",
+      "quote": "",
+      "finding": "Sau khi xem Tiền Trang Làng Lá, bảng Tiền Trang không đóng được bằng nút đóng trên giao diện sau nhiều lần bấm an toàn tại vị trí nút và phím Escape, bảng vẫn che menu Event; chưa mở được Cây Rung Tiền trong phiên này, cần thử lại khi bảng đóng được hoặc ở phiên sau trước hạn sự kiện."
+    }
+  ],
+  "remaining": [
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, chỉ quan sát giao diện, không nạp thẻ, không kích hoạt mèo, không mua quỹ, không nhận thưởng, không tiêu tài nguyên.",
+    "Kiểm kê: F067 đã xem cả hai tab Mèo chiêu tài và Tiền vô như nước; F073 đã xem tab Mua Quỹ cuộn tới hàng 61-100 phần và tab Nhận trả lễ; F085 chưa mở được vì bảng Tiền Trang Làng Lá không đóng được trong phiên.",
+    "F067: câu chú ý Tiền vô như nước về chưa nạp liên tục đủ 5 ngày bị cắt trên giao diện nên chưa rõ xử lý khi bỏ lỡ một ngày; chưa rê tooltip đạo cụ của thẻ mèo 1000 và 5000 Vàng.",
+    "F073: nút Chi tiết bấm hai lần không mở bảng; chưa rõ giá một phần quỹ, ý nghĩa số 7500 ở hàng 1-10 phần và tên năm loại đạo cụ trả lễ; không mở Lịch sử, không chép số phần và lượng trả lễ cá nhân.",
+    "F085: Cây Rung Tiền chưa quan sát được, cần kiểm tra hạn, điều kiện liên tục, ngày nhận và xử lý bỏ lỡ ở phiên sau; phiên game vẫn giữ treo, không tắt game."
+  ]
+}
