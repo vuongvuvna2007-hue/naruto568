@@ -1,0 +1,60 @@
+{
+  "run": "M21-20261230-211800",
+  "read_only": true,
+  "privacy_checked": true,
+  "observations": [
+    {
+      "feature": "F019",
+      "at": "2026-12-30T21:18:57+07:00",
+      "path": "Tính Năng → Ninja Liên Kết → Đội ninja",
+      "kind": "seen",
+      "quote": "Đội ninja; Akatsuki; Biệt đội; Kage; Ninja đại chiến; Chiến Đội; Hội Tụ; Khởi Chiến; Đội Ninja Siêu cấp liên kết 5/5",
+      "finding": "Ninja Liên Kết chia tám nhóm tổ hợp; nhóm Đội ninja ghi siêu cấp liên kết đủ năm tổ hợp trong lần xem này."
+    },
+    {
+      "feature": "F019",
+      "at": "2026-12-30T21:18:57+07:00",
+      "path": "Tính Năng → Ninja Liên Kết → Đội ninja → hiệu quả kích hoạt",
+      "kind": "seen",
+      "quote": "Kích hoạt tùy ý 1 cái liên kết tổ hợp; Tăng hàng trước 2520 máu; Kích hoạt tùy ý 2 cái liên kết tổ hợp; Tăng hàng giữa 1170 lực công; Kích hoạt tùy ý 3 cái liên kết tổ hợp; Tăng hàng sau 2140 tốc độ; Kích hoạt tùy ý 4 cái liên kết tổ hợp; Tăng toàn quân 1090 lực công; Kích hoạt tùy ý 5 cái liên kết tổ hợp; Tăng toàn quân 1680 vật/huyền phòng",
+      "finding": "Hiệu quả siêu cấp tăng theo số tổ hợp kích hoạt từ 1 đến 5, gồm máu hàng trước, lực công hàng giữa, tốc độ hàng sau và chỉ số toàn quân."
+    },
+    {
+      "feature": "F019",
+      "at": "2026-12-30T21:19:19+07:00",
+      "path": "Tính Năng → Ninja Liên Kết → Đội 7 → Xem",
+      "kind": "seen",
+      "quote": "Ràng buộc Ninja; Thành viên; Sasuke; Naruto; Sakura; Trạng thái; Đã chiêu mộ; Nguồn gốc; Nạp Đầu; Chiêu mộ Hội Quán; Quán Rượu; Tình bạn 100; Tặng quà; Tặng lam hồn; Tặng tử hồn; Tặng kim hồn; Tặng hồn đỏ",
+      "finding": "Chi tiết tổ hợp liệt kê thành viên, trạng thái đã chiêu mộ, nguồn gốc từng thành viên và cấp Tình bạn; tăng tình bạn bằng tặng quà hoặc hồn các màu."
+    },
+    {
+      "feature": "F020",
+      "at": "2026-12-30T21:19:51+07:00",
+      "path": "Tính Năng → Quán Trọ Ninja",
+      "kind": "seen",
+      "quote": "Quán trọ Ninja; Nhẫn đội; Toàn bộ; Hàng đầu; Hàng giữa; Hàng cuối; Rời đội; Về đội; Giải cố",
+      "finding": "Quán Trọ quản lý nhẫn đội theo lọc Toàn bộ, Hàng đầu, Hàng giữa, Hàng cuối; tướng trong đội có nút Rời đội, tướng ngoài đội có Về đội và Giải cố."
+    },
+    {
+      "feature": "F052",
+      "at": "2026-12-30T21:21:05+07:00",
+      "path": "Hội Quán → Neji",
+      "kind": "seen",
+      "quote": "Hội quán; Đánh giá B; Hàng giữa; Thiên phú Bạch nhãn; Kĩ năng Bát quái 64 quyền; Tấn công hàng đầu, hệ số tăng 170%, giảm đối phương 15% chống đỡ trong 3 [không đọc rõ]; Chiêu mộ; Đuổi danh nhẫn không được trả lại các nguyên liệu dùng chiêu mộ",
+      "finding": "Trang Hội Quán hiện đánh giá, hàng, thiên phú, kĩ năng và nút Chiêu mộ; đuổi danh nhẫn không trả lại nguyên liệu chiêu mộ. Số nguyên liệu hiện có cá nhân không chép vào quote."
+    },
+    {
+      "feature": "F052",
+      "at": "2026-12-30T21:21:25+07:00",
+      "path": "Hội Quán → trợ giúp",
+      "kind": "seen",
+      "quote": "Hội quán Danh Nhẫn; 1.Mở khi người chơi đạt cấp 20.; 2.Có thể chiêu mộ nhẫn giả mạnh.; 3.Chiêu mộ thẳng thằng bậc cần lượng nguyên liệu và Nhẫn Hồn. nguyên liệu chủ yếu đến từ Tầm Bảo. Võ Hồn đến Quán Rượu mới rượu.; 4.Nhiệm vụ ngay có giấy chứng nhận Hokage, là nguyên liệu thông dụng của Hội Quán,1 giấy chứng nhận có thể đổi bất cứ 1 nguyên liệu nào để chiêu mộ.; 6. Giải tán danh Nhẫn (dù chiêu mộ có tiến bậc hay không), đều không trả lại nguyên liệu chiêu mộ hay tiến bậc.",
+      "finding": "Hội Quán mở cấp 20; chiêu mộ cần nguyên liệu và Nhẫn Hồn, giấy chứng nhận Hokage đổi được bất cứ một nguyên liệu chiêu mộ; giải tán không trả nguyên liệu chiêu mộ hay tiến bậc."
+    }
+  ],
+  "remaining": [
+    "Kiểm kê tab/trang: Ninja Liên Kết tab Đội ninja và chi tiết Đội 7; Quán Trọ Ninja lọc Toàn bộ/Hàng đầu/Hàng giữa/Hàng cuối; Hội Quán trang Neji và trợ giúp.",
+    "Môi trường quan sát: Basilisk + Flash NPAPI 32.0.0.371, dấu tiếng Việt rõ; chỉ mở bảng, tab, trợ giúp và Xem, không chiêu mộ, giải cố, rời/về đội hay tặng quà.",
+    "Còn thiếu: tướng dự bị ngoài đội hình có kích liên kết hay không chưa có chữ trực tiếp; xác suất hoặc bảo đảm chiêu mộ Hội Quán không hiển thị vì chiêu mộ bằng nguyên liệu cố định; mục 5 trợ giúp Hội Quán bị che một phần nên không trích."
+  ]
+}
