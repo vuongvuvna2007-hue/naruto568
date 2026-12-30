@@ -1,0 +1,233 @@
+[
+  {
+    "id": "web-official-20261230-001",
+    "topic": "Bảo trì 29/12/2026",
+    "claim": "Bảo trì toàn bộ máy chủ dự kiến 15h30–16h00 ngày 29/12/2026, nội dung ghi chung là nâng cấp hệ thống; bài không nêu thay đổi luật/tướng.",
+    "quote": "Nội dung bảo trì: nâng cấp hệ thống.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/thong-bao-bao-tri-may-chu-6b335d760f0cd-3485.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-29",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-29",
+    "conflicts": [],
+    "client_check_question": "Sau bảo trì, client có thông báo bản vá hoặc thay đổi mô tả kỹ năng/tính năng nào không?"
+  },
+  {
+    "id": "web-official-20261230-002",
+    "topic": "Bảo trì 08/12/2026",
+    "claim": "Bảo trì toàn bộ máy chủ dự kiến 14h00–18h00 ngày 08/12/2026 và chỉ ghi nâng cấp hệ thống.",
+    "quote": "Phạm vi bảo trì: toàn bộ máy chủ.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/thong-bao-bao-tri-may-chu-6b1779aa43eeb-3469.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-08",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-08",
+    "conflicts": [],
+    "client_check_question": "Có ghi chú cập nhật trong client gắn với mốc 08/12/2026 không?"
+  },
+  {
+    "id": "web-official-20261230-003",
+    "topic": "Kênh chính thức",
+    "claim": "Nhà phát hành tuyên bố chỉ có 3 kênh thông tin chính thức và không xác nhận thông tin/giao dịch ngoài các kênh đó.",
+    "quote": "Hiện tại, \"Naruto\" chỉ có 03 kênh thông tin chính thức",
+    "source_url": "https://naruto.568play.vn/tin-tuc/thong-bao-nang-cao-canh-giac-nhan-gia-3481.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-22",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": null,
+    "conflicts": [],
+    "client_check_question": "Client có hiển thị danh sách kênh chính thức giống bài viết không?"
+  },
+  {
+    "id": "web-official-20261230-004",
+    "topic": "Đợt hoạt động 27–31/12/2026",
+    "claim": "Đợt 27–31/12 gồm Vòng Quay Vàng, Mèo Trả Lễ, VIP nửa giá, Ngũ Ảnh, Đập Trứng, Gia Tộc, Cây Rung Tiền, Giảm Giá Tranh Mua, Hồng Lợi, Hoan Lạc Tầm Bảo, Bách Biến Ma Hộp, Thập Vĩ Cự Hiến, Lễ Bao VIP và Nhật Tiến Đấu Kim.",
+    "quote": "Thời gian hoạt động: 00:01 27/12/2026 - 23:59 31/12/2026",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-26",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-27",
+    "conflicts": [],
+    "client_check_question": "Các biểu tượng sự kiện trong client có khớp toàn bộ danh sách và hạn 31/12 không?"
+  },
+  {
+    "id": "web-official-20261230-005",
+    "topic": "Nạp Thẻ Trả Lễ kéo dài",
+    "claim": "Riêng Nạp Thẻ Trả Lễ trong bài 3483 chạy 27/12/2026–25/01/2027; nạp nhận thêm 50% Vàng, phần thêm không tính điểm VIP.",
+    "quote": "Giá trị nạp nhận thêm Vàng không tính vào điểm tích lũy Vàng của hệ thống VIP",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-26",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-27",
+    "conflicts": [
+      "Bài 3479 ghi cùng cơ chế nhưng chỉ trong 22–26/12/2026; đây là hai đợt nối tiếp, không tự suy là gia hạn cùng một đợt."
+    ],
+    "client_check_question": "Client hiển thị một đợt liên tục đến 25/01/2027 hay tách đợt 22–26/12 và 27/12–25/01?"
+  },
+  {
+    "id": "web-official-20261230-006",
+    "topic": "Vòng Quay Vàng",
+    "claim": "Bài 3483 ghi nạp đủ 500 Vàng nhận 1 lượt Vòng Quay Vàng, tối đa 20 lượt/ngày; mỗi ngày có 1 lượt miễn phí Vòng Quay Lễ Kim và tiêu đủ 1000 Vàng/Lễ Kim nhận thêm 1 lượt Lễ Kim, tối đa 20/ngày.",
+    "quote": "nạp đủ 500 Vàng nhận 1 lần cơ hội quay Vòng quay Vàng",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-26",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-27",
+    "conflicts": [
+      "Bài 3473 cho đợt 17–21/12 gọi lượt nạp là Vòng Quay Đặc Biệt với trần 5000 lần/ngày và lượt miễn phí là Vòng Quay Vật Phẩm; chưa rõ đổi tên/trần theo đợt hay các vòng quay khác nhau."
+    ],
+    "client_check_question": "Tên tab và trần lượt thực tế của từng vòng quay trong client là gì?"
+  },
+  {
+    "id": "web-official-20261230-007",
+    "topic": "Đập Trứng",
+    "claim": "Đợt 17–21/12 và 27–31/12 cùng ghi 1 búa miễn phí/ngày, búa thêm 300 Vàng, 9 trứng, làm mới trả phí 200 Vàng và đập toàn bộ 2400 Vàng.",
+    "quote": "1 búa = 300 Vàng",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-26",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-27",
+    "conflicts": [],
+    "client_check_question": "Kẹo và Huy Chương còn tồn sau khi đợt kết thúc hay bị xóa?"
+  },
+  {
+    "id": "web-official-20261230-008",
+    "topic": "Gia Tộc",
+    "claim": "Gia Tộc ghi mảnh Akatsuki Itachi: đủ 100 mảnh đổi thành Ninja Akatsuki Itachi; Liên SV thu thập Huyết Kế đạt 20 và người chơi đã nạp/nhận một mốc thì nhận lễ bao Tộc Otsutsuki.",
+    "quote": "đủ 100 mảnh có thể đổi thành Ninja Akatsuki Itachi",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-26",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-27",
+    "conflicts": [],
+    "client_check_question": "Mảnh Akatsuki Itachi và điểm Chakra có bị xóa khi hết đợt không?"
+  },
+  {
+    "id": "web-official-20261230-009",
+    "topic": "Chào Đón Noel — Trứng Vàng Thần Bí",
+    "claim": "Hoạt động Noel 22–26/12 có Trứng Vàng Thần Bí; nạp đạt mốc mở quyền mua quỹ, quỹ Noel trả lễ 900% giá trị Vàng mua và 4 loại quỹ chỉ mua được 1 loại.",
+    "quote": "4 loại Quỹ chỉ có thể mua được 1 loại",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-22-12-2026-3479.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-21",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-22",
+    "conflicts": [],
+    "client_check_question": "Quỹ Noel trả theo lịch nào và phần chưa nhận sau 26/12 xử lý ra sao?"
+  },
+  {
+    "id": "web-official-20261230-010",
+    "topic": "Mì Ramen Ichiraku",
+    "claim": "Đợt 22–31/12 có 3 loại mì tương ứng mảnh trang bị, mảnh trang sức và mảnh Ninja; shop đổi có Ryo, trang sức trống và trang bị trống.",
+    "quote": "Shop đổi: các vật phẩm hiếm như Ryo, Trang sức trống, Trang bị trống",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-22-12-2026-3479.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-21",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-22",
+    "conflicts": [],
+    "client_check_question": "Mì và vật phẩm đổi còn tồn sau 31/12 không?"
+  },
+  {
+    "id": "web-official-20261230-011",
+    "topic": "Cổ Vực Tầm Bảo",
+    "claim": "Cổ Vực Tầm Bảo chạy 22/12/2026–10/01/2027; mỗi ngày đăng nhập nhận 1 cơ hội Ký Tên không tích lũy, nạp một lần từ 2000 Vàng kích hoạt Rương Cổ Vực trả lễ 20 lần qua thư.",
+    "quote": "Cơ hội Ký Tên mỗi ngày 0h làm mới, không tích lũy.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-22-12-2026-3479.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-21",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-22",
+    "conflicts": [],
+    "client_check_question": "Các thư trả lễ còn lại có tiếp tục gửi sau khi hoạt động kết thúc 10/01 không?"
+  },
+  {
+    "id": "web-official-20261230-012",
+    "topic": "Chợ Thần Bí (5 Shop)",
+    "claim": "Chợ Thần Bí đợt 22–26/12 có 5 shop Ninja/Pet/trang bị/trang sức/đạo cụ; làm mới toàn bộ tốn 100 Vàng hoặc miễn phí mỗi 6 giờ, làm mới shop chỉ định 50 Vàng, 100 Vàng tiêu bằng 1 tích điểm, không dùng Lễ Kim và Ninja đã có không mua lại được.",
+    "quote": "Trong Chợ Thần Bí có 5 loại shop",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-22-12-2026-3479.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-21",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-22",
+    "conflicts": [],
+    "client_check_question": "Tích điểm Chợ Thần Bí có bị xóa khi hết đợt không?"
+  },
+  {
+    "id": "web-official-20261230-013",
+    "topic": "Diệt Quỷ",
+    "claim": "Diệt Quỷ chạy 17–26/12; Đậu thiếu có thể bù bằng Vàng theo 1 Đậu = 10 Vàng, Cơm chưa tiêu mất khi hết sự kiện, nhưng tiêu Cơm ở shop không làm giảm số Cơm cao nhất dùng xếp hạng.",
+    "quote": "dùng Cơm để đổi đạo cụ không ảnh hưởng ghi nhận số Cơm cao nhất",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-17-12-2026-3473.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-16",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-17",
+    "conflicts": [],
+    "client_check_question": "Đậu chưa dùng có mất cùng Cơm khi sự kiện kết thúc không?"
+  },
+  {
+    "id": "web-official-20261230-014",
+    "topic": "Đặc Giá Mỗi Ngày",
+    "claim": "Đặc Giá Mỗi Ngày trong bài 3473 chạy 17/12/2026–06/01/2027; thưởng miễn phí toàn máy chủ có hạn lượng, làm mới lúc 0h và số lần nhận cá nhân tích lũy để nhận lễ bao thêm.",
+    "quote": "Mỗi ngày 0h làm mới thưởng miễn phí và yêu cầu nạp.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-17-12-2026-3473.html",
+    "source_type": "official_web_text",
+    "published_at": "2026-12-16",
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2026-12-17",
+    "conflicts": [],
+    "client_check_question": "Lễ bao thêm theo số lần tham dự có hạn nhận riêng sau 06/01 không?"
+  },
+  {
+    "id": "web-official-20261230-015",
+    "topic": "Cấm Thuật — cấu trúc",
+    "claim": "Bài update tháng 1/2016 ghi tổng cộng 5 loại Cấm Thuật, tăng tương ứng Sinh mệnh, Tốc Độ, Vật/Huyễn Công, Vật phòng, Huyễn phòng; nguyên liệu nhận qua khiêu chiến Cấm Địa rồi hợp thành.",
+    "quote": "Tổng cộng có 5 loại Cấm Thuật có thể tu luyện",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-sieu-update-thang-1-845.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Chưa đối chiếu với bản vá Cấm Thuật giai đoạn 07/2022–01/2025 vì lượt quét bị HTTP 429 trước khi đọc toàn văn bài thuộc giai đoạn đó."
+    ],
+    "client_check_question": "Client hiện còn đúng 5 loại và 5 thuộc tính này không?"
+  },
+  {
+    "id": "web-official-20261230-016",
+    "topic": "Cấm Thuật — truyền thừa",
+    "claim": "Bài update tháng 1/2016 ghi Cấm Thuật có thể truyền thừa; sau truyền thừa toàn bộ Cấm Thuật của người truyền biến mất, người nhận nhận một bộ phận thuộc tính của người truyền.",
+    "quote": "toàn bộ Cấm Thuật của người truyền thừa biến mất",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-sieu-update-thang-1-845.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Tỷ lệ/phần thuộc tính được giữ không ghi trong đoạn chữ đã đọc; không suy số."
+    ],
+    "client_check_question": "Client ghi tỷ lệ giữ thuộc tính khi truyền thừa Cấm Thuật là bao nhiêu, theo từng bậc hay toàn bộ?"
+  },
+  {
+    "id": "web-official-20261230-017",
+    "topic": "Bát Môn Độn Giáp",
+    "claim": "Bài update tháng 1/2016 ghi nhân vật đạt cấp 90 mở Bát Môn; thu thập tinh khí để kích hoạt điểm thiên phú, mỗi ngày điều giáo Rock Lee 20 lần và có thể mua thêm theo cấp VIP.",
+    "quote": "Lv nhân vật đạt cấp 90 mở tính năng này.",
+    "source_url": "https://naruto.568play.vn/su-kien/noi-dung-sieu-update-thang-1-845.html",
+    "source_type": "official_web_text",
+    "published_at": null,
+    "accessed_at": "2026-12-30T16:43:00+07:00",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Chưa đối chiếu điều kiện cấp/lượt với client và bản vá sau 2016."
+    ],
+    "client_check_question": "Client hiện ghi cấp mở Bát Môn và lượt điều giáo miễn phí mỗi ngày là bao nhiêu?"
+  }
+]
