@@ -1,0 +1,162 @@
+[
+  {
+    "id": "web-official-batch4-20261230-001",
+    "topic": "Bài 843 — thời gian cập nhật tháng 1/2016",
+    "claim": "Bài 843 đăng 12-01-2016 ghi thời gian cập nhật 15h ngày 13/01/2016, mở tính năng Cấm Thuật và mục Bát Môn Độn Giáp.",
+    "quote": "Ngày đăng: 12-01-2016 [...] I. Thời gian cập nhật: 15h ngày 13/01/2016 [...] Mở tính năng Cấm Thuật: [...] Bát Môn Độn Giáp:",
+    "source_url": "https://naruto.568play.vn/tin-tuc/he-lo-sieu-update-thang-1-bat-mon-don-giap-843.html",
+    "source_type": "official_web_text",
+    "published_at": "2016-01-12",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Cùng đợt cập nhật với bài 845 đã có claim ở PR #3 (web-official-20261230-015..017); claim này chỉ chốt mốc/bài hé lộ, không lặp chi tiết đã có."
+    ],
+    "client_check_question": "Client còn dấu vết/hướng dẫn của đợt mở Cấm Thuật và Bát Môn Độn Giáp tháng 1/2016 không?"
+  },
+  {
+    "id": "web-official-batch4-20261230-002",
+    "topic": "Bài 843 — Cấm Thuật tu luyện và hiệu quả bậc",
+    "claim": "Bài 843 ghi sau khi hợp thành Cấm Thuật có thể ở giao diện tu luyện Cấm Thuật chỉ định Ninja sử dụng; sau khi 1 loại Cấm Thuật một bậc toàn bộ học tối đa, nhận hiệu giả tăng thêm (giữ nguyên chữ gốc).",
+    "quote": "3. Sau khi hợp thành Cấm Thuật có thể ở giao diện tu luyện Cấm Thuật chỉ định Ninja sử dụng. [...] 5. Sau khi 1 loại Cấm Thuật một bậc toàn bộ học tối đa, nhận hiệu giả tăng thêm.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/he-lo-sieu-update-thang-1-bat-mon-don-giap-843.html",
+    "source_type": "official_web_text",
+    "published_at": "2016-01-12",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Chữ 'hiệu giả' giữ nguyên văn, không tự sửa thành 'hiệu quả'; mức tăng thêm không ghi số trong đoạn chữ đã đọc."
+    ],
+    "client_check_question": "Client ghi hiệu quả tăng thêm khi học tối đa một bậc Cấm Thuật là bao nhiêu?"
+  },
+  {
+    "id": "web-official-batch4-20261230-003",
+    "topic": "Bài 843 — Bát Môn Độn Giáp thiên phú một cửa",
+    "claim": "Bài 843 ghi thu thập tinh khí có thể kích hoạt điểm thiên phú tương ứng và sau khi toàn bộ thiên phú 1 cửa tu luyện tối đa, nhân vật sẽ nhận thiên phú mới.",
+    "quote": "2. Thu thập tinh khí, có thể kích hoạt điểm thiên phú tương ứng. 3. Sau khi toàn bộ thiên phú 1 cửa tu luyện tối đa, nhân vật sẽ nhận thiên phú mới.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/he-lo-sieu-update-thang-1-bat-mon-don-giap-843.html",
+    "source_type": "official_web_text",
+    "published_at": "2016-01-12",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Điều kiện cấp 90 và lượt điều giáo 20 lần/ngày đã có ở claim PR #3 cho bài 845, không lặp lại ở đây."
+    ],
+    "client_check_question": "Client có hiển thị thiên phú mới sau khi tu luyện tối đa toàn bộ thiên phú một cửa không?"
+  },
+  {
+    "id": "web-official-batch4-20261230-004",
+    "topic": "Bài 843 — điều giáo nhận thưởng hoặc gấp đôi",
+    "claim": "Bài 843 ghi sau khi dùng 1 loại điều giáo, có thể trực tiếp thu nhận thưởng hoặc tiến hành gấp đôi thưởng.",
+    "quote": "5. Sau khi dùng 1 loại điều giáo, có thể trực tiếp thu nhận thưởng hoặc tiến hành gấp đôi thưởng.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/he-lo-sieu-update-thang-1-bat-mon-don-giap-843.html",
+    "source_type": "official_web_text",
+    "published_at": "2016-01-12",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2016-01-13",
+    "conflicts": [
+      "Chi phí/điều kiện gấp đôi thưởng không ghi trong đoạn chữ đã đọc; không suy số."
+    ],
+    "client_check_question": "Client ghi chi phí và giới hạn gấp đôi thưởng điều giáo là gì?"
+  },
+  {
+    "id": "web-official-batch4-20261230-005",
+    "topic": "Bài 1565 — bảo trì update 04/10/2018 và Event Server Mới",
+    "claim": "Bài 1565 đăng 01-10-2018 ghi bảo trì update dự kiến từ 10h đến 12h ngày 04.10.2018; Event Server Mới điều chỉnh phần thưởng Quà Nạp Đầu, Tích Lũy Nạp Thẻ, Rương VIP, Hạng Cấp và Hạng Chiến Lực.",
+    "quote": "Ngày đăng: 01-10-2018 [...] Từ 10h đến 12h ngày 04 . 10.2018 [...] Event Server Mới - Điều chỉnh phần thưởng phù hợp [...] a. Quà Nạp Đầu: [...] b. Tích Lũy Nạp Thẻ: [...] c. Rương VIP: [...] d. Hạng Cấp: [...] e. Hạng Chiến Lực:",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-update-phien-ban-dac-biet-thang-10-2018-1565.html",
+    "source_type": "official_web_text",
+    "published_at": "2018-10-01",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2018-10-04",
+    "conflicts": [
+      "Bảng phần thưởng chi tiết của 5 hạng mục nằm trong ảnh đính kèm bài, chưa phiên âm trong batch này (xem Remaining); không rút số từ ảnh."
+    ],
+    "client_check_question": "Client/hướng dẫn hiện tại còn ghi các mốc Quà Nạp Đầu, Rương VIP, Hạng Cấp, Hạng Chiến Lực của server mới không?"
+  },
+  {
+    "id": "web-official-batch4-20261230-006",
+    "topic": "Bài 1565 — Shop Sau Cùng thêm trang bị/trang sức/tướng",
+    "claim": "Bài 1565 ghi Khiêu Chiến Sau Cùng thêm ở Shop Sau Cùng bộ trang bị Phá Tiên, bộ trang sức Sương Hỏa và bộ Tướng Final Sasuke, Tsunade-Mei, Hokage VII.",
+    "quote": "Khiêu Chiến Sau Cùng - Thêm tướng, trang bị, trang sức ở Shop Sau Cùng [...] Cập nhật bộ trang bị Phá Tiên trong Shop Sau Cùng: [...] Cập nhật bộ trang sức Sương Hỏa trong Shop Sau Cùng: [...] Cập nhật bộ Tướng Final Sasuke, Tsunade-Mei, Hokage VII trong Shop Sau Cùng:",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-update-phien-ban-dac-biet-thang-10-2018-1565.html",
+    "source_type": "official_web_text",
+    "published_at": "2018-10-01",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2018-10-04",
+    "conflicts": [
+      "Chỉ số/giá đổi của các bộ này nằm trong ảnh đính kèm, chưa phiên âm; không suy số."
+    ],
+    "client_check_question": "Client còn Shop Sau Cùng với các bộ Phá Tiên, Sương Hỏa và ba tướng nêu trên không, giá đổi là bao nhiêu?"
+  },
+  {
+    "id": "web-official-batch4-20261230-007",
+    "topic": "Bài 1565 — Shop Huy Chương và Shop Tiến Hóa",
+    "claim": "Bài 1565 ghi Đỉnh Phong Tranh Bá Chiến thêm ở Shop Huy Chương bộ trang bị Tiên Nhân và Băng Sương; Thông Linh Thú thêm Tứ Linh Thú Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ ở Shop Tiến Hóa.",
+    "quote": "Đỉnh Phong Tranh Bá Chiến - Thêm trang bị ở Shop Huy Chương [...] Cập nhật bộ trang bị Tiên Nhân trong Shop Huy Chương: [...] Cập nhật bộ trang bị Băng Sương trong Shop Huy Chương: [...] Thông Linh Thú - Thêm Tứ Linh Thú ở Shop Tiến Hóa [...] Cập nhật Thông Linh Thú Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ trong Shop Tiến Hóa:",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-update-phien-ban-dac-biet-thang-10-2018-1565.html",
+    "source_type": "official_web_text",
+    "published_at": "2018-10-01",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2018-10-04",
+    "conflicts": [
+      "Chỉ số/giá đổi nằm trong ảnh đính kèm, chưa phiên âm; không suy số."
+    ],
+    "client_check_question": "Client còn hai bộ trang bị ở Shop Huy Chương và Tứ Linh Thú ở Shop Tiến Hóa không?"
+  },
+  {
+    "id": "web-official-batch4-20261230-008",
+    "topic": "Bài 1565 — Nhiệm Vụ Hằng Ngày và Ngọc Tứ Linh 15 sao",
+    "claim": "Bài 1565 có mục Nhiệm Vụ Hằng Ngày - Điều chỉnh phần thưởng và ghi Ngọc Tứ Linh nâng cấp giới hạn tăng sao lên 15 sao, chi tiết thuộc tính từng loại ngọc từ 11-15 sao ở phần tiếp theo của bài.",
+    "quote": "Nhiệm Vụ Hằng Ngày - Điều chỉnh phần thưởng [...] Ngọc Tứ Linh 15 sao [...] Ngọc Tứ Linh nâng cấp giới hạn tăng sao lên 15 sao. Chi tiết thuộc tính từng loại ngọc từ 11-15 sao như sau:",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-update-phien-ban-dac-biet-thang-10-2018-1565.html",
+    "source_type": "official_web_text",
+    "published_at": "2018-10-01",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2018-10-04",
+    "conflicts": [
+      "Chi tiết phần thưởng Nhiệm Vụ Hằng Ngày và bảng thuộc tính ngọc 11-15 sao nằm trong ảnh đính kèm, chưa phiên âm trong batch này."
+    ],
+    "client_check_question": "Client ghi giới hạn tăng sao Ngọc Tứ Linh và thuộc tính 11-15 sao ra sao?"
+  },
+  {
+    "id": "web-official-batch4-20261230-009",
+    "topic": "Bài 1565 — Cổ Thần Chi Lộ giảm yêu cầu Lv 39",
+    "claim": "Bài 1565 ghi Cổ Thần Chi Lộ điều chỉnh thành tựu Trận Đạo Quán: giảm yêu cầu thành tựu Đại Doanh của Tổ Chức xuống còn Lv 39.",
+    "quote": "Cổ Thần Chi Lộ - Điều Chỉnh thành tựu Trận Đạo Quán [...] Giảm yêu cầu thành tựu Đại Doanh của Tổ Chức xuống còn Lv 39.",
+    "source_url": "https://naruto.568play.vn/tin-tuc/noi-dung-update-phien-ban-dac-biet-thang-10-2018-1565.html",
+    "source_type": "official_web_text",
+    "published_at": "2018-10-01",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2018-10-04",
+    "conflicts": [
+      "Mức yêu cầu trước khi giảm không ghi trong đoạn chữ đã đọc."
+    ],
+    "client_check_question": "Client ghi yêu cầu thành tựu Đại Doanh của Tổ Chức hiện là Lv bao nhiêu?"
+  },
+  {
+    "id": "web-official-batch4-20261230-010",
+    "topic": "Bài 2829 — bảo trì 'nâng cấp hệ thống' 07/2023",
+    "claim": "Bài 2829 đăng 17-07-2023 ghi bảo trì dự kiến 10h đến 12h00 ngày 18.07.2023, nội dung bảo trì là nâng cấp hệ thống, phạm vi toàn bộ máy chủ, không nêu chi tiết bản vá/hệ thống cụ thể trong thân bài chữ đã đọc.",
+    "quote": "Ngày đăng: 17-07-2023 [...] Thời gian bảo trì dự kiến từ: 10h đến 12h00 ngày 18.07.2023 [...] Nội dung bảo trì: nâng cấp hệ thống. Phạm vi bảo trì: toàn bộ máy chủ.",
+    "source_url": "https://naruto.568play.vn/su-kien/bao-tri-may-chu-64b4af1da7871-2829.html",
+    "source_type": "official_web_text",
+    "published_at": "2023-07-17",
+    "accessed_at": "2026-12-30T19:20:00+07:00",
+    "accessed_at_note": "accessed_at là dấu thời gian theo lô của lượt quét batch4 đợt D006 ngày 30/12/2026 (giãn khoảng 2,5s/request tới naruto.568play.vn, không gặp HTTP 429), không phải giờ đọc từng bài.",
+    "effective_date": "2023-07-18",
+    "conflicts": [
+      "Hai bài bảo trì còn lại trong khoảng quét /su-kien (2833 đăng 24-07-2023 và 2923 đăng 31-01-2024) ghi 'Bảo trì đột xuất', cũng không nêu chi tiết hệ thống; xem inventory trong tệp .md."
+    ],
+    "client_check_question": "Không áp dụng đối chiếu client cho bảo trì quá khứ; chỉ dùng làm bằng chứng không có chi tiết bản vá trong bài."
+  }
+]
