@@ -1,0 +1,6 @@
+{
+  "run": "M04-20261230-171747",
+  "decision": "accepted",
+  "accepted_rows": [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+  "note": "Chốt trọn M04 (F067, F073, F085; Basilisk/Flash rõ dấu). Duyệt 23/25 dòng: F073 đủ 2 kỳ + Chi tiết giá 1000V/sàn 800V + gửi thư 00:30 + giữ nguyên lỗi chữ 03/02; F067 đủ 2 tab + tooltip thẻ 1000V; F085 đủ Chi tiết 1-4 + lịch 1/1-1/5 (trả lễ online không bù). Loại dòng 4 (số lượng icon 10/20/30/40/50 không có trong quote) và dòng 25 (blocked Chi tiết thưởng F085). Nhắc khóa độc quyền client: không chạy song song 2 phiên như 17:14-17:24."
+}

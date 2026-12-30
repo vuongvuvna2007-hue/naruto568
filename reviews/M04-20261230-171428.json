@@ -1,0 +1,6 @@
+{
+  "run": "M04-20261230-171428",
+  "decision": "again",
+  "accepted_rows": [1, 2, 4, 5, 6, 7, 8, 10],
+  "note": "Lưu lịch sử (lưu ý trùng phiên client lúc 17:14-17:24 với M04-20261230-171747). Duyệt dòng 1,2,4,5,6,7,8,10. Chưa duyệt dòng 3 (số lượng 3 và 1 không nằm trong quote), dòng 9 và 11 (blocked). Phần thiếu đã được bổ sung và chốt ở PR #11 (M04-20261230-171747)."
+}
