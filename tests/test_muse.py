@@ -30,7 +30,7 @@ class TestMuse(unittest.TestCase):
             muse.validate(sample, self.run_id, self.tasks)
 
     def test_scope_time_privacy(self):
-        for key, value in [("feature", "F001"), ("at", "2026-12-30T15:16:00+07:00"),
+        for key, value in [("feature", "F001"), ("at", "2026-12-30T15:46:00+07:00"),
                            ("at", "2026-12-30T15:02:00Z"), ("quote", "x/9999"),
                            ("quote", ""), ("finding", "test@example.invalid"),
                            ("finding", "số dư: 123"), ("path", "a\u202eb"), ("unknown", "x")]:
@@ -40,7 +40,7 @@ class TestMuse(unittest.TestCase):
 
     def test_boundary(self):
         for key, value in [("remaining", []), ("read_only", False), ("privacy_checked", 1),
-                           ("observations", []), ("observations", [self.row] * 13)]:
+                           ("observations", []), ("observations", [self.row] * 41)]:
             with patch.dict(self.data, {key: value}), self.assertRaises(ValueError):
                 muse.validate(self.data, self.run_id, self.tasks)
         with self.assertRaises(ValueError):

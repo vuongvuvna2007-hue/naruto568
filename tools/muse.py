@@ -64,8 +64,8 @@ def validate(obj, run, tasks):
     start = datetime.strptime(run[4:], "%Y%m%d-%H%M%S").replace(tzinfo=TZ)
     require(obj["read_only"] is True and obj["privacy_checked"] is True, "Chưa xác nhận an toàn")
     rows, left = obj["observations"], obj["remaining"]
-    require(type(rows) is list and 1 <= len(rows) <= 12, "Cần 1–12 quan sát")
-    require(type(left) is list and len(left) <= 20, "Danh sách còn thiếu không hợp lệ")
+    require(type(rows) is list and 1 <= len(rows) <= 40, "Cần 1–40 quan sát")
+    require(type(left) is list and len(left) <= 40, "Danh sách còn thiếu không hợp lệ")
     for item in left:
         clean(item)
     seen = set()
@@ -76,7 +76,7 @@ def validate(obj, run, tasks):
         clean(row["finding"])
         require(re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\+07:00", row["at"]),
                 "Sai định dạng giờ Việt Nam")
-        require(start <= datetime.fromisoformat(row["at"]) <= start + timedelta(minutes=15),
+        require(start <= datetime.fromisoformat(row["at"]) <= start + timedelta(minutes=45),
                 "Thời điểm ngoài phiên")
         if row["kind"] == "seen":
             clean(row["quote"])
