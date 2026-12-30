@@ -1,0 +1,97 @@
+{
+  "dispatch_id": "D002-20261230-1700",
+  "extracted_at": "2026-12-30",
+  "scope_note": "Metadata bổ sung cho research-inbox/images-2085-tlt.json (60 bản ghi) và research-inbox/images-2091-equip.json (111 bản ghi) đã merge ở PR #6; kèm bảng quà trong ảnh bài 3483 và 3313 nếu tải được. Không chạm client game, không commit ảnh.",
+  "articles_metadata": [
+    {
+      "article_id": 2085,
+      "title": "Tổng Hợp Thông Linh Thú",
+      "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+      "published_date_displayed": "30-08-2020",
+      "published_date_quote": "Ngày đăng: 30-08-2020",
+      "source_type": "official_web_text",
+      "extracted_at": "2026-12-30",
+      "data_file": "research-inbox/images-2085-tlt.json",
+      "record_count": 60,
+      "name_source": "Trường name trong images-2085-tlt.json lấy từ nhãn mục bài viết (dạng '<số>. <tên>' đứng ngay trước mỗi ảnh trong bài), không phải chép từ chữ tên trong ảnh; trường fields.tên_trong_ảnh mới là chữ tên đọc trong ảnh (official_web_image). Đối chiếu lại ngày 2026-12-30: cả 60/60 name khớp nhãn bài viết tương ứng với image_url.",
+      "name_source_type": "official_web_text",
+      "image_fields_source_type": "official_web_image"
+    },
+    {
+      "article_id": 2091,
+      "title": "Tổng Hợp Trang Bị Và Trang Sức",
+      "article_url": "https://naruto.568play.vn/su-kien/tong-hop-trang-bi-va-trang-suc-2091.html",
+      "published_date_displayed": "31-08-2020",
+      "published_date_quote": "Ngày đăng: 31-08-2020",
+      "source_type": "official_web_text",
+      "extracted_at": "2026-12-30",
+      "data_file": "research-inbox/images-2091-equip.json",
+      "record_count": 111,
+      "name_source": "Trường name trong images-2091-equip.json lấy từ nhãn mục bài viết (dạng '<số>. <tên>' đứng ngay trước mỗi ảnh trong bài, gồm hai nhóm Trang Bị và Trang Sức), không phải chép từ tên món trong bảng ảnh; tên món trong bảng nằm ở fields.bảng[].Tên (official_web_image) và có chỗ khác nhãn bài (ví dụ index 7, 48 đã ghi trong images-summary-20261230.md). Đối chiếu lại ngày 2026-12-30: cả 111/111 name khớp nhãn bài viết tương ứng với image_url.",
+      "name_source_type": "official_web_text",
+      "image_fields_source_type": "official_web_image"
+    }
+  ],
+  "recheck_2085_cut_name_notes": [
+    {
+      "index": 24,
+      "article_label": 24,
+      "name_from_article_label": "Ngũ Vĩ Kukuo",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/2020/event/4(12).png",
+      "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+      "source_type": "official_web_image",
+      "previous_note": "tên_trong_ảnh: 'Ngũ Vĩ Kukuo [bị cắt]', read_status partial",
+      "recheck_result": "Đọc lại ảnh gốc cục bộ ngày 2026-12-30 (phóng khung tên): chữ tên trong ảnh đọc đủ 'Ngũ Vĩ Kukuo', chữ cuối nằm sát mép phải khung tên nhưng không mất nét. Ghi chú [bị cắt] ở index 24 không còn đúng; đề xuất sửa tên_trong_ảnh thành 'Ngũ Vĩ Kukuo' và bỏ mục unreadable tương ứng (không sửa tệp đã merge trong PR này)."
+    },
+    {
+      "index": 57,
+      "article_label": 56,
+      "name_from_article_label": "Susanoo Tom",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/49.png",
+      "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+      "source_type": "official_web_image",
+      "previous_note": "tên_trong_ảnh: 'Susanoo Tom [bị cắt]', read_status partial",
+      "recheck_result": "Đọc lại ảnh gốc cục bộ ngày 2026-12-30 (phóng khung tên): chữ tên trong ảnh đọc đủ 'Susanoo Tom', chữ 'm' cuối chạm sát mép phải khung tên nhưng còn đủ nét để đọc chắc. Ghi chú [bị cắt] ở index 57 không còn đúng; đề xuất sửa tên_trong_ảnh thành 'Susanoo Tom' và bỏ mục unreadable tương ứng (không sửa tệp đã merge trong PR này)."
+    },
+    {
+      "index": 58,
+      "article_label": 57,
+      "name_from_article_label": "Hurricane Tom",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/B%E1%BB%95_xung_%E1%BA%A3nh/Nu/Nuu/Nuuu/50.png",
+      "article_url": "https://naruto.568play.vn/su-kien/tong-hop-thong-linh-thu-2085.html",
+      "source_type": "official_web_image",
+      "previous_note": "tên_trong_ảnh: 'Hurricane Tom [bị cắt]', read_status partial",
+      "recheck_result": "Đọc lại ảnh gốc cục bộ ngày 2026-12-30 (phóng khung tên): trong ảnh chỉ thấy 'Hurricane To' và một phần chữ 'm' bị cắt ở mép phải khung tên. Ghi chú [bị cắt] ở index 58 đúng và cần giữ; tên đầy đủ 'Hurricane Tom' chỉ lấy từ nhãn bài viết (official_web_text), không suy từ phần chữ còn thấy trong ảnh."
+    }
+  ],
+  "event_tables": [
+    {
+      "article_id": 3483,
+      "file": "research-inbox/event-tables-3483-20261230.json",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-hoat-dong-27-12-2026-3483.html",
+      "published_date_displayed": "26-12-2026",
+      "extracted_at": "2026-12-30",
+      "image_count": 28,
+      "row_count": 197,
+      "source_type": "official_web_image",
+      "http_429": false
+    },
+    {
+      "article_id": 3313,
+      "file": "research-inbox/event-tables-3313-20261230.json",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "published_date_displayed": "14-04-2026",
+      "extracted_at": "2026-12-30",
+      "image_count": 33,
+      "row_count": 231,
+      "source_type": "official_web_image",
+      "http_429": false
+    }
+  ],
+  "remaining": [
+    "Chưa sửa trực tiếp images-2085-tlt.json theo kết quả kiểm lại index 24/57 (tệp đã merge; PR này chỉ ghi đề xuất sửa trong recheck_2085_cut_name_notes, chờ người duyệt quyết).",
+    "Các ô quà chỉ có biểu tượng trong ảnh 3483/3313 chưa có tên vật phẩm bằng chữ; cần đối chiếu client hoặc nguồn chính thức khác mới gán tên được (không suy từ icon).",
+    "Chưa đối chiếu bảng quà 3483/3313 với client (worker này không chạm client)."
+  ],
+  "privacy_note": "Repo công khai: chỉ chứa tên mục công khai, bảng quà/chỉ số trong ảnh chính thức và URL bài/ảnh gốc. Không có nickname, ID/tên server cá nhân, bang hội, số dư, đội hình cá nhân, ảnh client, cookie hay token; tên riêng thấy trong ảnh chính thức đã lược hoặc ghi [không đọc rõ]."
+}

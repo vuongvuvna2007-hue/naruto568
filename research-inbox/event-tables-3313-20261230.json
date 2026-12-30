@@ -1,0 +1,2108 @@
+{
+  "dispatch_id": "D002-20261230-1700",
+  "article_id": 3313,
+  "title": "Nội dung cập nhật và điều chỉnh 10h ngày 14/04/2026",
+  "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+  "published_date_displayed": "14-04-2026",
+  "published_date_note": "Danh mục Tin tức hiển thị bài kèm ngày 14-04-2026 (official_web_text); thân bài ghi bảo trì cập nhật dự kiến 10h00-11h30 ngày 15/04/2026.",
+  "extracted_at": "2026-12-30",
+  "source_type": "official_web_image",
+  "image_count": 33,
+  "row_count": 231,
+  "note": "Chép toàn bộ 33 ảnh trong bài (image_index 0-32 theo thứ tự ảnh trong bài). Ảnh chỉ có biểu tượng quà thì ghi số lượng theo vị trí ô, không suy tên vật phẩm. Chỗ mờ/bị che ghi [không đọc rõ], không tự thêm %. Tên riêng/nickname trong ảnh đã lược/[không đọc rõ]. Tải ảnh giãn 2,5s/request ngày 2026-12-30, không gặp HTTP 429.",
+  "images": [
+    {
+      "image_index": 0,
+      "section": "1. Sổ nhiệm vụ mới S+/SS/SSS",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_13_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "Ảnh chụp giao diện, không phải bảng.",
+        "Tiêu đề: Sổ Nhiệm Vụ",
+        "Tab: Trang bị; Chế tạo; Thăng cấp",
+        "Danh mục bên trái: Sổ NV D; Sổ NV C; Sổ NV B; Sổ NV A; Sổ NV S; Sổ NV S+; Sổ NV SS; Sổ NV SSS",
+        "Sổ NV SSS Lực Tay — Cấp Sổ nhiệm vụ:0",
+        "Sổ NV SSS Nhạy Bén — Cấp Sổ nhiệm vụ:0",
+        "Sổ NV SSS Tinh Thần — Cấp Sổ nhiệm vụ:0",
+        "Sổ NV SSS Thể Lực — Cấp Sổ nhiệm vụ:0",
+        "Khung phải: Sổ NV SSS Lực Tay; Cấp dùng: 110",
+        "Nguyên liệu chế tạo cần: 0/8; 0/5; 0/5 (chỉ thấy số dưới icon, không ghi tên vật phẩm)",
+        "Chế tạo tiêu Bạc: 10000000",
+        "Nút: Chế Tạo"
+      ],
+      "unreadable_parts": [
+        "Chữ bị cắt ở mép trên cùng của ảnh: [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 1,
+      "section": "1. Sổ nhiệm vụ mới",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_14_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên",
+        "Đẳng cấp cần",
+        "Thuộc tính cơ bản",
+        "Miêu tả",
+        "Tăng cấp thuộc tính tăng thêm"
+      ],
+      "rows": [
+        {
+          "Tên": "Sổ NV S+ Lực Tay",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "L.Tay +1250 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ S+ Lực Tay, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Lực tay+10% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm thủ địch 50% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Giảm phe địch thành công kỹ năng khống chế+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, tăng toàn quân ta 150% tỉ lệ tổn thương trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, tăng toàn quân ta 150% tổn thương trong 2 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV S+ Nhạy Bén",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "N.Bén +1250 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ S+ Nhạy Bén, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Nhạy bén+10% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ miễn thương+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm công địch 50% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Tăng phe ta thành công kỹ năng khống chế+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, tăng toàn quân ta 50% tốc độ trong 1 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, giảm toàn quân địch 50% tốc độ trong 1 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV S+ Tinh Thần",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "T.Thần +1250 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ S+ Tinh Thần, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Tinh thần+10% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm công địch 50% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Tăng phe ta thành công kỹ năng khống chế+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, giảm toàn quân địch 150% miễn thương trong 1 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, giảm toàn quân địch 150% miễn thương trong 2 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV S+ Thể Lực",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "Thể lực +1750 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ S+ Thể Lực, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Thể lực+10% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ miễn thương+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm thủ địch 50% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Giảm phe địch thành công kỹ năng khống chế+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, tăng toàn quân ta 150% miễn thương trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, tăng toàn quân ta 150 tỉ lệ miễn thương trong 2 lượt (Chưa kích hoạt)"
+          ]
+        }
+      ],
+      "notes": [
+        "Bốn khung mô tả Sổ NV S+ (Lực Tay, Nhạy Bén, Tinh Thần, Thể Lực); mỗi khung đều ghi: Tăng cấp thuộc tính tăng thêm:",
+        "Dòng cấp 15 của Sổ NV S+ Thể Lực trong ảnh ghi 150 tỉ lệ (không thấy dấu % sau 150), chép nguyên như ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 2,
+      "section": "1. Sổ nhiệm vụ mới",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_15_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên",
+        "Đẳng cấp cần",
+        "Thuộc tính cơ bản",
+        "Miêu tả",
+        "Tăng cấp thuộc tính tăng thêm"
+      ],
+      "rows": [
+        {
+          "Tên": "Sổ NV SS Lực Tay",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "L.Tay +1500 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SS Lực Tay, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Lực tay+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ miễn thương+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm thủ địch 65% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi thi triển kỹ năng, tăng toàn quân ta 80% công kích trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Mỗi giảm 10% máu tăng bản thân 30% tỉ lệ sát thương (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, tăng toàn quân ta 150% công kích trong 2 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SS Nhạy Bén",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "N.Bén +1500 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SS Nhạy Bén, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Nhạy bén+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm công địch 65% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi thi triển kỹ năng, giảm toàn quân địch 40% tốc độ trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Mỗi giảm 10% máu tăng bản thân 30% tỉ lệ miễn thương (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, tăng toàn quân ta 50% tốc độ trong 1 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SS Tinh Thần",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "T.Thần +1500 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SS Tinh Thần, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Tinh thần+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ miễn thương+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm công địch 65% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi thi triển kỹ năng, giảm toàn quân địch 80% phòng thủ trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Mỗi giảm 10% máu tăng bản thân 30% tỉ lệ miễn thương (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, giảm toàn quân địch 150% phòng thủ trong 2 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SS Thể Lực",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "Thể lực +2000 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SS Thể Lực, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Thể lực+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+15% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm thủ địch 65% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi thi triển kỹ năng, tăng toàn quân ta 120% phòng thủ trong 1 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Mỗi giảm 10% máu tăng bản thân 30% tỉ lệ sát thương (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, giảm toàn quân địch 150% tỉ lệ tổn thương trong 2 lượt (Chưa kích hoạt)"
+          ]
+        }
+      ],
+      "notes": [
+        "Bốn khung mô tả Sổ NV SS (Lực Tay, Nhạy Bén, Tinh Thần, Thể Lực); mỗi khung đều ghi: Tăng cấp thuộc tính tăng thêm:"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 3,
+      "section": "1. Sổ nhiệm vụ mới",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_16_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên",
+        "Đẳng cấp cần",
+        "Thuộc tính cơ bản",
+        "Miêu tả",
+        "Tăng cấp thuộc tính tăng thêm"
+      ],
+      "rows": [
+        {
+          "Tên": "Sổ NV SSS Lực Tay",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "L.Tay +2000 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SSS Lực Tay, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Lực tay+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm thủ địch 75% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi chết có 100% giảm toàn quân địch 90% công kích trong 1 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, giảm toàn quân địch 150% tổn thương trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, có 40% xóa toàn quân ta hiệu ứng bất lợi (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SSS Nhạy Bén",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "N.Bén +2000 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SSS Nhạy Bén, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Nhạy bén+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ miễn thương+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm công địch 75% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi chết tăng toàn quân ta 150% tốc độ trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, tăng toàn quân ta trạng thái Thuẫn Cuồng Nộ (sau khi tạo thành sát thương, sát thương tăng 70%) trong 3 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, có 800% tỉ lệ khiến toàn quân địch bị Mù, Băng Phong, Giam Cầm 1 lượt (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SSS Tinh Thần",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "T.Thần +2000 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SSS Tinh Thần, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Tinh thần+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân trừ giảm công địch 75% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi chết có 100% tỉ lệ giúp đồng đội xóa trạng thái bất lợi (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, giảm toàn quân địch 150% miễn thương trong 2 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, có 40% xóa toàn quân địch hiệu ứng có lợi (Chưa kích hoạt)"
+          ]
+        },
+        {
+          "Tên": "Sổ NV SSS Thể Lực",
+          "Đẳng cấp cần": "110",
+          "Thuộc tính cơ bản": "Thể lực +2500 (+0)",
+          "Miêu tả": "Sổ Nhiệm Vụ SSS Thể Lực, trang bị ở tính năng Sổ Nhiệm Vụ, thăng cấp tối đa 15 cấp",
+          "Tăng cấp thuộc tính tăng thêm": [
+            "Tăng đến cấp 3 Thể lực+25% (Chưa kích hoạt)",
+            "Tăng đến cấp 6 Tỉ lệ tổn thương+40% (Chưa kích hoạt)",
+            "Tăng đến cấp 9 Bản thân giảm thủ địch 75% (Chưa kích hoạt)",
+            "Tăng đến cấp 11 Sau khi chết có 100% tỉ lệ xóa toàn quân địch trạng thái có lợi (Chưa kích hoạt)",
+            "Tăng đến cấp 13 Sau khi thi triển kỹ năng, giảm toàn quân địch 90% công kích trong 1 lượt (Chưa kích hoạt)",
+            "Tăng đến cấp 15 Sau khi bị tấn công, toàn quân ta vào trạng thái Siêu Né trong 1 lượt (Chưa kích hoạt)"
+          ]
+        }
+      ],
+      "notes": [
+        "Bốn khung mô tả Sổ NV SSS (Lực Tay, Nhạy Bén, Tinh Thần, Thể Lực); mỗi khung đều ghi: Tăng cấp thuộc tính tăng thêm:",
+        "Dòng cấp 15 của Sổ NV SSS Nhạy Bén trong ảnh ghi 800% tỉ lệ, chép nguyên như ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 4,
+      "section": "2. Thưởng nhiệm vụ hằng ngày cấp 1-99",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_21_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc điểm",
+        "Thưởng"
+      ],
+      "rows": [
+        {
+          "Mốc điểm": "150",
+          "Thưởng": "Hộp ngọc cấp 1*1 x2"
+        },
+        {
+          "Mốc điểm": "135",
+          "Thưởng": "Mì Thường*1 x2"
+        },
+        {
+          "Mốc điểm": "120",
+          "Thưởng": "Mì Đặc Biệt*1 x2"
+        },
+        {
+          "Mốc điểm": "105",
+          "Thưởng": "Mì Rau Cải*1 x2"
+        },
+        {
+          "Mốc điểm": "90",
+          "Thưởng": "Lễ bao trái hoàn chỉnh*1 x2"
+        },
+        {
+          "Mốc điểm": "75",
+          "Thưởng": "Lực hoạt động*20 x2"
+        },
+        {
+          "Mốc điểm": "60",
+          "Thưởng": "Thẻ làm mới nv*5 x2"
+        },
+        {
+          "Mốc điểm": "45",
+          "Thưởng": "Rương Danh Vọng Cấp 1*2 x2"
+        },
+        {
+          "Mốc điểm": "30",
+          "Thưởng": "Rương Áo Nghĩa Cấp 1*2 x2"
+        },
+        {
+          "Mốc điểm": "15",
+          "Thưởng": "Thẻ ngân lượng cấp 10*5 x2"
+        }
+      ],
+      "notes": [
+        "Chữ ở trên: điểm; Đã hoàn thành; X2",
+        "X2 điểm",
+        "Hoàn thành nhiệm vụ này sẽ nhân đôi điểm thưởng",
+        "155 Điểm hiện tại",
+        "Nút: Nhận thưởng"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 5,
+      "section": "2. Thưởng nhiệm vụ hằng ngày cấp 100-1CS50",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_23_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc điểm",
+        "Thưởng"
+      ],
+      "rows": [
+        {
+          "Mốc điểm": "150",
+          "Thưởng": "Hộp ngọc cấp 2*1 x2"
+        },
+        {
+          "Mốc điểm": "135",
+          "Thưởng": "Mì Thường*1 x2"
+        },
+        {
+          "Mốc điểm": "120",
+          "Thưởng": "Mì Đặc Biệt*1 x2"
+        },
+        {
+          "Mốc điểm": "105",
+          "Thưởng": "Mì Rau Cải*1 x2"
+        },
+        {
+          "Mốc điểm": "90",
+          "Thưởng": "Lễ bao trái hoàn chỉnh*5 x2"
+        },
+        {
+          "Mốc điểm": "75",
+          "Thưởng": "Lực hoạt động*20 x2"
+        },
+        {
+          "Mốc điểm": "60",
+          "Thưởng": "Thẻ làm mới nv*5 x2"
+        },
+        {
+          "Mốc điểm": "45",
+          "Thưởng": "Rương Danh Vọng Cấp 1*3 x2"
+        },
+        {
+          "Mốc điểm": "30",
+          "Thưởng": "Rương Áo Nghĩa Cấp 1*3 x2"
+        },
+        {
+          "Mốc điểm": "15",
+          "Thưởng": "Thẻ ngân lượng cấp 10*10 x2"
+        }
+      ],
+      "notes": [
+        "Chữ ở trên: điểm; Đã hoàn thành; X2",
+        "X2 điểm",
+        "Hoàn thành nhiệm vụ này sẽ nhân đôi điểm thưởng",
+        "155 Điểm hiện tại",
+        "Nút: Nhận thưởng"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 6,
+      "section": "2. Thưởng nhiệm vụ hằng ngày 2CS1-2CS50",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_25_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc điểm",
+        "Thưởng"
+      ],
+      "rows": [
+        {
+          "Mốc điểm": "150",
+          "Thưởng": "Hộp ngọc cấp 3*1 x2"
+        },
+        {
+          "Mốc điểm": "135",
+          "Thưởng": "Mì Thường*1 x2"
+        },
+        {
+          "Mốc điểm": "120",
+          "Thưởng": "Mì Đặc Biệt*1 x2"
+        },
+        {
+          "Mốc điểm": "105",
+          "Thưởng": "Mì Rau Cải*1 x2"
+        },
+        {
+          "Mốc điểm": "90",
+          "Thưởng": "Lễ bao trái hoàn chỉnh*10 x2"
+        },
+        {
+          "Mốc điểm": "75",
+          "Thưởng": "Lực hoạt động*20 x2"
+        },
+        {
+          "Mốc điểm": "60",
+          "Thưởng": "Thẻ làm mới nv*5 x2"
+        },
+        {
+          "Mốc điểm": "45",
+          "Thưởng": "Rương Danh Vọng Cấp 1*4 x2"
+        },
+        {
+          "Mốc điểm": "30",
+          "Thưởng": "Rương Áo Nghĩa Cấp 1*4 x2"
+        },
+        {
+          "Mốc điểm": "15",
+          "Thưởng": "Thẻ ngân lượng cấp 10*20 x2"
+        }
+      ],
+      "notes": [
+        "Chữ ở trên: điểm; Đã hoàn thành; X2",
+        "X2 điểm",
+        "Hoàn thành nhiệm vụ này sẽ nhân đôi điểm thưởng",
+        "155 Điểm hiện tại",
+        "Nút: Nhận thưởng"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 7,
+      "section": "2. Thưởng nhiệm vụ hằng ngày 3CS1-3CS50",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_27_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc điểm",
+        "Thưởng"
+      ],
+      "rows": [
+        {
+          "Mốc điểm": "150",
+          "Thưởng": "Hộp ngọc cấp 4*1 x2"
+        },
+        {
+          "Mốc điểm": "135",
+          "Thưởng": "Mì Thường*1 x2"
+        },
+        {
+          "Mốc điểm": "120",
+          "Thưởng": "Mì Đặc Biệt*1 x2"
+        },
+        {
+          "Mốc điểm": "105",
+          "Thưởng": "Mì Rau Cải*1 x2"
+        },
+        {
+          "Mốc điểm": "90",
+          "Thưởng": "Lễ bao trái hoàn chỉnh*20 x2"
+        },
+        {
+          "Mốc điểm": "75",
+          "Thưởng": "Lực hoạt động*20 x2"
+        },
+        {
+          "Mốc điểm": "60",
+          "Thưởng": "Thẻ làm mới nv*5 x2"
+        },
+        {
+          "Mốc điểm": "45",
+          "Thưởng": "Rương Danh Vọng Cấp 1*5 x2"
+        },
+        {
+          "Mốc điểm": "30",
+          "Thưởng": "Rương Áo Nghĩa Cấp 1*5 x2"
+        },
+        {
+          "Mốc điểm": "15",
+          "Thưởng": "Thẻ ngân lượng cấp 10*50 x2"
+        }
+      ],
+      "notes": [
+        "Chữ ở trên: điểm; Đã hoàn thành; X2",
+        "X2 điểm",
+        "Hoàn thành nhiệm vụ này sẽ nhân đôi điểm thưởng",
+        "155 Điểm hiện tại",
+        "Nút: Nhận thưởng"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 8,
+      "section": "3. Hoạt Động Server Mới: Quà nạp đầu",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_32_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc nạp",
+        "Trị giá",
+        "Nút"
+      ],
+      "rows": [
+        {
+          "Mốc nạp": "Nạp 100 Vàng",
+          "Trị giá": "Trị giá 688 Đại Lễ Bao",
+          "Nút": "Nhận"
+        },
+        {
+          "Mốc nạp": "Nạp 500 Vàng",
+          "Trị giá": "Trị giá 998 Đại Lễ Bao",
+          "Nút": "Nhận"
+        }
+      ],
+      "notes": [
+        "Tiêu đề: Quà Nạp Đầu",
+        "Nạp Đầu Vàng bất kỳ trả lễ 10% Vàng",
+        "Còn có thể lập tức nhận được Lễ Bao Nạp Đầu",
+        "Nạp Vàng hiện tại 0",
+        "Nút: Nạp ngay",
+        "Lễ Bao Nạp Đầu",
+        "Nhận ngay Tướng Đỏ Hot Tử Môn Gai",
+        "Nút: Nhận",
+        "Còn có Lễ Bao trị giá 8888 Hấp Dẫn",
+        "Hàng 6 icon vật phẩm dưới dòng trên, không có chữ tên vật phẩm trong ảnh (không suy tên từ icon)",
+        "Quà Nạp Thẻ"
+      ],
+      "unreadable_parts": [
+        "Chữ/số bị cắt ở mép trên cùng của ảnh (thấy 0 và 200 nhưng không rõ ngữ cảnh): [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 9,
+      "section": "3. Server Mới: Mốc nạp 500 Vàng",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_35_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc nạp",
+        "Trị giá",
+        "Tên lễ bao",
+        "Nội Dung Lễ Bao"
+      ],
+      "rows": [
+        [
+          "Nạp 500 vàng",
+          "998",
+          "Đại Lễ Bao",
+          "Ngọc nộ khí cao cấp*2"
+        ],
+        [
+          "Nạp 500 vàng",
+          "998",
+          "Đại Lễ Bao",
+          "Lễ Bao Trang Bị Sakura*1"
+        ],
+        [
+          "Nạp 500 vàng",
+          "998",
+          "Đại Lễ Bao",
+          "Thuốc quân lương trung*30"
+        ]
+      ],
+      "notes": [
+        "Ảnh chụp giao diện mốc nạp kèm khung chú thích Nội Dung Lễ Bao, không phải bảng có tiêu đề cột; mỗi hàng là một dòng trong khung chú thích.",
+        "Chữ trên ảnh: Nạp 500 vàng; Trị giá 998; Đại Lễ Bao; Nội Dung Lễ Bao."
+      ],
+      "unreadable_parts": [
+        "Chữ nền phía sau khung chú thích ở mép phải bị che/cắt, chỉ thấy một phần: [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 10,
+      "section": "3. Server Mới: Mốc nạp 2000 Vàng",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_38_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Mốc nạp",
+        "Trị giá",
+        "Tên lễ bao",
+        "Nội Dung Lễ Bao"
+      ],
+      "rows": [
+        [
+          "Nạp 2000 vàng",
+          "1888",
+          "Đại Lễ Bao",
+          "Ngọc nộ khí cao cấp*2"
+        ],
+        [
+          "Nạp 2000 vàng",
+          "1888",
+          "Đại Lễ Bao",
+          "Thuốc quân lương cực phẩm*30"
+        ],
+        [
+          "Nạp 2000 vàng",
+          "1888",
+          "Đại Lễ Bao",
+          "Naruto Baryon*1"
+        ]
+      ],
+      "notes": [
+        "Ảnh chụp giao diện mốc nạp kèm khung chú thích Nội Dung Lễ Bao, không phải bảng có tiêu đề cột; mỗi hàng là một dòng trong khung chú thích.",
+        "Chữ trên ảnh: Nạp 2000 vàng; Trị giá 1888; Đại Lễ Bao; Nội Dung Lễ Bao."
+      ],
+      "unreadable_parts": [
+        "Chữ nền phía sau khung chú thích ở mép phải bị che/cắt, chỉ thấy một phần: [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 11,
+      "section": "3. Server Mới: Đại Lễ Bao Ngày Đầu",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_40_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Vị trí ô quà (trái sang phải)",
+        "Số lượng ghi ở góc ô"
+      ],
+      "rows": [
+        [
+          "ô 1",
+          "1"
+        ],
+        [
+          "ô 2",
+          "999"
+        ],
+        [
+          "ô 3",
+          "999"
+        ],
+        [
+          "ô 4",
+          "1"
+        ],
+        [
+          "ô 5",
+          "68"
+        ],
+        [
+          "ô 6",
+          "568"
+        ]
+      ],
+      "notes": [
+        "Tiêu đề: ĐẠI LỄ BAO NGÀY ĐẦU",
+        "Chữ trên khung quà: Tặng bạn lễ bao đầu tiên:",
+        "Nút bấm chép nguyên văn như ảnh: Nhận lễ bac",
+        "6 ô quà chỉ có biểu tượng và số lượng ở góc ô, không có tên vật phẩm bằng chữ trong ảnh; không suy tên vật phẩm từ biểu tượng."
+      ],
+      "unreadable_parts": [
+        "Tên của 6 vật phẩm trong ô quà: [không đọc rõ] (ảnh không ghi tên bằng chữ)"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 12,
+      "section": "3. Lễ bao 7 ngày đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_44_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Thẻ ngày (chữ trên thẻ)",
+        "Chữ phụ trên thẻ",
+        "Nút trên thẻ"
+      ],
+      "rows": [
+        [
+          "NGÀY 1: PET ITACHI",
+          "Linh thú hỗ trợ",
+          "Nhận"
+        ],
+        [
+          "NGÀY 2: CÁNH CỬU VĨ TƯƠNG TRỢ",
+          "",
+          "Có ngay"
+        ],
+        [
+          "NGÀY 3: CHUYỂN SINH",
+          "Cảnh giới mới",
+          "Có ngay"
+        ],
+        [
+          "NGÀY 4: TRANG BỊ BĂNG SƯƠNG",
+          "",
+          "Có ngay"
+        ]
+      ],
+      "notes": [
+        "Tiêu đề: Lễ 7 ngày đăng nhập; NARUTO",
+        "Ngày đầu nhận Linh Thú Itachi!",
+        "Ngày 2 Cánh Cửu Vĩ!",
+        "Ngày 6 nhận tướng SSS Otsutsuki Ashura!",
+        "Ngày 7 nhận Trang Sức Thành Kính!",
+        "Hàng thẻ phía dưới chỉ hiện 4 thẻ Ngày 1 đến Ngày 4 trong ảnh; các hàng trên chép theo thứ tự trái sang phải.",
+        "Nhãn menu nền phía sau popup còn thấy được: Hạng Nạp; Mèo Trà Lễ; Gia Tộc; Đặc sắc."
+      ],
+      "unreadable_parts": [
+        "Tên người chơi/nickname ở góc trên trái ảnh: [không đọc rõ] (đã lược tên riêng theo quyền riêng tư)",
+        "Nhãn menu nền bị popup che/cắt ở mép trên và mép phải, chỉ thấy một phần: [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 13,
+      "section": "3. Thưởng ngày 2 đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_46_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "Thuốc quân lương cực phẩm*665"
+        ],
+        [
+          "Tiềm Năng Hoàn cực phẩm*500"
+        ],
+        [
+          "Thẻ tăng tốc càn quét*568"
+        ],
+        [
+          "LB Cánh Cửu Vĩ*1"
+        ],
+        [
+          "Thông Linh Thú Naruto Thơ Âu*1"
+        ]
+      ],
+      "notes": [
+        "Ảnh là khung danh sách 5 dòng chữ, không có tiêu đề cột; mỗi hàng là một dòng trong ảnh."
+      ],
+      "unreadable_parts": [
+        "Chữ nền phía sau khung ở mép phải bị che/cắt, chỉ thấy một phần: [không đọc rõ]"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 14,
+      "section": "3. Thưởng ngày 3 đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_48_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "Bảo Rương 20000 Áo Nghĩa*5"
+        ],
+        [
+          "Tiềm Năng Hoàn cực phẩm*1000"
+        ],
+        [
+          "Công Chúa Hinata*1"
+        ],
+        [
+          "Thuốc quân lương cực phẩm*1070"
+        ],
+        [
+          "Vũ hóa băng tinh*50"
+        ]
+      ],
+      "notes": [
+        "Ảnh là khung danh sách 5 dòng chữ, không có tiêu đề cột; mỗi hàng là một dòng trong ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 15,
+      "section": "3. Thưởng ngày 4 đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_50_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "LB Cánh Cửu Vĩ Susanoo*1"
+        ],
+        [
+          "Tiềm Năng Hoàn cực phẩm*250"
+        ],
+        [
+          "Lễ Bao Trang Bị Băng Sương*1"
+        ],
+        [
+          "Thuốc quân lương cực phẩm*200"
+        ],
+        [
+          "Lễ Bao Trang Bị Uzumaki*1"
+        ]
+      ],
+      "notes": [
+        "Ảnh là khung danh sách 5 dòng chữ, không có tiêu đề cột; mỗi hàng là một dòng trong ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 16,
+      "section": "3. Thưởng ngày 5 đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_52_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "Bảo Rương 20000 Danh vọng*6"
+        ],
+        [
+          "Tiềm Năng Hoàn cực phẩm*250"
+        ],
+        [
+          "Lễ Bao Nguyên Liệu Thần Chú Choji*14"
+        ],
+        [
+          "Thẻ bỏ qua*568"
+        ],
+        [
+          "Thông Linh Thú Hinata Giáng Sinh*1"
+        ]
+      ],
+      "notes": [
+        "Ảnh là khung danh sách 5 dòng chữ, không có tiêu đề cột; mỗi hàng là một dòng trong ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 17,
+      "section": "3. Thưởng ngày 7 đăng nhập",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_54_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "Uzumaki Naruto (tướng tím kích liên kết)*1"
+        ],
+        [
+          "Tiềm Năng Hoàn cực phẩm*500"
+        ],
+        [
+          "Rương Trang Sức Thành Kính*1"
+        ],
+        [
+          "Ngọc nộ khí cao cấp*4"
+        ],
+        [
+          "Hokage VII-Sasuke*1"
+        ]
+      ],
+      "notes": [
+        "Ảnh là khung danh sách 5 dòng chữ, không có tiêu đề cột; mỗi hàng là một dòng trong ảnh."
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 18,
+      "section": "4. Điều chỉnh thuộc tính ngọc",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_59_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên ngọc",
+        "Thuộc tính (%)",
+        "Tên ngọc",
+        "Thuộc tính (%)",
+        "Tên ngọc",
+        "Thuộc tính (%)"
+      ],
+      "rows": [
+        [
+          "Ngọc chính xác cấp 1",
+          "1",
+          "Ngọc Né tránh cấp 1",
+          "1",
+          "Ngọc bạo kích cấp 1",
+          "1"
+        ],
+        [
+          "Ngọc chính xác cấp 2",
+          "1,5",
+          "Ngọc Né tránh cấp 2",
+          "1,5",
+          "Ngọc bạo kích cấp 2",
+          "1,5"
+        ],
+        [
+          "Ngọc chính xác cấp 3",
+          "2",
+          "Ngọc Né tránh cấp 3",
+          "2",
+          "Ngọc bạo kích cấp 3",
+          "2"
+        ],
+        [
+          "Ngọc chính xác cấp 4",
+          "3",
+          "Ngọc Né tránh cấp 4",
+          "3",
+          "Ngọc bạo kích cấp 4",
+          "3"
+        ],
+        [
+          "Ngọc chính xác cấp 5",
+          "4",
+          "Ngọc Né tránh cấp 5",
+          "4",
+          "Ngọc bạo kích cấp 5",
+          "4"
+        ],
+        [
+          "Ngọc chính xác cấp 6",
+          "5",
+          "Ngọc Né tránh cấp 6",
+          "5",
+          "Ngọc bạo kích cấp 6",
+          "5"
+        ],
+        [
+          "Ngọc chính xác cấp 7",
+          "7",
+          "Ngọc Né tránh cấp 7",
+          "7",
+          "Ngọc bạo kích cấp 7",
+          "7"
+        ],
+        [
+          "Ngọc chính xác cấp 8",
+          "9",
+          "Ngọc Né tránh cấp 8",
+          "9",
+          "Ngọc bạo kích cấp 8",
+          "9"
+        ],
+        [
+          "Ngọc chính xác cấp 9",
+          "11",
+          "Ngọc Né tránh cấp 9",
+          "11",
+          "Ngọc bạo kích cấp 9",
+          "11"
+        ],
+        [
+          "Ngọc chính xác cấp 10",
+          "14",
+          "Ngọc Né tránh cấp 10",
+          "14",
+          "Ngọc bạo kích cấp 10",
+          "14"
+        ],
+        [
+          "Ngọc chính xác cấp 11",
+          "17",
+          "Ngọc Né tránh cấp 11",
+          "17",
+          "Ngọc bạo kích cấp 11",
+          "17"
+        ],
+        [
+          "Ngọc chính xác cấp 12",
+          "20",
+          "Ngọc Né tránh cấp 12",
+          "20",
+          "Ngọc bạo kích cấp 12",
+          "20"
+        ],
+        [
+          "Ngọc chính xác cấp 13",
+          "25",
+          "Ngọc Né tránh cấp 13",
+          "25",
+          "Ngọc bạo kích cấp 13",
+          "25"
+        ],
+        [
+          "Ngọc chính xác cấp 14",
+          "30",
+          "Ngọc Né tránh cấp 14",
+          "30",
+          "Ngọc bạo kích cấp 14",
+          "30"
+        ],
+        [
+          "Ngọc chính xác cấp 15",
+          "35",
+          "Ngọc Né tránh cấp 15",
+          "35",
+          "Ngọc bạo kích cấp 15",
+          "35"
+        ],
+        [
+          "Ngọc chính xác cấp 16",
+          "42",
+          "Ngọc Né tránh cấp 16",
+          "42",
+          "Ngọc bạo kích cấp 16",
+          "42"
+        ],
+        [
+          "Ngọc chính xác cấp 17",
+          "50",
+          "Ngọc Né tránh cấp 17",
+          "50",
+          "Ngọc bạo kích cấp 17",
+          "50"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 19,
+      "section": "4. Điều chỉnh thuộc tính ngọc",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_62_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên ngọc",
+        "Thuộc tính (%)",
+        "Tên ngọc",
+        "Thuộc tính (%)",
+        "Tên ngọc",
+        "Thuộc tính (%)"
+      ],
+      "rows": [
+        [
+          "Ngọc đỡ đòn cấp 1",
+          "1",
+          "Ngọc Phá kích cấp 1",
+          "1",
+          "Ngọc Kháng bạo cấp 1",
+          "1"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 2",
+          "1,5",
+          "Ngọc Phá kích cấp 2",
+          "1,5",
+          "Ngọc Kháng bạo cấp 2",
+          "1,5"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 3",
+          "2",
+          "Ngọc Phá kích cấp 3",
+          "2",
+          "Ngọc Kháng bạo cấp 3",
+          "2"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 4",
+          "3",
+          "Ngọc Phá kích cấp 4",
+          "3",
+          "Ngọc Kháng bạo cấp 4",
+          "3"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 5",
+          "4",
+          "Ngọc Phá kích cấp 5",
+          "4",
+          "Ngọc Kháng bạo cấp 5",
+          "4"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 6",
+          "5",
+          "Ngọc Phá kích cấp 6",
+          "5",
+          "Ngọc Kháng bạo cấp 6",
+          "5"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 7",
+          "7",
+          "Ngọc Phá kích cấp 7",
+          "7",
+          "Ngọc Kháng bạo cấp 7",
+          "7"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 8",
+          "9",
+          "Ngọc Phá kích cấp 8",
+          "9",
+          "Ngọc Kháng bạo cấp 8",
+          "9"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 9",
+          "11",
+          "Ngọc Phá kích cấp 9",
+          "11",
+          "Ngọc Kháng bạo cấp 9",
+          "11"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 10",
+          "14",
+          "Ngọc Phá kích cấp 10",
+          "14",
+          "Ngọc Kháng bạo cấp 10",
+          "14"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 11",
+          "17",
+          "Ngọc Phá kích cấp 11",
+          "17",
+          "Ngọc Kháng bạo cấp 11",
+          "17"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 12",
+          "20",
+          "Ngọc Phá kích cấp 12",
+          "20",
+          "Ngọc Kháng bạo cấp 12",
+          "20"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 13",
+          "25",
+          "Ngọc Phá kích cấp 13",
+          "25",
+          "Ngọc Kháng bạo cấp 13",
+          "25"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 14",
+          "30",
+          "Ngọc Phá kích cấp 14",
+          "30",
+          "Ngọc Kháng bạo cấp 14",
+          "30"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 15",
+          "35",
+          "Ngọc Phá kích cấp 15",
+          "35",
+          "Ngọc Kháng bạo cấp 15",
+          "35"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 16",
+          "42",
+          "Ngọc Phá kích cấp 16",
+          "42",
+          "Ngọc Kháng bạo cấp 16",
+          "42"
+        ],
+        [
+          "Ngọc đỡ đòn cấp 17",
+          "50",
+          "Ngọc Phá kích cấp 17",
+          "50",
+          "Ngọc Kháng bạo cấp 17",
+          "50"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 20,
+      "section": "4. Điều chỉnh thuộc tính ngọc",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_63_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên ngọc",
+        "%",
+        "Tên ngọc",
+        "%"
+      ],
+      "rows": [
+        [
+          "Ngọc sức mạnh cấp 1",
+          "1",
+          "Ngọc nhanh nhẹn cấp 1",
+          "1"
+        ],
+        [
+          "Ngọc sức mạnh cấp 2",
+          "1,5",
+          "Ngọc nhanh nhẹn cấp 2",
+          "1,5"
+        ],
+        [
+          "Ngọc sức mạnh cấp 3",
+          "2",
+          "Ngọc nhanh nhẹn cấp 3",
+          "2"
+        ],
+        [
+          "Ngọc sức mạnh cấp 4",
+          "3",
+          "Ngọc nhanh nhẹn cấp 4",
+          "3"
+        ],
+        [
+          "Ngọc sức mạnh cấp 5",
+          "4",
+          "Ngọc nhanh nhẹn cấp 5",
+          "4"
+        ],
+        [
+          "Ngọc sức mạnh cấp 6",
+          "5",
+          "Ngọc nhanh nhẹn cấp 6",
+          "5"
+        ],
+        [
+          "Ngọc sức mạnh cấp 7",
+          "7",
+          "Ngọc nhanh nhẹn cấp 7",
+          "7"
+        ],
+        [
+          "Ngọc sức mạnh cấp 8",
+          "9",
+          "Ngọc nhanh nhẹn cấp 8",
+          "9"
+        ],
+        [
+          "Ngọc sức mạnh cấp 9",
+          "11",
+          "Ngọc nhanh nhẹn cấp 9",
+          "11"
+        ],
+        [
+          "Ngọc sức mạnh cấp 10",
+          "14",
+          "Ngọc nhanh nhẹn cấp 10",
+          "14"
+        ],
+        [
+          "Ngọc sức mạnh cấp 11",
+          "17",
+          "Ngọc nhanh nhẹn cấp 11",
+          "17"
+        ],
+        [
+          "Ngọc sức mạnh cấp 12",
+          "20",
+          "Ngọc nhanh nhẹn cấp 12",
+          "20"
+        ],
+        [
+          "Ngọc Chu Tước",
+          "23",
+          "Ngọc Bạch Hổ",
+          "23"
+        ],
+        [
+          "Ngọc Chu Tước 1 sao",
+          "26",
+          "Ngọc Bạch Hổ 1 sao",
+          "26"
+        ],
+        [
+          "Ngọc Chu Tước 2 sao",
+          "29",
+          "Ngọc Bạch Hổ 2 sao",
+          "29"
+        ],
+        [
+          "Ngọc Chu Tước 3 sao",
+          "32",
+          "Ngọc Bạch Hổ 3 sao",
+          "32"
+        ],
+        [
+          "Ngọc Chu Tước 4 sao",
+          "35",
+          "Ngọc Bạch Hổ 4 sao",
+          "35"
+        ],
+        [
+          "Ngọc Chu Tước 5 sao",
+          "38",
+          "Ngọc Bạch Hổ 5 sao",
+          "38"
+        ],
+        [
+          "Ngọc Chu Tước 6 sao",
+          "41",
+          "Ngọc Bạch Hổ 6 sao",
+          "41"
+        ],
+        [
+          "Ngọc Chu Tước 7 sao",
+          "44",
+          "Ngọc Bạch Hổ 7 sao",
+          "44"
+        ],
+        [
+          "Ngọc Chu Tước 8 sao",
+          "47",
+          "Ngọc Bạch Hổ 8 sao",
+          "47"
+        ],
+        [
+          "Ngọc Chu Tước 9 sao",
+          "50",
+          "Ngọc Bạch Hổ 9 sao",
+          "50"
+        ],
+        [
+          "Ngọc Chu Tước 10 sao",
+          "53",
+          "Ngọc Bạch Hổ 10 sao",
+          "53"
+        ],
+        [
+          "Ngọc Chu Tước 11 sao",
+          "56",
+          "Ngọc Bạch Hổ 11 sao",
+          "56"
+        ],
+        [
+          "Ngọc Chu Tước 12 sao",
+          "59",
+          "Ngọc Bạch Hổ 12 sao",
+          "59"
+        ],
+        [
+          "Ngọc Chu Tước 13 sao",
+          "62",
+          "Ngọc Bạch Hổ 13 sao",
+          "62"
+        ],
+        [
+          "Ngọc Chu Tước 14 sao",
+          "65",
+          "Ngọc Bạch Hổ 14 sao",
+          "65"
+        ],
+        [
+          "Ngọc Chu Tước 15 sao",
+          "68",
+          "Ngọc Bạch Hổ 15 sao",
+          "68"
+        ],
+        [
+          "Ngọc Chu Tước 16 sao",
+          "71",
+          "Ngọc Bạch Hổ 16 sao",
+          "71"
+        ],
+        [
+          "Ngọc Chu Tước 17 sao",
+          "75",
+          "Ngọc Bạch Hổ 17 sao",
+          "75"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 21,
+      "section": "4. Điều chỉnh thuộc tính ngọc",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_64_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên ngọc",
+        "%",
+        "Tên ngọc",
+        "%"
+      ],
+      "rows": [
+        [
+          "Ngọc trí lực cấp 1",
+          "1",
+          "Ngọc thể lực cấp 1",
+          "1"
+        ],
+        [
+          "Ngọc trí lực cấp 2",
+          "1,5",
+          "Ngọc thể lực cấp 2",
+          "1,5"
+        ],
+        [
+          "Ngọc trí lực cấp 3",
+          "2",
+          "Ngọc thể lực cấp 3",
+          "2"
+        ],
+        [
+          "Ngọc trí lực cấp 4",
+          "3",
+          "Ngọc thể lực cấp 4",
+          "3"
+        ],
+        [
+          "Ngọc trí lực cấp 5",
+          "4",
+          "Ngọc thể lực cấp 5",
+          "4"
+        ],
+        [
+          "Ngọc trí lực cấp 6",
+          "5",
+          "Ngọc thể lực cấp 6",
+          "5"
+        ],
+        [
+          "Ngọc trí lực cấp 7",
+          "7",
+          "Ngọc thể lực cấp 7",
+          "7"
+        ],
+        [
+          "Ngọc trí lực cấp 8",
+          "9",
+          "Ngọc thể lực cấp 8",
+          "9"
+        ],
+        [
+          "Ngọc trí lực cấp 9",
+          "11",
+          "Ngọc thể lực cấp 9",
+          "11"
+        ],
+        [
+          "Ngọc trí lực cấp 10",
+          "14",
+          "Ngọc thể lực cấp 10",
+          "14"
+        ],
+        [
+          "Ngọc trí lực cấp 11",
+          "17",
+          "Ngọc thể lực cấp 11",
+          "17"
+        ],
+        [
+          "Ngọc trí lực cấp 12",
+          "20",
+          "Ngọc thể lực cấp 12",
+          "20"
+        ],
+        [
+          "Ngọc Thanh Long",
+          "23",
+          "Ngọc Huyền Vũ",
+          "23"
+        ],
+        [
+          "Ngọc Thanh Long 1 sao",
+          "26",
+          "Ngọc Huyền Vũ 1 sao",
+          "26"
+        ],
+        [
+          "Ngọc Thanh Long 2 sao",
+          "29",
+          "Ngọc Huyền Vũ 2 sao",
+          "29"
+        ],
+        [
+          "Ngọc Thanh Long 3 sao",
+          "32",
+          "Ngọc Huyền Vũ 3 sao",
+          "32"
+        ],
+        [
+          "Ngọc Thanh Long 4 sao",
+          "35",
+          "Ngọc Huyền Vũ 4 sao",
+          "35"
+        ],
+        [
+          "Ngọc Thanh Long 5 sao",
+          "38",
+          "Ngọc Huyền Vũ 5 sao",
+          "38"
+        ],
+        [
+          "Ngọc Thanh Long 6 sao",
+          "41",
+          "Ngọc Huyền Vũ 6 sao",
+          "41"
+        ],
+        [
+          "Ngọc Thanh Long 7 sao",
+          "44",
+          "Ngọc Huyền Vũ 7 sao",
+          "44"
+        ],
+        [
+          "Ngọc Thanh Long 8 sao",
+          "47",
+          "Ngọc Huyền Vũ 8 sao",
+          "47"
+        ],
+        [
+          "Ngọc Thanh Long 9 sao",
+          "50",
+          "Ngọc Huyền Vũ 9 sao",
+          "50"
+        ],
+        [
+          "Ngọc Thanh Long 10 sao",
+          "53",
+          "Ngọc Huyền Vũ 10 sao",
+          "53"
+        ],
+        [
+          "Ngọc Thanh Long 11 sao",
+          "56",
+          "Ngọc Huyền Vũ 11 sao",
+          "56"
+        ],
+        [
+          "Ngọc Thanh Long 12 sao",
+          "59",
+          "Ngọc Huyền Vũ 12 sao",
+          "59"
+        ],
+        [
+          "Ngọc Thanh Long 13 sao",
+          "62",
+          "Ngọc Huyền Vũ 13 sao",
+          "62"
+        ],
+        [
+          "Ngọc Thanh Long 14 sao",
+          "65",
+          "Ngọc Huyền Vũ 14 sao",
+          "65"
+        ],
+        [
+          "Ngọc Thanh Long 15 sao",
+          "68",
+          "Ngọc Huyền Vũ 15 sao",
+          "68"
+        ],
+        [
+          "Ngọc Thanh Long 16 sao",
+          "71",
+          "Ngọc Huyền Vũ 16 sao",
+          "71"
+        ],
+        [
+          "Ngọc Thanh Long 17 sao",
+          "75",
+          "Ngọc Huyền Vũ 17 sao",
+          "75"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 22,
+      "section": "4. Điều chỉnh thuộc tính ngọc",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_65_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên ngọc",
+        "Thuộc tính(%)",
+        "Tên ngọc",
+        "Thuộc tính(%)"
+      ],
+      "rows": [
+        [
+          "Ngọc miễn thương cấp 1",
+          "1",
+          "Ngọc tổn thương cấp 1",
+          "1"
+        ],
+        [
+          "Ngọc miễn thương cấp 2",
+          "2",
+          "Ngọc tổn thương cấp 2",
+          "2"
+        ],
+        [
+          "Ngọc miễn thương cấp 3",
+          "3",
+          "Ngọc tổn thương cấp 3",
+          "3"
+        ],
+        [
+          "Ngọc miễn thương cấp 4",
+          "4",
+          "Ngọc tổn thương cấp 4",
+          "4"
+        ],
+        [
+          "Ngọc miễn thương cấp 5",
+          "6",
+          "Ngọc tổn thương cấp 5",
+          "6"
+        ],
+        [
+          "Ngọc miễn thương cấp 6",
+          "8",
+          "Ngọc tổn thương cấp 6",
+          "8"
+        ],
+        [
+          "Ngọc miễn thương cấp 7",
+          "10",
+          "Ngọc tổn thương cấp 7",
+          "10"
+        ],
+        [
+          "Ngọc miễn thương cấp 8",
+          "12",
+          "Ngọc tổn thương cấp 8",
+          "12"
+        ],
+        [
+          "Ngọc miễn thương cấp 9",
+          "15",
+          "Ngọc tổn thương cấp 9",
+          "15"
+        ],
+        [
+          "Ngọc miễn thương cấp 10",
+          "18",
+          "Ngọc tổn thương cấp 10",
+          "18"
+        ],
+        [
+          "Ngọc miễn thương cấp 11",
+          "21",
+          "Ngọc tổn thương cấp 11",
+          "21"
+        ],
+        [
+          "Ngọc miễn thương cấp 12",
+          "25",
+          "Ngọc tổn thương cấp 12",
+          "25"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 23,
+      "section": "5. Ngọc Vương Giả mới",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_70_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "Thí Nghiệm Biến Đổi",
+        "Ghép",
+        "Tách",
+        "Ninja SS",
+        "Ninja SS+ Đặc Biệt",
+        "Ninja SSS",
+        "Thông Linh Thú",
+        "Ngọc",
+        "Ngọc Vương Giả Đỡ Đòn",
+        "Ngọc Vương Giả Né Tránh",
+        "Ngọc Vương Giả Kháng B[không đọc rõ]",
+        "Ngọc Vương Giả Phá Kích",
+        "Ngọc Vương Giả Chính Xá[không đọc rõ]",
+        "3/4",
+        "Ngọc Kháng bạo cấp 1",
+        "Cấp dùng: : 17",
+        "Hiện có: 0",
+        "Số lượng ghép",
+        "1",
+        "Tối đa",
+        "Nguyên liệu ghép cần",
+        "0/999",
+        "0/40",
+        "0/10",
+        "0/10",
+        "0/10",
+        "Ghép"
+      ],
+      "unreadable_parts": [
+        "Chữ trong danh mục bên trái bị cắt ở mép khung: 'Ngọc Vương Giả Kháng B' và 'Ngọc Vương Giả Chính Xá' — phần còn lại [không đọc rõ]."
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 24,
+      "section": "5. Ngọc Vương Giả mới",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/EV/noiluuanh/Ep01-N_i_dung_c_p_nh_t_i_u_ch_nh_71_20260414_141720_1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "Thí Nghiệm Biến Đổi",
+        "Ghép",
+        "Tách",
+        "Ngọc Vương Giả Bạo kích",
+        "Thẻ Trang Bị VIP",
+        "Trang Bị Thần Otsutsuki",
+        "Trang Sức Thần Otsutsuki",
+        "SNV",
+        "4/4",
+        "Ngọc bạo kích cấp 17",
+        "Cấp dùng: : 17",
+        "Hiện có: 0",
+        "Số lượng ghép",
+        "1",
+        "Tối đa",
+        "Nguyên liệu ghép cần",
+        "0/999",
+        "0/40",
+        "0/1",
+        "0/50",
+        "0/50",
+        "Ghép"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 25,
+      "section": "6. Điều chỉnh thưởng shop tính năng",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414160356-1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "Đỉnh phong tranh bá",
+        "Shop huy chương",
+        "Toàn bộ",
+        "Đạo cụ",
+        "Danh Nhẫn",
+        "Trang Bị",
+        "Đạo cụ — Giá 600",
+        "Đạo cụ — Giá 450",
+        "Đạo cụ — Giá 300",
+        "Đạo cụ — Giá 200",
+        "Đạo cụ — Giá 100",
+        "Đạo cụ — Giá 999",
+        "Đạo cụ — Giá 999",
+        "Đạo cụ — Giá 999",
+        "Đạo cụ — Giá 5",
+        "2087",
+        "1/11"
+      ],
+      "unreadable_parts": [
+        "Các ô vật phẩm chỉ ghi 'Đạo cụ' kèm giá, không có tên vật phẩm bằng chữ trong ảnh; không suy tên từ icon."
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 26,
+      "section": "6. Điều chỉnh thưởng shop tính năng",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414174000-1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Tên hiển thị (bị cắt trong ảnh)",
+        "Giới hạn",
+        "Nút",
+        "Giá"
+      ],
+      "rows": [
+        [
+          "Orochimaru Á [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Indra-Ashur [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Hinata-The L [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "100000"
+        ],
+        [
+          "Uế Thổ Deid. [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Sasuke-Itac [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Kashin Koji [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Yugao-Haya [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Mitsuki Snake [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "100000"
+        ],
+        [
+          "Lục Đạo Nan [không đọc rõ]",
+          "1 lần",
+          "Xem",
+          "100000"
+        ]
+      ],
+      "notes": [
+        "Tiêu đề: SHOP RYO",
+        "Tab: Toàn bộ; Đạo cụ; Danh Nhẫn; Trang Bị",
+        "Mỗi ô vật phẩm có số 1 trên icon (không suy tên vật phẩm từ icon)",
+        "Thanh dưới: 0; 1/4",
+        "Tên vật phẩm bị cắt ngắn trong giao diện, phần bị cắt ghi [không đọc rõ]"
+      ],
+      "unreadable_parts": [
+        "Phần tên vật phẩm bị cắt sau: Orochimaru Á; Indra-Ashur; Hinata-The L; Uế Thổ Deid.; Sasuke-Itac; Kashin Koji; Yugao-Haya; Mitsuki Snake; Lục Đạo Nan"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 27,
+      "section": "6. Điều chỉnh thưởng shop tính năng",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414164720-1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Nhãn hiển thị",
+        "Nút",
+        "Giá"
+      ],
+      "rows": [
+        [
+          "Đạo cụ",
+          "Xem",
+          "100000"
+        ],
+        [
+          "Đạo cụ",
+          "Xem",
+          "50000"
+        ],
+        [
+          "Đạo cụ",
+          "Xem",
+          "350000"
+        ],
+        [
+          "Đạo cụ",
+          "Xem",
+          "350000"
+        ],
+        [
+          "Đạo cụ",
+          "Xem",
+          "200000"
+        ]
+      ],
+      "notes": [
+        "Tiêu đề: Shop nhẫn giả",
+        "Tab: Toàn bộ; Đạo cụ; Danh Nhẫn; Trang Bị; Linh Thú",
+        "Tab đang chọn: Danh Nhẫn",
+        "5 ô vật phẩm chỉ hiện icon và nhãn Đạo cụ, không có tên vật phẩm bằng chữ (không suy tên từ icon); mỗi icon có số 1"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 28,
+      "section": "7. Tướng sắp ra mắt Kushina Mát Mẻ",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414172152-2.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Trường",
+        "Giá trị",
+        "Trường",
+        "Giá trị"
+      ],
+      "rows": [
+        [
+          "Hệ phái",
+          "Nhẫn Thuật",
+          "Vị trí",
+          "Hàng giữa"
+        ],
+        [
+          "Lực tay",
+          "68900 68.9% tăng",
+          "T.Thần",
+          "68900 68.9% tăng"
+        ],
+        [
+          "Nhanh nhẹn",
+          "68900 68.9% tăng",
+          "Máu",
+          "689000 68.9% tăng"
+        ],
+        [
+          "Thiên phú",
+          "Tươi mát",
+          "Năng",
+          "Ngũ Hành Phong Ấn"
+        ],
+        [
+          "Loại",
+          "SSS",
+          "Source",
+          "Khác"
+        ]
+      ],
+      "notes": [
+        "Tên: Kushina Mát Mẻ",
+        "Mô tả: “Ớt đỏ hung hãn” là một bà mẹ mang sức mạnh của tộc Uzumaki với sức sống mãnh liệt và Chakra cực lớn cùng với Thuật Phong Ấn mạnh mẽ.",
+        "Nút: Xem trước; Hủy"
+      ],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 29,
+      "section": "8. Nhẫn Giả Tranh Bá quà Top",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414184732-1.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Hạng",
+        "Nội dung nhận"
+      ],
+      "rows": [
+        [
+          "Hạng 1 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *1200; - Túi Sổ Nhiệm Vụ S *50; - Ngọc hợp kích cấp 1 *20; - Ngọc cứu viện cấp 1 *20; - Hộp ngọc cấp 2 *20"
+        ],
+        [
+          "Hạng 2-3 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *900; - Túi Sổ Nhiệm Vụ S *40; - Ngọc hợp kích cấp 1 *16; - Ngọc cứu viện cấp 1 *16; - Hộp ngọc cấp 2 *16"
+        ],
+        [
+          "Hạng 4-10 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *700; - Túi Sổ Nhiệm Vụ S *30; - Ngọc hợp kích cấp 1 *12; - Ngọc cứu viện cấp 1 *12; - Hộp ngọc cấp 2 *12"
+        ],
+        [
+          "Hạng 11-20 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *550; - Túi Sổ Nhiệm Vụ A *50; - Ngọc hợp kích cấp 1 *10; - Ngọc cứu viện cấp 1 *10; - Hộp ngọc cấp 2 *10"
+        ],
+        [
+          "Hạng 21-50 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *400; - Túi Sổ Nhiệm Vụ A *40; - Ngọc hợp kích cấp 1 *8; - Ngọc cứu viện cấp 1 *8; - Hộp ngọc cấp 2 *8"
+        ],
+        [
+          "Hạng 51-100 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *300; - Túi Sổ Nhiệm Vụ B *50; - Ngọc hợp kích cấp 1 *6; - Ngọc cứu viện cấp 1 *6; - Hộp ngọc cấp 2 *6"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 30,
+      "section": "8. Nhẫn Giả Tranh Bá quà Top",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414184739-2.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Hạng",
+        "Nội dung nhận"
+      ],
+      "rows": [
+        [
+          "Hạng 101-200 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *250; - Túi Sổ Nhiệm Vụ C *50; - Ngọc hợp kích cấp 1 *5; - Ngọc cứu viện cấp 1 *5; - Hộp ngọc cấp 2 *5"
+        ],
+        [
+          "Hạng 201-500 sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *200; - Túi Sổ Nhiệm Vụ C *40; - Ngọc hợp kích cấp 1 *4; - Ngọc cứu viện cấp 1 *4; - Hộp ngọc cấp 2 *4"
+        ],
+        [
+          "Hạng 501 trở lên sẽ nhận:",
+          "- Điểm Shop Nhẫn Giả *150; - Túi Sổ Nhiệm Vụ D *50; - Ngọc hợp kích cấp 1 *3; - Ngọc cứu viện cấp 1 *3; - Hộp ngọc cấp 2 *3"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 31,
+      "section": "9. Quà sau bảo trì",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414172735-8.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [],
+      "rows": [],
+      "notes": [
+        "Ảnh gồm 3 khung thư giống nhau, không phải bảng",
+        "Mỗi khung: Thư của Hệ thống",
+        "Tiêu đề thư: Quà mừng cập nhật 15-4-2026",
+        "Dòng đầu: Quà mừng cập nhật 15-4-2026 [không đọc rõ]",
+        "Mục: Đính kèm",
+        "Nút: Xóa; Trả lời; Nhận",
+        "Số trên icon đính kèm khung trái (không suy tên vật phẩm từ icon): 4; 4; 4; 4",
+        "Số trên icon đính kèm khung giữa (không suy tên vật phẩm từ icon): 4; 30; 4; 4",
+        "Số trên icon đính kèm khung phải (không suy tên vật phẩm từ icon): 4; 4"
+      ],
+      "unreadable_parts": [
+        "Phần chữ bị thanh đỏ che ở dòng đầu của cả 3 khung thư: [không đọc rõ] (đã lược, không chép phần bị che)"
+      ],
+      "extracted_at": "2026-12-30"
+    },
+    {
+      "image_index": 32,
+      "section": "9. Quà sau bảo trì",
+      "image_url": "https://568play.vn/st-ms-naruto/files/uploads/files/image-20260414172837-9.png",
+      "article_url": "https://naruto.568play.vn/tin-tuc/noi-dung-cap-nhat-va-dieu-chinh-10h-ngay-14-04-2026-3313.html",
+      "source_type": "official_web_image",
+      "columns": [
+        "Trường",
+        "Code Mừng Cập Nhật 1",
+        "Code Mừng Cập Nhật 2"
+      ],
+      "rows": [
+        [
+          "Cấp sử dụng:",
+          "1 cấp",
+          "1 cấp"
+        ],
+        [
+          "Miêu tả: Nội dung Lễ bao:",
+          "Ngọc Thất lạc*30; Hộp ngọc cấp 6*4; Pháp khí thăng cấp phù*60; Túi Sổ Nhiệm Vụ S*5; Túi Sổ Nhiệm Vụ A*10; Túi Sổ Nhiệm Vụ B*20; Túi Sổ Nhiệm Vụ C*40",
+          "Cuốn kinh nghiệm đặc biệt*2026; Tiềm năng hoàn cực phẩm*304; Túi Sổ Nhiệm Vụ S*5; Túi Sổ Nhiệm Vụ A*10; Túi Sổ Nhiệm Vụ B*20; Túi Sổ Nhiệm Vụ C*40"
+        ]
+      ],
+      "notes": [],
+      "unreadable_parts": [],
+      "extracted_at": "2026-12-30"
+    }
+  ]
+}
